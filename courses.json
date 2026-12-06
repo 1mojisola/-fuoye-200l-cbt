@@ -1,0 +1,110 @@
+[
+  {
+    "code": "CSS 201",
+    "title": "Nigerian Criminal Procedure and Evidence Act I",
+    "units": 2,
+    "type": "Compulsory"
+  },
+  {
+    "code": "CSS 203",
+    "title": "Case Studies in Police Service I",
+    "units": 2,
+    "type": "Compulsory"
+  },
+  {
+    "code": "CSS 205",
+    "title": "Police-Community Relations",
+    "units": 2,
+    "type": "Compulsory"
+  },
+  {
+    "code": "CSS 207",
+    "title": "The Sociology of Crime and Delinquency",
+    "units": 2,
+    "type": "Compulsory"
+  },
+  {
+    "code": "CSS 209",
+    "title": "Corruption and Financial Crimes",
+    "units": 2,
+    "type": "Compulsory"
+  },
+  {
+    "code": "CSS 211/CSS 213",
+    "title": "Principles of Security Practice and Management",
+    "units": 2,
+    "type": "Compulsory"
+  },
+  {
+    "code": "CSS 219",
+    "title": "Intelligence and Investigation Management",
+    "units": 2,
+    "type": "Compulsory"
+  },
+  {
+    "code": "CSS 221",
+    "title": "Theoretical Perspectives on Security Studies",
+    "units": 2,
+    "type": "Compulsory"
+  },
+  {
+    "code": "CSS 223",
+    "title": "Democracy and Governance of Security Sector",
+    "units": null,
+    "type": "Compulsory"
+  },
+  {
+    "code": "GST 203",
+    "title": "Feasibility Plan and Investment Decision Making",
+    "units": 1,
+    "type": "Compulsory"
+  },
+  {
+    "code": "FSS 101",
+    "title": "Mathematics for the Social Sciences",
+    "units": 3,
+    "type": "Compulsory"
+  },
+  {
+    "code": "SOC 205",
+    "title": "Introduction to Social Inequality",
+    "units": 2,
+    "type": "Elective"
+  },
+  {
+    "code": "SOC 211",
+    "title": "The Military and the State",
+    "units": 2,
+    "type": "Elective"
+  },
+  {
+    "code": "SOC 207",
+    "title": "Introduction to Population Analysis",
+    "units": 2,
+    "type": "Elective"
+  },
+  {
+    "code": "PCS 207",
+    "title": "Understanding Conflict and War in a Global Context",
+    "units": 2,
+    "type": "Elective"
+  },
+  {
+    "code": "CSS 215",
+    "title": "Traffic Criminology, Legislation and Administration in Nigeria",
+    "units": 2,
+    "type": "Elective"
+  },
+  {
+    "code": "CSS 217",
+    "title": "Sociology of Punishment and Corrections",
+    "units": 2,
+    "type": "Elective"
+  },
+  {
+    "code": "CSS 213",
+    "title": "Comparative National Security Policy and Strategy",
+    "units": 2,
+    "type": "Elective"
+  }
+]
