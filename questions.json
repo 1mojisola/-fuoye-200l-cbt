@@ -1,0 +1,50 @@
+[
+  {
+    "id": "CSS207-001",
+    "courseCode": "CSS 207",
+    "topic": "Foundations of criminology",
+    "difficulty": "Easy",
+    "question": "Which statement best describes the sociological study of crime?",
+    "options": [
+      "It examines crime only as an individual biological condition.",
+      "It studies how social relationships, institutions and conditions shape crime and responses to it.",
+      "It deals exclusively with punishment.",
+      "It studies only forensic laboratory methods."
+    ],
+    "answer": 1,
+    "explanation": "The sociological approach examines crime in relation to society. It considers social structures, relationships, institutions, inequality, culture and how communities define and respond to behaviour.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS207-002",
+    "courseCode": "CSS 207",
+    "topic": "Social institutions",
+    "difficulty": "Easy",
+    "question": "In sociology, a social institution is best understood as:",
+    "options": [
+      "A temporary gathering without shared expectations.",
+      "An organised pattern of beliefs, roles and practices that meets important social needs.",
+      "A building used only by government officials.",
+      "An officer's personal opinion."
+    ],
+    "answer": 1,
+    "explanation": "A social institution is an established system of norms, roles and practices organised around important social needs, such as family, education, religion, the economy and government.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS207-003",
+    "courseCode": "CSS 207",
+    "topic": "Social explanations",
+    "difficulty": "Medium",
+    "question": "A researcher studies differences in crime across neighbourhoods by examining unemployment, social organisation and access to services. Which approach is this?",
+    "options": [
+      "A purely individual-level explanation.",
+      "A sociological approach examining social conditions.",
+      "A laboratory-only forensic approach.",
+      "A purely anatomical explanation."
+    ],
+    "answer": 1,
+    "explanation": "The researcher is examining how features of social environments may be associated with crime patterns. This is a sociological approach; association alone does not prove causation.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  }
+]
