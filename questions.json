@@ -46,5 +46,581 @@
     "answer": 1,
     "explanation": "The researcher is examining how features of social environments may be associated with crime patterns. This is a sociological approach; association alone does not prove causation.",
     "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-001",
+    "courseCode": "CSS 217",
+    "topic": "Correctional system",
+    "difficulty": "Easy",
+    "question": "What is the correctional system primarily responsible for?",
+    "options": [
+      "Administering custodial sentences and community-based correctional programmes",
+      "Making criminal laws",
+      "Investigating all reported offences",
+      "Conducting criminal trials"
+    ],
+    "answer": 0,
+    "explanation": "The correctional system administers sentences after conviction, including imprisonment and community supervision such as probation and parole.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-002",
+    "courseCode": "CSS 217",
+    "topic": "Correctional classification",
+    "difficulty": "Easy",
+    "question": "What is the main purpose of correctional classification?",
+    "options": [
+      "To determine guilt",
+      "To match a person's assessed risk and needs with an appropriate level of custody or supervision",
+      "To increase every inmate's sentence",
+      "To separate inmates only by age"
+    ],
+    "answer": 1,
+    "explanation": "Classification assesses security risk and correctional needs so placement and supervision can be appropriate.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-003",
+    "courseCode": "CSS 217",
+    "topic": "Security categories",
+    "difficulty": "Easy",
+    "question": "Which security level is generally designed for people assessed as presenting a high risk of violence or escape?",
+    "options": [
+      "Minimum security",
+      "Open prison",
+      "Maximum security",
+      "Halfway house"
+    ],
+    "answer": 2,
+    "explanation": "Maximum-security institutions use more extensive security and closer supervision for people assessed as higher risk.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-004",
+    "courseCode": "CSS 217",
+    "topic": "Medium security",
+    "difficulty": "Easy",
+    "question": "Which description best fits a medium-security prison?",
+    "options": [
+      "It balances controlled security with access to programmes and institutional activities",
+      "It has no perimeter controls",
+      "It is exclusively for children",
+      "It is a community probation office"
+    ],
+    "answer": 0,
+    "explanation": "Medium-security institutions maintain controlled perimeters while generally allowing more movement and programme participation than maximum-security facilities.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-005",
+    "courseCode": "CSS 217",
+    "topic": "Open prisons",
+    "difficulty": "Medium",
+    "question": "Open prisons are generally intended for:",
+    "options": [
+      "All people awaiting trial without assessment",
+      "Carefully assessed lower-risk inmates managed with fewer physical restrictions",
+      "Only military personnel",
+      "People who have completed every part of their sentence"
+    ],
+    "answer": 1,
+    "explanation": "Open prisons rely on assessment, trust and responsibility to support rehabilitation and reintegration.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-006",
+    "courseCode": "CSS 217",
+    "topic": "Juvenile correction",
+    "difficulty": "Medium",
+    "question": "What should be the central emphasis of juvenile correction?",
+    "options": [
+      "Punishment alone",
+      "Long-term isolation",
+      "Rehabilitation, education, development and reintegration",
+      "Adult-style maximum security for every child"
+    ],
+    "answer": 2,
+    "explanation": "Children's justice should reflect age, maturity and welfare, with education and rehabilitation central.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-007",
+    "courseCode": "CSS 217",
+    "topic": "Probation",
+    "difficulty": "Medium",
+    "question": "A person placed on probation is known as a:",
+    "options": [
+      "Parolee",
+      "Probationer",
+      "Detainee",
+      "Complainant"
+    ],
+    "answer": 1,
+    "explanation": "Probation is community-based supervision ordered by a court; the person supervised is the probationer.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-008",
+    "courseCode": "CSS 217",
+    "topic": "Parole",
+    "difficulty": "Medium",
+    "question": "Parole is best described as:",
+    "options": [
+      "Conditional release from prison after serving the required part of a sentence, where law permits",
+      "A sentence imposed before conviction",
+      "An automatic release for every prisoner",
+      "A form of police bail"
+    ],
+    "answer": 0,
+    "explanation": "Parole allows supervised reintegration after a period of imprisonment and is subject to legal conditions.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-009",
+    "courseCode": "CSS 217",
+    "topic": "Probation vs parole",
+    "difficulty": "Medium",
+    "question": "Which statement correctly distinguishes probation from parole?",
+    "options": [
+      "Probation always follows imprisonment; parole never does",
+      "Both are forms of police arrest",
+      "Probation is community supervision ordered by a court, while parole is conditional release from prison",
+      "Parole is only for children"
+    ],
+    "answer": 2,
+    "explanation": "Probation usually begins as a court disposition instead of immediate imprisonment; parole begins after a period in custody.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-010",
+    "courseCode": "CSS 217",
+    "topic": "Non-custodial measures",
+    "difficulty": "Medium",
+    "question": "Which is an example of a non-custodial correctional measure?",
+    "options": [
+      "Imprisonment in a maximum-security prison",
+      "Community service",
+      "Solitary confinement",
+      "Transfer to a penitentiary"
+    ],
+    "answer": 1,
+    "explanation": "Community service can be imposed as a sentence or as part of a probation order, subject to law.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-011",
+    "courseCode": "CSS 217",
+    "topic": "Women in custody",
+    "difficulty": "Medium",
+    "question": "Which is a specific welfare consideration for women in correctional institutions?",
+    "options": [
+      "Removing access to healthcare",
+      "Providing menstrual hygiene, reproductive healthcare and protection from abuse",
+      "Automatically placing all women in minimum security",
+      "Preventing family contact in every case"
+    ],
+    "answer": 1,
+    "explanation": "Correctional institutions should protect women's health, dignity and safety, including menstrual and reproductive healthcare.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-012",
+    "courseCode": "CSS 217",
+    "topic": "Forensic psychiatric facilities",
+    "difficulty": "Medium",
+    "question": "A forensic psychiatric facility primarily provides:",
+    "options": [
+      "Only punishment for traffic offences",
+      "Psychiatric assessment and treatment where mental health intersects with the justice system",
+      "Ordinary police detention for every suspect",
+      "Military training"
+    ],
+    "answer": 1,
+    "explanation": "These specialised facilities assess and treat people whose mental-health circumstances intersect with criminal justice; detention depends on law and clinical assessment.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-001",
+    "courseCode": "CSS 221",
+    "topic": "Core assumptions",
+    "difficulty": "Easy",
+    "question": "According to the conflict perspective, what is a normal condition of social life?",
+    "options": [
+      "Complete consensus",
+      "Competition and conflict among groups",
+      "The absence of power differences",
+      "Universal agreement on every law"
+    ],
+    "answer": 1,
+    "explanation": "Conflict theorists view competition over scarce resources, status and influence as a normal feature of social life.",
+    "sourceNote": "Based on the supplied CSS 221 Conflict Perspective of Crime assignment. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-002",
+    "courseCode": "CSS 221",
+    "topic": "Law and power",
+    "difficulty": "Easy",
+    "question": "The conflict perspective generally argues that criminal law is:",
+    "options": [
+      "Always a neutral reflection of shared values",
+      "Made and enforced without political influence",
+      "Shaped in part by groups holding political and economic power",
+      "Unrelated to social structure"
+    ],
+    "answer": 2,
+    "explanation": "Conflict theorists ask who makes laws and whose interests those laws serve.",
+    "sourceNote": "Based on the supplied CSS 221 Conflict Perspective of Crime assignment. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-003",
+    "courseCode": "CSS 221",
+    "topic": "George Vold",
+    "difficulty": "Easy",
+    "question": "Who is associated with Group Conflict Theory of Crime?",
+    "options": [
+      "George B. Vold",
+      "Émile Durkheim",
+      "Cesare Lombroso",
+      "Robert Merton"
+    ],
+    "answer": 0,
+    "explanation": "George B. Vold presented group conflict theory in Theoretical Criminology (1958).",
+    "sourceNote": "Based on the supplied CSS 221 Conflict Perspective of Crime assignment. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-004",
+    "courseCode": "CSS 221",
+    "topic": "Group formation",
+    "difficulty": "Easy",
+    "question": "In Vold's theory, groups are primarily formed around:",
+    "options": [
+      "Shared interests and needs",
+      "Random individual behaviour only",
+      "Court judgments",
+      "Prison classifications"
+    ],
+    "answer": 0,
+    "explanation": "People organise into groups to pursue common interests and needs collectively.",
+    "sourceNote": "Based on the supplied CSS 221 Conflict Perspective of Crime assignment. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-005",
+    "courseCode": "CSS 221",
+    "topic": "Group conflict",
+    "difficulty": "Medium",
+    "question": "According to Vold, how can a powerful group influence criminal law?",
+    "options": [
+      "By removing all laws",
+      "By shaping legislation to protect its interests and restrain rivals",
+      "By preventing all political competition",
+      "By abolishing the courts"
+    ],
+    "answer": 1,
+    "explanation": "Winning or influential groups may use law-making and enforcement to protect their position.",
+    "sourceNote": "Based on the supplied CSS 221 Conflict Perspective of Crime assignment. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-006",
+    "courseCode": "CSS 221",
+    "topic": "Criminalisation",
+    "difficulty": "Medium",
+    "question": "In group conflict theory, whose behaviour is more likely to be criminalised?",
+    "options": [
+      "Only members of the most powerful group",
+      "People who never join groups",
+      "Groups that lose political struggles and have less power",
+      "All groups equally in every circumstance"
+    ],
+    "answer": 2,
+    "explanation": "Vold argues that less powerful groups may find their behaviour defined as criminal by laws shaped by dominant groups.",
+    "sourceNote": "Based on the supplied CSS 221 Conflict Perspective of Crime assignment. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-007",
+    "courseCode": "CSS 221",
+    "topic": "Thorsten Sellin",
+    "difficulty": "Medium",
+    "question": "Thorsten Sellin's Culture Conflict and Crime emphasises:",
+    "options": [
+      "Biological inheritance",
+      "Conflicts between the conduct norms of different cultural groups",
+      "Prison architecture",
+      "The deterrent effect of sentencing"
+    ],
+    "answer": 1,
+    "explanation": "Sellin argued that one group's norms may be written into law while another group's norms are criminalised.",
+    "sourceNote": "Based on the supplied CSS 221 Conflict Perspective of Crime assignment. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-008",
+    "courseCode": "CSS 221",
+    "topic": "Austin Turk",
+    "difficulty": "Medium",
+    "question": "Austin Turk's contribution focuses particularly on:",
+    "options": [
+      "Authority relationships and conditions under which conflict becomes criminalisation",
+      "Correctional classification",
+      "The history of women's prisons",
+      "Financial security"
+    ],
+    "answer": 0,
+    "explanation": "Turk examines conflict between authorities and subjects, including power gaps and differences in norms.",
+    "sourceNote": "Based on the supplied CSS 221 Conflict Perspective of Crime assignment. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-009",
+    "courseCode": "CSS 221",
+    "topic": "Niger Delta",
+    "difficulty": "Medium",
+    "question": "How does the supplied assignment use the Niger Delta as an illustration of group conflict?",
+    "options": [
+      "As a conflict unrelated to resources",
+      "As a struggle involving resource control, environmental costs and political claims",
+      "As proof that all protests are ordinary crime",
+      "As an example of prison parole"
+    ],
+    "answer": 1,
+    "explanation": "The assignment discusses host communities' claims about oil wealth, environmental harm and resource control.",
+    "sourceNote": "Based on the supplied CSS 221 Conflict Perspective of Crime assignment. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-010",
+    "courseCode": "CSS 221",
+    "topic": "Theory criticism",
+    "difficulty": "Medium",
+    "question": "Which is a major criticism of Vold's group conflict theory?",
+    "options": [
+      "It explains every type of crime equally well",
+      "It has no concern with law",
+      "It explains a limited range of offences and is difficult to test empirically",
+      "It ignores groups entirely"
+    ],
+    "answer": 2,
+    "explanation": "Many offences, such as domestic violence and ordinary burglary, do not involve organised groups competing for political power.",
+    "sourceNote": "Based on the supplied CSS 221 Conflict Perspective of Crime assignment. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-011",
+    "courseCode": "CSS 221",
+    "topic": "Consensus comparison",
+    "difficulty": "Medium",
+    "question": "How does the conflict perspective differ from consensus theories?",
+    "options": [
+      "It treats conflict as normal and questions whose interests law serves",
+      "It assumes all citizens agree on all laws",
+      "It explains crime only through biology",
+      "It rejects the existence of social groups"
+    ],
+    "answer": 0,
+    "explanation": "Conflict theory shifts attention from why individuals break agreed rules to how rules are made and enforced amid unequal power.",
+    "sourceNote": "Based on the supplied CSS 221 Conflict Perspective of Crime assignment. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-012",
+    "courseCode": "CSS 221",
+    "topic": "Policy implication",
+    "difficulty": "Medium",
+    "question": "What response to group-based insecurity is consistent with the assignment's policy implications?",
+    "options": [
+      "Rely exclusively on force",
+      "Ignore grievances over resources",
+      "Combine security responses with dialogue and fair arrangements addressing grievances",
+      "Criminalise every form of protest"
+    ],
+    "answer": 2,
+    "explanation": "The assignment argues that grievances require negotiation and fair arrangements, not policing alone.",
+    "sourceNote": "Based on the supplied CSS 221 Conflict Perspective of Crime assignment. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-001",
+    "courseCode": "CSS 223",
+    "topic": "Meaning of security",
+    "difficulty": "Easy",
+    "question": "In the supplied CSS 223 notes, security is described most broadly as a condition in which people can:",
+    "options": [
+      "Enjoy freedom, peace, safety, rights and access to basic necessities",
+      "Avoid all participation in governance",
+      "Depend only on private guards",
+      "Live without any laws"
+    ],
+    "answer": 0,
+    "explanation": "The course notes define security holistically, including safety, participation, fundamental rights, resources and basic necessities.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-002",
+    "courseCode": "CSS 223",
+    "topic": "Public security",
+    "difficulty": "Easy",
+    "question": "Which feature distinguishes public security agencies in the course notes?",
+    "options": [
+      "They are funded only by individual clients",
+      "They are government-funded and have law-enforcement authority, including arrest powers",
+      "They protect only one private building",
+      "They have no public jurisdiction"
+    ],
+    "answer": 1,
+    "explanation": "Public security agencies serve the general public and exercise legal powers under the constitution and law.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-003",
+    "courseCode": "CSS 223",
+    "topic": "Private security",
+    "difficulty": "Easy",
+    "question": "Private security agencies are generally:",
+    "options": [
+      "Government courts",
+      "Fee-for-service providers focused on clients and specific property or persons",
+      "Agencies with the same broad powers as police",
+      "Responsible for making criminal laws"
+    ],
+    "answer": 1,
+    "explanation": "Private security is client-focused and generally lacks the public arrest powers of state law-enforcement agencies.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-004",
+    "courseCode": "CSS 223",
+    "topic": "Democracy",
+    "difficulty": "Easy",
+    "question": "Democracy is described in the notes as a system in which ultimate political power rests with:",
+    "options": [
+      "The military alone",
+      "A hereditary monarch",
+      "The people",
+      "Private companies"
+    ],
+    "answer": 2,
+    "explanation": "Democracy places ultimate sovereignty in the people, commonly exercised through elections and other participatory procedures.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-005",
+    "courseCode": "CSS 223",
+    "topic": "Good governance",
+    "difficulty": "Medium",
+    "question": "Which combination is identified in the notes as components of good governance?",
+    "options": [
+      "Good leadership, accountability and transparency",
+      "Secrecy, arbitrary power and patronage",
+      "Military command, censorship and detention",
+      "Wealth, status and inheritance"
+    ],
+    "answer": 0,
+    "explanation": "The lecture notes identify good leadership, accountability and transparency as central components.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-006",
+    "courseCode": "CSS 223",
+    "topic": "Accountability",
+    "difficulty": "Medium",
+    "question": "A government demonstrates accountability in a democratic system when it:",
+    "options": [
+      "Refuses to accept election results",
+      "Gives account to the people and accepts a lawful transfer of power after losing an election",
+      "Prevents criticism",
+      "Keeps public spending secret"
+    ],
+    "answer": 1,
+    "explanation": "Accountability includes responsiveness to citizens and willingness to transfer power after losing a free and fair election.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-007",
+    "courseCode": "CSS 223",
+    "topic": "Transparency",
+    "difficulty": "Medium",
+    "question": "Which practice best illustrates transparency in public projects?",
+    "options": [
+      "Secretly changing project costs",
+      "Awarding contracts without competition",
+      "Open tendering and clearly specified project costs",
+      "Withholding all project information"
+    ],
+    "answer": 2,
+    "explanation": "Transparency requires open, verifiable government processes, including competitive tendering and clear project costs.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-008",
+    "courseCode": "CSS 223",
+    "topic": "Rule of law",
+    "difficulty": "Medium",
+    "question": "The supremacy of law means that:",
+    "options": [
+      "Government officials are above the law",
+      "Law, rather than arbitrary personal power, governs public action",
+      "Only ordinary citizens are subject to law",
+      "A future law can automatically criminalise past lawful conduct"
+    ],
+    "answer": 1,
+    "explanation": "The rule of law requires public action to have a legal basis and rejects arbitrary power.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-009",
+    "courseCode": "CSS 223",
+    "topic": "Equality before law",
+    "difficulty": "Medium",
+    "question": "The principle of equality before the law means:",
+    "options": [
+      "A person's rank should determine the court used",
+      "Public officials cannot be prosecuted",
+      "People should receive equal treatment under the law regardless of status",
+      "Only elected officials have legal rights"
+    ],
+    "answer": 2,
+    "explanation": "No person should receive preferential treatment before the law because of rank or status.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-010",
+    "courseCode": "CSS 223",
+    "topic": "Fair hearing",
+    "difficulty": "Medium",
+    "question": "Which constitutional provision is identified in the notes as protecting fair hearing in Nigeria?",
+    "options": [
+      "Section 36(1) of the 1999 Constitution",
+      "Section 1(1) of the Criminal Code",
+      "Section 12 of the Evidence Act",
+      "Section 45 of the Police Act"
+    ],
+    "answer": 0,
+    "explanation": "The notes refer to Section 36(1), which protects fair hearing in the determination of civil rights and obligations.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-011",
+    "courseCode": "CSS 223",
+    "topic": "Judicial independence",
+    "difficulty": "Medium",
+    "question": "Which action would undermine judicial independence?",
+    "options": [
+      "Judges deciding cases impartially",
+      "The executive attempting to dictate how courts decide cases",
+      "Courts reviewing legality of government action",
+      "Judges resisting improper rewards"
+    ],
+    "answer": 1,
+    "explanation": "Interference by the executive or legislature with judicial decision-making threatens independence and impartiality.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-012",
+    "courseCode": "CSS 223",
+    "topic": "Security sector governance",
+    "difficulty": "Medium",
+    "question": "Security Sector Governance (SSG) mainly concerns:",
+    "options": [
+      "Ongoing mechanisms for oversight, management and accountability of security institutions",
+      "Only purchasing weapons",
+      "Replacing all civilian authorities with military commanders",
+      "Managing private businesses alone"
+    ],
+    "answer": 0,
+    "explanation": "The notes describe SSG as the continuing processes through which legitimate institutions oversee and hold security agencies accountable.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
   }
 ]
