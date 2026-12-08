@@ -4341,7 +4341,7 @@
     "courseCode": "CSS 203",
     "topic": "Formation of the Nigeria Police Force",
     "difficulty": "Easy",
-    "question": "In which year were the Northern and Southern Nigeria Police forces merged to form the Nigeria Police Force?",
+    "question": "In which year were the Northern and Southern regional police forces formally merged to create a single national Nigeria Police Force?",
     "options": [
       "1861",
       "1914",
@@ -4349,8 +4349,8 @@
       "1960"
     ],
     "answer": 2,
-    "explanation": "The Northern and Southern police forces continued to operate separately after the 1914 amalgamation of the territories and were merged to form the Nigeria Police Force in 1930.",
-    "sourceNote": "Based on the Nigeria Police Force's published history. Original practice question; not an official past question."
+    "explanation": "The 1914 amalgamation brought the territories together for administrative purposes, but the Northern and Southern regional police forces continued separately. They were formally merged into the national Nigeria Police Force in 1930.",
+    "sourceNote": "Based on the Nigeria Police Force's official history. Distinguishes the 1914 territorial amalgamation from the 1930 formation of a single national police force."
   },
   {
     "id": "CSS203-018",
@@ -4421,7 +4421,7 @@
     "courseCode": "CSS 209",
     "topic": "Advance-fee fraud",
     "difficulty": "Easy",
-    "question": "Advance-fee fraud in Nigeria is commonly associated with which section of the Criminal Code tradition and popular label?",
+    "question": "Advance-fee fraud in Nigeria is popularly known by which label?",
     "options": [
       "419",
       "420",
@@ -4429,8 +4429,8 @@
       "418"
     ],
     "answer": 0,
-    "explanation": "Advance-fee fraud is widely known in Nigeria as '419', a reference to section 419 of the Criminal Code. The precise applicable offence and statute depend on the facts and current law.",
-    "sourceNote": "Original practice question; legal references should be checked against the applicable current statute."
+    "explanation": "Advance-fee fraud is popularly known in Nigeria as '419'. The label is commonly associated with section 419 of the Criminal Code, although the precise offence and applicable statute depend on the facts and current law.",
+    "sourceNote": "The EFCC describes advance-fee fraud as popularly known as 419. This is an introductory label question, not legal advice."
   },
   {
     "id": "CSS211-016",
