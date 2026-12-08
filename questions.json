@@ -2974,5 +2974,245 @@
     "answer": 0,
     "explanation": "Variance measures dispersion by averaging squared deviations from the mean (with the precise denominator depending on whether the data are treated as a population or sample).",
     "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-001",
+    "courseCode": "SOC 205",
+    "topic": "Meaning of social inequality",
+    "difficulty": "Easy",
+    "question": "Social inequality refers to:",
+    "options": [
+      "Unequal access to valued resources, opportunities, rights or social rewards",
+      "The fact that all people have different hobbies",
+      "Any difference in personal taste",
+      "The existence of different geographical locations"
+    ],
+    "answer": 0,
+    "explanation": "Social inequality describes patterned differences in access to resources, opportunities, power and social rewards among individuals or groups.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-002",
+    "courseCode": "SOC 205",
+    "topic": "Dimensions of inequality",
+    "difficulty": "Easy",
+    "question": "Which of the following is a major dimension of social inequality?",
+    "options": [
+      "Economic inequality",
+      "Differences in favourite colours",
+      "Differences in handwriting styles",
+      "Personal food preferences"
+    ],
+    "answer": 0,
+    "explanation": "Economic inequality concerns unequal access to income, wealth and material resources. Other dimensions include political, educational, gender and health inequalities.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-003",
+    "courseCode": "SOC 205",
+    "topic": "Income and wealth",
+    "difficulty": "Medium",
+    "question": "What is the difference between income and wealth?",
+    "options": [
+      "Income is money received over a period, while wealth is the value of assets owned minus liabilities",
+      "Income and wealth always mean exactly the same thing",
+      "Wealth refers only to monthly salary",
+      "Income includes only land and buildings"
+    ],
+    "answer": 0,
+    "explanation": "Income is a flow of money received over time, while wealth is a stock of assets, usually measured net of debts, at a particular time.",
+    "sourceNote": "Original practice question based on basic social and economic concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-004",
+    "courseCode": "SOC 205",
+    "topic": "Social stratification",
+    "difficulty": "Easy",
+    "question": "Social stratification is best described as:",
+    "options": [
+      "The structured ranking of groups in a society into unequal layers",
+      "The movement of people between towns",
+      "The process of conducting a population census",
+      "The classification of plants by species"
+    ],
+    "answer": 0,
+    "explanation": "Social stratification refers to relatively enduring patterns of social ranking that distribute resources, status and power unequally.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-005",
+    "courseCode": "SOC 205",
+    "topic": "Social class",
+    "difficulty": "Easy",
+    "question": "In sociological analysis, social class is commonly associated with differences in:",
+    "options": [
+      "Economic position, occupation, income and access to resources",
+      "Eye colour alone",
+      "Personal music preferences",
+      "The order in which people are born"
+    ],
+    "answer": 0,
+    "explanation": "Social class is often examined through economic position, occupation, income, wealth and related life chances.",
+    "sourceNote": "Original practice question based on introductory sociology; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-006",
+    "courseCode": "SOC 205",
+    "topic": "Ascribed status",
+    "difficulty": "Medium",
+    "question": "Which is an example of an ascribed status?",
+    "options": [
+      "A social position assigned at birth or without being chosen by the individual",
+      "A job earned after completing professional training",
+      "An elected political office",
+      "A university degree obtained through study"
+    ],
+    "answer": 0,
+    "explanation": "Ascribed status is generally assigned rather than achieved, often through circumstances such as family background or birth.",
+    "sourceNote": "Original practice question based on sociological concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-007",
+    "courseCode": "SOC 205",
+    "topic": "Achieved status",
+    "difficulty": "Easy",
+    "question": "Which of the following is an example of an achieved status?",
+    "options": [
+      "Becoming a university graduate through study",
+      "Being born into a particular family",
+      "Being assigned a birth position",
+      "Belonging to an age group by birth"
+    ],
+    "answer": 0,
+    "explanation": "Achieved status is acquired through an individual's actions, choices or accomplishments, such as earning a qualification or entering an occupation.",
+    "sourceNote": "Original practice question based on sociological concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-008",
+    "courseCode": "SOC 205",
+    "topic": "Social mobility",
+    "difficulty": "Medium",
+    "question": "Intergenerational social mobility refers to:",
+    "options": [
+      "A change in social position between parents and their children",
+      "A person's daily movement between home and work",
+      "Movement from one neighbourhood to another without a change in status",
+      "A change in weather conditions across generations"
+    ],
+    "answer": 0,
+    "explanation": "Intergenerational mobility compares the social or economic position of children with that of their parents.",
+    "sourceNote": "Original practice question based on social stratification; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-009",
+    "courseCode": "SOC 205",
+    "topic": "Horizontal mobility",
+    "difficulty": "Medium",
+    "question": "A teacher moves from one school to another in a similar position and pay grade. This is most likely:",
+    "options": [
+      "Horizontal social mobility",
+      "Downward social mobility",
+      "Upward social mobility",
+      "Intergenerational mobility"
+    ],
+    "answer": 0,
+    "explanation": "Horizontal mobility involves movement between positions of broadly similar social rank, without a significant upward or downward change in status.",
+    "sourceNote": "Original practice question based on social mobility; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-010",
+    "courseCode": "SOC 205",
+    "topic": "Education and inequality",
+    "difficulty": "Medium",
+    "question": "How can unequal access to quality education contribute to social inequality?",
+    "options": [
+      "It can produce unequal qualifications and employment opportunities",
+      "It automatically removes differences in income",
+      "It guarantees equal access to political power",
+      "It makes social background irrelevant in every society"
+    ],
+    "answer": 0,
+    "explanation": "Differences in educational access and quality can affect qualifications, skills, employment prospects and later income, helping reproduce inequality.",
+    "sourceNote": "Original practice question based on education and social inequality; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-011",
+    "courseCode": "SOC 205",
+    "topic": "Gender inequality",
+    "difficulty": "Easy",
+    "question": "Gender inequality occurs when:",
+    "options": [
+      "People experience unequal treatment, opportunities or rewards because of gender",
+      "Everyone has different personal interests",
+      "People live in different regions",
+      "Individuals choose different careers freely"
+    ],
+    "answer": 0,
+    "explanation": "Gender inequality involves systematic differences in rights, opportunities, treatment or outcomes associated with gender.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-012",
+    "courseCode": "SOC 205",
+    "topic": "Poverty and inequality",
+    "difficulty": "Medium",
+    "question": "Which statement best distinguishes poverty from inequality?",
+    "options": [
+      "Poverty concerns deprivation below an acceptable standard, while inequality concerns how resources or opportunities are distributed across people",
+      "Poverty and inequality are identical concepts",
+      "Inequality exists only when everyone is poor",
+      "Poverty measures only differences in political opinions"
+    ],
+    "answer": 0,
+    "explanation": "Poverty focuses on whether people lack resources needed to meet basic needs, whereas inequality examines disparities in distribution. A society can have one or both.",
+    "sourceNote": "Original practice question based on social policy concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-013",
+    "courseCode": "SOC 205",
+    "topic": "Discrimination",
+    "difficulty": "Easy",
+    "question": "Discrimination is best described as:",
+    "options": [
+      "Unfair treatment of a person or group based on characteristics such as ethnicity, sex, religion or disability",
+      "Any difference in people's abilities",
+      "The fair application of the same rules to everyone",
+      "A statistical method for grouping data"
+    ],
+    "answer": 0,
+    "explanation": "Discrimination involves unjust or unequal treatment based on group membership or personal characteristics and can restrict access to opportunities and services.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-014",
+    "courseCode": "SOC 205",
+    "topic": "Structural inequality",
+    "difficulty": "Medium",
+    "question": "Structural inequality refers to:",
+    "options": [
+      "Disadvantages embedded in social institutions, rules and established practices",
+      "A single disagreement between two friends",
+      "Differences caused only by individual preference",
+      "A temporary difference in daily schedules"
+    ],
+    "answer": 0,
+    "explanation": "Structural inequality arises when institutional arrangements and established practices systematically advantage some groups and disadvantage others.",
+    "sourceNote": "Original practice question based on sociological analysis; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC205-015",
+    "courseCode": "SOC 205",
+    "topic": "Reducing inequality",
+    "difficulty": "Medium",
+    "question": "Which policy approach is most likely to help reduce social inequality?",
+    "options": [
+      "Improving fair access to quality education, healthcare, decent work and social protection",
+      "Restricting essential services to already advantaged groups",
+      "Removing all protections against workplace discrimination",
+      "Preventing disadvantaged communities from participating in decisions"
+    ],
+    "answer": 0,
+    "explanation": "Policies that expand fair access to essential services, decent employment, social protection and participation can help reduce unequal life chances.",
+    "sourceNote": "Original practice question based on social policy principles; not an official FUOYE past question."
   }
 ]
