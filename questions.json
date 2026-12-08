@@ -2734,5 +2734,245 @@
     "answer": 0,
     "explanation": "Intelligence work should operate within the law and be subject to appropriate safeguards and oversight, balancing legitimate security needs with fundamental rights.",
     "sourceNote": "Original practice question based on democratic security governance; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-001",
+    "courseCode": "FSS 101",
+    "topic": "Arithmetic and social data",
+    "difficulty": "Easy",
+    "question": "A researcher records 18 male respondents and 22 female respondents. How many respondents took part in the study?",
+    "options": [
+      "40",
+      "38",
+      "42",
+      "44"
+    ],
+    "answer": 0,
+    "explanation": "Add the two groups: 18 + 22 = 40 respondents.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-002",
+    "courseCode": "FSS 101",
+    "topic": "Fractions",
+    "difficulty": "Easy",
+    "question": "What is 3/4 expressed as a percentage?",
+    "options": [
+      "75%",
+      "25%",
+      "34%",
+      "80%"
+    ],
+    "answer": 0,
+    "explanation": "Convert the fraction to a percentage: (3 ÷ 4) × 100 = 75%.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-003",
+    "courseCode": "FSS 101",
+    "topic": "Ratio",
+    "difficulty": "Medium",
+    "question": "The ratio of urban to rural respondents in a survey is 2:3. If there are 50 respondents, how many are from rural areas?",
+    "options": [
+      "30",
+      "20",
+      "25",
+      "35"
+    ],
+    "answer": 0,
+    "explanation": "The ratio has 2 + 3 = 5 parts. Each part is 50 ÷ 5 = 10, so rural respondents = 3 × 10 = 30.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-004",
+    "courseCode": "FSS 101",
+    "topic": "Percentage change",
+    "difficulty": "Medium",
+    "question": "A community's population increases from 800 to 1,000. What is the percentage increase?",
+    "options": [
+      "25%",
+      "20%",
+      "15%",
+      "30%"
+    ],
+    "answer": 0,
+    "explanation": "The increase is 1,000 − 800 = 200. Percentage increase = (200 ÷ 800) × 100 = 25%.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-005",
+    "courseCode": "FSS 101",
+    "topic": "Mean",
+    "difficulty": "Easy",
+    "question": "The scores of five students are 4, 6, 8, 10 and 12. What is the mean score?",
+    "options": [
+      "8",
+      "6",
+      "10",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Mean = total of observations ÷ number of observations. (4 + 6 + 8 + 10 + 12) ÷ 5 = 40 ÷ 5 = 8.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-006",
+    "courseCode": "FSS 101",
+    "topic": "Median",
+    "difficulty": "Easy",
+    "question": "Find the median of these values: 3, 7, 9, 11, 15.",
+    "options": [
+      "9",
+      "7",
+      "11",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "The values are already arranged in order. The middle, third value is 9.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-007",
+    "courseCode": "FSS 101",
+    "topic": "Mode",
+    "difficulty": "Easy",
+    "question": "What is the mode of the set 2, 4, 4, 5, 7, 4, 8?",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "The mode is the value that occurs most frequently. The number 4 appears three times.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-008",
+    "courseCode": "FSS 101",
+    "topic": "Range",
+    "difficulty": "Easy",
+    "question": "What is the range of the values 12, 18, 21, 25 and 30?",
+    "options": [
+      "18",
+      "12",
+      "15",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "Range = highest value − lowest value = 30 − 12 = 18.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-009",
+    "courseCode": "FSS 101",
+    "topic": "Simple interest",
+    "difficulty": "Medium",
+    "question": "Calculate the simple interest on ₦20,000 at 5% per annum for 2 years.",
+    "options": [
+      "₦2,000",
+      "₦1,000",
+      "₦4,000",
+      "₦22,000"
+    ],
+    "answer": 0,
+    "explanation": "Simple interest I = PRT/100 = 20,000 × 5 × 2 ÷ 100 = ₦2,000.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-010",
+    "courseCode": "FSS 101",
+    "topic": "Solving a linear equation",
+    "difficulty": "Easy",
+    "question": "If 3x + 5 = 20, what is the value of x?",
+    "options": [
+      "5",
+      "3",
+      "10",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "Subtract 5 from both sides: 3x = 15. Divide by 3: x = 5.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-011",
+    "courseCode": "FSS 101",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "A bag contains 3 red balls and 2 blue balls. What is the probability of selecting a blue ball at random?",
+    "options": [
+      "2/5",
+      "3/5",
+      "1/2",
+      "1/5"
+    ],
+    "answer": 0,
+    "explanation": "Probability = favourable outcomes ÷ total possible outcomes. There are 2 blue balls out of 5 balls, so the probability is 2/5.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-012",
+    "courseCode": "FSS 101",
+    "topic": "Weighted average",
+    "difficulty": "Medium",
+    "question": "A student scores 60 in a test worth 40% and 80 in an examination worth 60%. What is the weighted overall score?",
+    "options": [
+      "72",
+      "70",
+      "68",
+      "74"
+    ],
+    "answer": 0,
+    "explanation": "Weighted score = (60 × 0.40) + (80 × 0.60) = 24 + 48 = 72.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-013",
+    "courseCode": "FSS 101",
+    "topic": "Frequency distribution",
+    "difficulty": "Easy",
+    "question": "In a frequency table, what does frequency represent?",
+    "options": [
+      "The number of times a value or category occurs",
+      "The difference between the highest and lowest values",
+      "The average of all observations",
+      "The total number of variables in a study"
+    ],
+    "answer": 0,
+    "explanation": "Frequency is the count of observations falling into a particular value or category.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-014",
+    "courseCode": "FSS 101",
+    "topic": "Reading percentages",
+    "difficulty": "Medium",
+    "question": "If 35 out of 140 respondents support a proposal, what percentage support it?",
+    "options": [
+      "25%",
+      "20%",
+      "30%",
+      "35%"
+    ],
+    "answer": 0,
+    "explanation": "Percentage = (35 ÷ 140) × 100 = 25%.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "FSS101-015",
+    "courseCode": "FSS 101",
+    "topic": "Variance concept",
+    "difficulty": "Medium",
+    "question": "In statistics, variance is a measure of:",
+    "options": [
+      "How widely observations are spread around their mean",
+      "The most frequently occurring observation",
+      "The middle observation only",
+      "The total number of observations"
+    ],
+    "answer": 0,
+    "explanation": "Variance measures dispersion by averaging squared deviations from the mean (with the precise denominator depending on whether the data are treated as a population or sample).",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
   }
 ]
