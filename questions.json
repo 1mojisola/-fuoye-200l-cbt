@@ -622,5 +622,197 @@
     "answer": 0,
     "explanation": "The notes describe SSG as the continuing processes through which legitimate institutions oversee and hold security agencies accountable.",
     "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS207-004",
+    "courseCode": "CSS 207",
+    "topic": "Social norms and deviance",
+    "difficulty": "Easy",
+    "question": "In sociological terms, deviance refers to behaviour that:",
+    "options": [
+      "Always violates the criminal law",
+      "Departs from the norms or expectations of a social group",
+      "Is biologically inherited",
+      "Occurs only in public places"
+    ],
+    "answer": 1,
+    "explanation": "Deviance is behaviour that violates or departs from social norms. Some deviant acts are criminal, but not every deviant act is illegal.",
+    "sourceNote": "Original introductory practice question based on general sociological criminology concepts; not an official past question."
+  },
+  {
+    "id": "CSS207-005",
+    "courseCode": "CSS 207",
+    "topic": "Social norms and deviance",
+    "difficulty": "Easy",
+    "question": "Which statement best distinguishes crime from deviance?",
+    "options": [
+      "Crime is behaviour prohibited by criminal law, while deviance is defined in relation to social norms",
+      "Crime and deviance always mean exactly the same thing",
+      "Deviance is always more serious than crime",
+      "Crime is defined only by religious beliefs"
+    ],
+    "answer": 0,
+    "explanation": "Crime is a legal category involving conduct prohibited by criminal law. Deviance is broader and concerns departures from social norms; the categories may overlap but are not identical.",
+    "sourceNote": "Original introductory practice question based on general sociological criminology concepts; not an official past question."
+  },
+  {
+    "id": "CSS207-006",
+    "courseCode": "CSS 207",
+    "topic": "Socialisation",
+    "difficulty": "Easy",
+    "question": "Which agent of socialisation is commonly a child's earliest influence on behaviour and values?",
+    "options": [
+      "The stock exchange",
+      "The family",
+      "The prison system",
+      "The electoral commission"
+    ],
+    "answer": 1,
+    "explanation": "The family is commonly a primary agent of socialisation, introducing children to language, norms, values and expected roles. Other agents include schools, peers, religion and the media.",
+    "sourceNote": "Original introductory practice question based on general sociological criminology concepts; not an official past question."
+  },
+  {
+    "id": "CSS207-007",
+    "courseCode": "CSS 207",
+    "topic": "Differential association",
+    "difficulty": "Medium",
+    "question": "Differential association theory is most closely associated with which explanation of criminal behaviour?",
+    "options": [
+      "Crime is learned through interaction and communication with others",
+      "Crime is caused only by inherited physical traits",
+      "Crime occurs only during economic recessions",
+      "Crime is unrelated to social relationships"
+    ],
+    "answer": 0,
+    "explanation": "Edwin Sutherland's differential association theory argues that criminal behaviour is learned through interaction, especially communication within close groups. Learning can include techniques and attitudes that favour law violation.",
+    "sourceNote": "Original introductory practice question based on general sociological criminology concepts; not an official past question."
+  },
+  {
+    "id": "CSS207-008",
+    "courseCode": "CSS 207",
+    "topic": "Strain theory",
+    "difficulty": "Medium",
+    "question": "In Robert Merton's strain theory, strain may arise when:",
+    "options": [
+      "People have no social relationships",
+      "There is a gap between culturally approved goals and legitimate means of achieving them",
+      "All members of society have equal opportunities",
+      "Criminal laws are never enforced"
+    ],
+    "answer": 1,
+    "explanation": "Merton's theory links some forms of deviance to tension between socially valued goals and unequal access to legitimate means of reaching them. His modes of adaptation include conformity, innovation, ritualism, retreatism and rebellion.",
+    "sourceNote": "Original introductory practice question based on general sociological criminology concepts; not an official past question."
+  },
+  {
+    "id": "CSS207-009",
+    "courseCode": "CSS 207",
+    "topic": "Social disorganisation",
+    "difficulty": "Medium",
+    "question": "Social disorganisation theory examines how crime may be related to:",
+    "options": [
+      "Weak community institutions and reduced capacity for informal social control",
+      "The number of laws in a country's constitution alone",
+      "A person's blood group",
+      "The design of courtroom furniture"
+    ],
+    "answer": 0,
+    "explanation": "Social disorganisation approaches examine how neighbourhood conditions and weakened social networks or institutions can reduce a community's capacity to maintain shared informal controls. They do not imply that residents are inherently criminal.",
+    "sourceNote": "Original introductory practice question based on general sociological criminology concepts; not an official past question."
+  },
+  {
+    "id": "CSS207-010",
+    "courseCode": "CSS 207",
+    "topic": "Labelling theory",
+    "difficulty": "Medium",
+    "question": "Labelling theory draws attention to the way that:",
+    "options": [
+      "Social reactions and labels can influence identity and later behaviour",
+      "Criminal behaviour is determined only by climate",
+      "Every person given a label will inevitably reoffend",
+      "Police records are the only cause of crime"
+    ],
+    "answer": 0,
+    "explanation": "Labelling theorists study how being publicly defined as deviant can affect a person's identity, opportunities and treatment by others. Labelling does not make future offending inevitable.",
+    "sourceNote": "Original introductory practice question based on general sociological criminology concepts; not an official past question."
+  },
+  {
+    "id": "CSS207-011",
+    "courseCode": "CSS 207",
+    "topic": "Social control theory",
+    "difficulty": "Medium",
+    "question": "Social control theory generally asks why people conform to social rules and suggests that offending may become more likely when:",
+    "options": [
+      "Social bonds and attachments are weak",
+      "All friendships are supportive",
+      "Community relationships are strong",
+      "People participate in legitimate activities"
+    ],
+    "answer": 0,
+    "explanation": "Social control perspectives, including Travis Hirschi's social bond theory, examine attachments, commitment, involvement and belief. Weaker bonds may reduce restraints against offending.",
+    "sourceNote": "Original introductory practice question based on general sociological criminology concepts; not an official past question."
+  },
+  {
+    "id": "CSS207-012",
+    "courseCode": "CSS 207",
+    "topic": "Subculture",
+    "difficulty": "Medium",
+    "question": "A delinquent subculture is best described as:",
+    "options": [
+      "A group culture whose norms may support behaviour that conflicts with wider conventional norms",
+      "A formal court established by statute",
+      "A population with no shared values",
+      "A government department responsible for prisons"
+    ],
+    "answer": 0,
+    "explanation": "Subculture theories examine groups that develop distinct values and expectations. Some delinquent subcultures may reward conduct that conflicts with wider social norms.",
+    "sourceNote": "Original introductory practice question based on general sociological criminology concepts; not an official past question."
+  },
+  {
+    "id": "CSS207-013",
+    "courseCode": "CSS 207",
+    "topic": "Anomie",
+    "difficulty": "Medium",
+    "question": "The concept of anomie is commonly used in sociology to describe:",
+    "options": [
+      "A condition of weakened or unclear normative regulation",
+      "A system of strict military discipline",
+      "A method of collecting fingerprints",
+      "A type of prison sentence"
+    ],
+    "answer": 0,
+    "explanation": "Émile Durkheim used anomie to describe a condition in which social regulation or shared norms become weakened or unclear. Later theorists, including Merton, developed related explanations of deviance.",
+    "sourceNote": "Original introductory practice question based on general sociological criminology concepts; not an official past question."
+  },
+  {
+    "id": "CSS207-014",
+    "courseCode": "CSS 207",
+    "topic": "Research and interpretation",
+    "difficulty": "Medium",
+    "question": "A researcher finds that two neighbourhoods with higher unemployment also report higher crime. What is the most careful conclusion?",
+    "options": [
+      "Unemployment has been proven to cause every offence",
+      "The findings show an association that requires further investigation before causation is claimed",
+      "Crime is caused only by unemployment",
+      "The data are automatically invalid"
+    ],
+    "answer": 1,
+    "explanation": "A correlation or association does not by itself establish causation. Researchers should consider other explanations, measurement quality, time order and relevant social factors.",
+    "sourceNote": "Original introductory practice question based on general sociological research principles; not an official past question."
+  },
+  {
+    "id": "CSS207-015",
+    "courseCode": "CSS 207",
+    "topic": "Crime prevention",
+    "difficulty": "Medium",
+    "question": "Which example best illustrates a community-based approach to crime prevention?",
+    "options": [
+      "Residents, local organisations and public agencies working together to address local safety concerns",
+      "Removing all community participation from safety decisions",
+      "Using punishment as the only possible response",
+      "Ignoring environmental and social conditions"
+    ],
+    "answer": 0,
+    "explanation": "Community-based prevention involves cooperation between residents, organisations and relevant agencies. It can combine local problem-solving, support services and improvements to the environment.",
+    "sourceNote": "Original introductory practice question based on general sociological criminology concepts; not an official past question."
   }
 ]
