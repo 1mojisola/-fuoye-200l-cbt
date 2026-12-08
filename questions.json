@@ -4159,5 +4159,149 @@
     "answer": 0,
     "explanation": "Prevention addresses risk factors before harm occurs through education, safer systems, monitoring and proportionate enforcement.",
     "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-013",
+    "courseCode": "CSS 217",
+    "topic": "Rehabilitation and reintegration",
+    "difficulty": "Medium",
+    "question": "What is a central aim of rehabilitation within a correctional system?",
+    "options": [
+      "To support behavioural change and prepare offenders for lawful community life",
+      "To permanently exclude every offender from society",
+      "To replace all judicial procedures",
+      "To increase the length of every sentence"
+    ],
+    "answer": 0,
+    "explanation": "Rehabilitation seeks to address factors associated with offending and help individuals develop skills and support for successful reintegration.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-014",
+    "courseCode": "CSS 217",
+    "topic": "Restorative justice",
+    "difficulty": "Medium",
+    "question": "Which idea is most closely associated with restorative justice?",
+    "options": [
+      "Repairing harm by involving affected parties where appropriate",
+      "Punishing without considering the harm caused",
+      "Removing victims from the justice process",
+      "Treating every offence as identical"
+    ],
+    "answer": 0,
+    "explanation": "Restorative justice focuses on acknowledging harm, accountability and, where safe and appropriate, repairing relationships or losses.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-015",
+    "courseCode": "CSS 217",
+    "topic": "Non-custodial sanctions",
+    "difficulty": "Medium",
+    "question": "Which of the following is an example of a non-custodial sentence?",
+    "options": [
+      "Imprisonment in a correctional facility",
+      "A community service order",
+      "Detention in a prison cell",
+      "A custodial remand order"
+    ],
+    "answer": 1,
+    "explanation": "Community service is served in the community under conditions set by the law rather than through imprisonment.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-013",
+    "courseCode": "CSS 221",
+    "topic": "Realist perspective",
+    "difficulty": "Medium",
+    "question": "Which assumption is commonly associated with realism in security studies?",
+    "options": [
+      "States operate in an international system without a central world government",
+      "International politics is free from competition",
+      "Only individuals, not states, matter in security",
+      "Military power has no relevance to state behaviour"
+    ],
+    "answer": 0,
+    "explanation": "Realist approaches emphasise states, national interests, power and the absence of a central authority above states.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-014",
+    "courseCode": "CSS 221",
+    "topic": "Liberal institutionalism",
+    "difficulty": "Medium",
+    "question": "How do liberal institutionalist approaches view international institutions?",
+    "options": [
+      "As forums that can facilitate cooperation and reduce uncertainty",
+      "As organisations that always eliminate conflict",
+      "As irrelevant to international relations",
+      "As substitutes for all national governments"
+    ],
+    "answer": 0,
+    "explanation": "Liberal institutionalists argue that institutions and rules can help states cooperate by sharing information, setting expectations and supporting agreements.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-015",
+    "courseCode": "CSS 221",
+    "topic": "Constructivism",
+    "difficulty": "Medium",
+    "question": "What does constructivism emphasise when explaining security policy?",
+    "options": [
+      "The role of ideas, identities, norms and shared meanings",
+      "The idea that geography alone determines every decision",
+      "The claim that institutions never matter",
+      "The view that economic factors are the only cause of conflict"
+    ],
+    "answer": 0,
+    "explanation": "Constructivism examines how social ideas, identities and norms shape how actors understand threats and define their interests.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-013",
+    "courseCode": "CSS 223",
+    "topic": "Democratic oversight",
+    "difficulty": "Medium",
+    "question": "Why is legislative oversight of the security sector important in a democracy?",
+    "options": [
+      "It supports accountability and scrutiny of security institutions",
+      "It removes all executive responsibility",
+      "It places security agencies above the law",
+      "It prevents public institutions from keeping records"
+    ],
+    "answer": 0,
+    "explanation": "Legislative oversight helps ensure that security institutions use public authority and resources lawfully and responsibly.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-014",
+    "courseCode": "CSS 223",
+    "topic": "Transparency and accountability",
+    "difficulty": "Medium",
+    "question": "What does accountability in security-sector governance require?",
+    "options": [
+      "Institutions and officials must explain and answer for their actions",
+      "Security agencies may act without legal limits",
+      "Public funds need no monitoring",
+      "Complaints should never be investigated"
+    ],
+    "answer": 0,
+    "explanation": "Accountability means that public institutions and officials are answerable for decisions and conduct, with mechanisms for review and remedy.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS223-015",
+    "courseCode": "CSS 223",
+    "topic": "Civil society participation",
+    "difficulty": "Medium",
+    "question": "How can civil society contribute to democratic security-sector governance?",
+    "options": [
+      "By monitoring policy, raising concerns and contributing public perspectives",
+      "By replacing all constitutional institutions",
+      "By issuing operational commands to the armed forces",
+      "By preventing public discussion of security policy"
+    ],
+    "answer": 0,
+    "explanation": "Civil society organisations can contribute through research, advocacy, public consultation and monitoring, while respecting lawful institutional roles.",
+    "sourceNote": "Original introductory practice question; not an official past question."
   }
 ]
