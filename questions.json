@@ -4783,5 +4783,373 @@
     "answer": 0,
     "explanation": "Subtracting a negative number is equivalent to adding its positive value: 15 − (−5) = 15 + 5 = 20.",
     "sourceNote": "Original introductory mathematics practice question; not an official past question."
+  },
+  {
+    "id": "CSS203-020",
+    "courseCode": "CSS 203",
+    "question": "What are the two broad sources of crime statistics identified in the lecture note?",
+    "options": [
+      "Official and unofficial crime statistics",
+      "Police and court statistics only",
+      "National and international statistics only",
+      "Victim and offender statistics only"
+    ],
+    "answer": 0,
+    "explanation": "The note groups crime statistics into official statistics and unofficial crime statistics.",
+    "topic": "Crime statistics",
+    "difficulty": "easy",
+    "sourceNote": "Based on CSS 203 lecture note, 'Crime Statistics'."
+  },
+  {
+    "id": "CSS203-021",
+    "courseCode": "CSS 203",
+    "question": "Which of the following is an example of an unofficial source of crime statistics in the lecture note?",
+    "options": [
+      "A government police annual report",
+      "A victimisation survey",
+      "An official agency arrest register",
+      "A court's conviction register"
+    ],
+    "answer": 1,
+    "explanation": "The note lists private studies, victim surveys and reports by crime victims as unofficial sources.",
+    "topic": "Crime statistics",
+    "difficulty": "easy",
+    "sourceNote": "Based on CSS 203 lecture note, 'Unofficial Crime Statistics' and 'Victimization Studies'."
+  },
+  {
+    "id": "CSS203-022",
+    "courseCode": "CSS 203",
+    "question": "What is one important contribution of victimisation studies to crime statistics?",
+    "options": [
+      "They estimate crime that may not have been reported to the police",
+      "They record only offences resulting in conviction",
+      "They replace all official police records",
+      "They measure only victimless offences"
+    ],
+    "answer": 0,
+    "explanation": "The note says victimisation studies help provide trends and estimates of crime that is not reported to the police, although their data are not entirely reliable.",
+    "topic": "Crime statistics",
+    "difficulty": "medium",
+    "sourceNote": "Based on CSS 203 lecture note, 'Victimization Studies'."
+  },
+  {
+    "id": "CSS203-023",
+    "courseCode": "CSS 203",
+    "question": "In a self-report study, researchers generally ask respondents to:",
+    "options": [
+      "Admit offences they may have committed through questionnaires or interviews",
+      "Identify every person arrested in their neighbourhood",
+      "Provide only official conviction records",
+      "Determine the sentence of convicted offenders"
+    ],
+    "answer": 0,
+    "explanation": "Self-report studies use questionnaires or interviews to ask individuals to disclose offences they have committed; researchers may compare the results with official conviction data.",
+    "topic": "Crime statistics",
+    "difficulty": "medium",
+    "sourceNote": "Based on CSS 203 lecture note, 'Self Report Studies'."
+  },
+  {
+    "id": "CSS203-024",
+    "courseCode": "CSS 203",
+    "question": "According to the lecture note, what is the primary purpose of a police pocket notebook?",
+    "options": [
+      "To record entries connected with an officer's duties",
+      "To store the station's financial accounts",
+      "To issue court judgments",
+      "To replace the official identity card"
+    ],
+    "answer": 0,
+    "explanation": "The note describes the police pocket notebook as a book issued to officers for making entries in connection with their duties.",
+    "topic": "Police duty records",
+    "difficulty": "easy",
+    "sourceNote": "Based on CSS 203 lecture note, 'Police Pocket Notebook'."
+  },
+  {
+    "id": "CSS203-025",
+    "courseCode": "CSS 203",
+    "question": "Which duty period is listed as the morning beat in the lecture note?",
+    "options": [
+      "0600–1400 hours",
+      "0800–1600 hours",
+      "1400–2200 hours",
+      "2200–0600 hours"
+    ],
+    "answer": 0,
+    "explanation": "The note lists the morning beat as 0600–1400 hours, the afternoon beat as 1400–2200 hours and night duty as 2200–0600 hours.",
+    "topic": "Police duty schedules",
+    "difficulty": "easy",
+    "sourceNote": "Based on CSS 203 lecture note, 'Time of Duty and Relief'."
+  },
+  {
+    "id": "CSS203-026",
+    "courseCode": "CSS 203",
+    "question": "Which set correctly names the three categories of potential stressors discussed in the lecture note?",
+    "options": [
+      "Environmental, organisational and individual",
+      "Political, judicial and military",
+      "Physical, legal and financial",
+      "Internal, external and international"
+    ],
+    "answer": 0,
+    "explanation": "The note classifies potential sources of stress into environmental, organisational and individual factors.",
+    "topic": "Police stress",
+    "difficulty": "easy",
+    "sourceNote": "Based on CSS 203 lecture note, 'Sources of Stress'."
+  },
+  {
+    "id": "CSS203-027",
+    "courseCode": "CSS 203",
+    "question": "Under the police code of conduct described in the lecture note, when may an officer use force?",
+    "options": [
+      "When it is strictly necessary, restrained and proportionate to the threat",
+      "Whenever a person questions an instruction",
+      "As punishment for disrespect",
+      "Whenever negotiation has not yet been attempted"
+    ],
+    "answer": 0,
+    "explanation": "The note says force must be strictly necessary and proportionate, applied with greatest restraint, and used only after negotiation and persuasion are inappropriate or ineffective.",
+    "topic": "Police code of conduct",
+    "difficulty": "medium",
+    "sourceNote": "Based on CSS 203 lecture note, 'General Principles of a Code of Conduct'."
+  },
+  {
+    "id": "CSS209-017",
+    "courseCode": "CSS 209",
+    "question": "According to the lecture note, what is the principal function of the ICPC when it receives a complaint about alleged corrupt practices?",
+    "options": [
+      "Receive and investigate the complaint and, where appropriate, prosecute offenders",
+      "Issue currency to commercial banks",
+      "Conduct every criminal trial",
+      "Approve all public-sector contracts"
+    ],
+    "answer": 0,
+    "explanation": "The note lists receiving and investigating public complaints about alleged corrupt practices and prosecuting offenders in appropriate cases among the ICPC's functions.",
+    "topic": "Anti-corruption agencies",
+    "difficulty": "medium",
+    "sourceNote": "Based on CSS 209 lecture note, 'Functions of ICPC'."
+  },
+  {
+    "id": "CSS209-018",
+    "courseCode": "CSS 209",
+    "question": "Which activity is specifically included among the ICPC functions described in the lecture note?",
+    "options": [
+      "Examining public-body systems and procedures that may facilitate corruption",
+      "Setting the national exchange rate",
+      "Appointing judges to criminal courts",
+      "Managing all private bank accounts"
+    ],
+    "answer": 0,
+    "explanation": "The note says the ICPC may examine practices, systems and procedures of public bodies and supervise their review where they aid corruption.",
+    "topic": "Anti-corruption agencies",
+    "difficulty": "medium",
+    "sourceNote": "Based on CSS 209 lecture note, 'Functions of ICPC'."
+  },
+  {
+    "id": "CSS209-019",
+    "courseCode": "CSS 209",
+    "question": "What does customer due diligence (CDD) primarily require a financial institution to do?",
+    "options": [
+      "Understand, identify and verify its customers and assess whether transactions fit the known customer profile",
+      "Approve every transaction without review",
+      "Share customer passwords with other customers",
+      "Close every account belonging to a business"
+    ],
+    "answer": 0,
+    "explanation": "The note describes CDD as knowing the customer, collecting and verifying relevant information, understanding anticipated activity and monitoring transactions against what is known.",
+    "topic": "Financial crime prevention",
+    "difficulty": "medium",
+    "sourceNote": "Based on CSS 209 lecture note, 'Through Customer Due Diligence'."
+  },
+  {
+    "id": "CSS209-020",
+    "courseCode": "CSS 209",
+    "question": "In the lecture note, a politically exposed person (PEP) includes:",
+    "options": [
+      "A current or former senior public official in government branches or certain senior public roles",
+      "Every person who votes in an election",
+      "Only a serving police constable",
+      "Every employee of a private shop"
+    ],
+    "answer": 0,
+    "explanation": "The note describes PEPs as current or former senior officials in executive, legislative, administrative, military or judicial branches, and includes certain senior officials of agencies and government-owned corporations.",
+    "topic": "Financial crime prevention",
+    "difficulty": "medium",
+    "sourceNote": "Based on CSS 209 lecture note, 'Types of Bank Customers'."
+  },
+  {
+    "id": "CSS209-021",
+    "courseCode": "CSS 209",
+    "question": "Which sequence correctly represents the money-laundering stages set out in the lecture note after the predicate offence?",
+    "options": [
+      "Placement, layering and integration",
+      "Integration, placement and prosecution",
+      "Layering, conviction and placement",
+      "Investigation, arrest and sentencing"
+    ],
+    "answer": 0,
+    "explanation": "The note describes a predicate offence followed by placement of proceeds into the financial system, layering to disguise their origin, and integration to make the funds available for use again.",
+    "topic": "Money laundering",
+    "difficulty": "easy",
+    "sourceNote": "Based on CSS 209 lecture note, 'Processes Involved in Money Laundering'."
+  },
+  {
+    "id": "CSS209-022",
+    "courseCode": "CSS 209",
+    "question": "In the money-laundering process, what is the main aim of layering?",
+    "options": [
+      "To disguise the criminal origin of the proceeds",
+      "To report the proceeds to the victim",
+      "To impose a prison sentence",
+      "To return the proceeds directly to the original victim"
+    ],
+    "answer": 0,
+    "explanation": "Layering involves transactions such as transfers between accounts or jurisdictions intended to make the criminal origin of the proceeds difficult to trace.",
+    "topic": "Money laundering",
+    "difficulty": "medium",
+    "sourceNote": "Based on CSS 209 lecture note, 'Processes Involved in Money Laundering'."
+  },
+  {
+    "id": "CSS209-023",
+    "courseCode": "CSS 209",
+    "question": "Which money-laundering typology in the lecture note involves mixing illicit funds with legitimate funds?",
+    "options": [
+      "Commingling",
+      "Sham litigation",
+      "Customer due diligence",
+      "Asset recovery"
+    ],
+    "answer": 0,
+    "explanation": "The note describes commingling as mixing dirty money with clean funds so that the proceeds of crime are disguised.",
+    "topic": "Money laundering typologies",
+    "difficulty": "medium",
+    "sourceNote": "Based on CSS 209 lecture note, 'Typologies of Money Laundering'."
+  },
+  {
+    "id": "CSS209-024",
+    "courseCode": "CSS 209",
+    "question": "Which of the following is identified in the lecture note as a possible remedy for money laundering?",
+    "options": [
+      "Asset recovery",
+      "Destroying transaction records",
+      "Removing customer identification checks",
+      "Allowing unexplained transfers without review"
+    ],
+    "answer": 0,
+    "explanation": "The note identifies asset recovery as a remedy because it removes criminal proceeds and reduces organised crime groups' ability to reinvest them. It also mentions taxation of proceeds.",
+    "topic": "Financial crime prevention",
+    "difficulty": "easy",
+    "sourceNote": "Based on CSS 209 lecture note, 'Remedies'."
+  },
+  {
+    "id": "CSS217-019",
+    "courseCode": "CSS 217",
+    "question": "According to David Garland (1991), punishment is best understood as:",
+    "options": [
+      "A complex social institution shaped by social and historical forces",
+      "A purely biological reaction",
+      "An activity determined only by prison officers",
+      "A financial transaction between offender and state"
+    ],
+    "answer": 0,
+    "explanation": "The CSS 217 CBT material attributes to David Garland the view of punishment as a complex social institution shaped by an assembly of social and historical forces.",
+    "topic": "Sociology of punishment",
+    "difficulty": "medium",
+    "sourceNote": "Based on the supplied CSS 217 CBT question document, Section 3."
+  },
+  {
+    "id": "CSS217-020",
+    "courseCode": "CSS 217",
+    "question": "According to Emile Durkheim, punishment primarily performs which social function?",
+    "options": [
+      "Reaffirming shared moral values and maintaining social solidarity",
+      "Generating financial profit for the state",
+      "Removing every offender permanently from society",
+      "Replacing the need for criminal law"
+    ],
+    "answer": 0,
+    "explanation": "The supplied CSS 217 CBT material explains that Durkheim viewed punishment as a moral process that reaffirms shared values and sustains social solidarity.",
+    "topic": "Sociological theories of punishment",
+    "difficulty": "medium",
+    "sourceNote": "Based on the supplied CSS 217 CBT question document, Section 3."
+  },
+  {
+    "id": "CSS217-021",
+    "courseCode": "CSS 217",
+    "question": "Which rationale for punishment is based on the idea of 'an eye for an eye and a tooth for a tooth'?",
+    "options": [
+      "Retribution",
+      "Rehabilitation",
+      "Restoration",
+      "Incapacitation"
+    ],
+    "answer": 0,
+    "explanation": "Retribution is the rationale associated in the supplied material with punishment proportionate to wrongdoing, expressed through the phrase 'an eye for an eye'.",
+    "topic": "Rationales for punishment",
+    "difficulty": "easy",
+    "sourceNote": "Based on the supplied CSS 217 CBT question document, Section 2."
+  },
+  {
+    "id": "CSS217-022",
+    "courseCode": "CSS 217",
+    "question": "Which rationale seeks to prevent an individual from offending by physically restricting that person's opportunity to commit crime?",
+    "options": [
+      "Incapacitation",
+      "Restoration",
+      "Rehabilitation",
+      "General deterrence"
+    ],
+    "answer": 0,
+    "explanation": "Incapacitation uses physical restraint or restriction to remove an individual's opportunity to commit further offences during the period of restraint.",
+    "topic": "Rationales for punishment",
+    "difficulty": "easy",
+    "sourceNote": "Based on the supplied CSS 217 CBT question document, Section 2."
+  },
+  {
+    "id": "CSS217-023",
+    "courseCode": "CSS 217",
+    "question": "Which rationale for punishment aims to change an offender's behaviour and help the person become law-abiding?",
+    "options": [
+      "Rehabilitation",
+      "Retribution",
+      "Incapacitation",
+      "Vengeance"
+    ],
+    "answer": 0,
+    "explanation": "Rehabilitation is based on the principle of change and aims to reform the offender so that the person can live lawfully.",
+    "topic": "Rationales for punishment",
+    "difficulty": "easy",
+    "sourceNote": "Based on the supplied CSS 217 CBT question document, Section 2."
+  },
+  {
+    "id": "CSS217-024",
+    "courseCode": "CSS 217",
+    "question": "What is the principal objective of restorative justice as described in the supplied material?",
+    "options": [
+      "Repairing the harm caused by an offence",
+      "Inflicting the maximum possible pain",
+      "Increasing prison revenue",
+      "Removing the victim from the process"
+    ],
+    "answer": 0,
+    "explanation": "Restorative justice focuses on repairing harm caused by crime rather than concentrating solely on inflicting punishment.",
+    "topic": "Rationales for punishment",
+    "difficulty": "easy",
+    "sourceNote": "Based on the supplied CSS 217 CBT question document, Section 2."
+  },
+  {
+    "id": "CSS217-025",
+    "courseCode": "CSS 217",
+    "question": "Which of the following is an informal means of punishment described in the supplied material?",
+    "options": [
+      "Ostracisation by parents, friends or the wider culture",
+      "A custodial sentence imposed by a court",
+      "A formal prison transfer order",
+      "A judicial fine"
+    ],
+    "answer": 0,
+    "explanation": "The supplied material describes informal punishment as being governed by parents, friends and culture, with ostracisation given as an example.",
+    "topic": "Means of punishment",
+    "difficulty": "medium",
+    "sourceNote": "Based on the supplied CSS 217 CBT question document, Section 4."
   }
 ]
