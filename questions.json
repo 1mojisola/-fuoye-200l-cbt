@@ -5151,5 +5151,245 @@
     "topic": "Means of punishment",
     "difficulty": "medium",
     "sourceNote": "Based on the supplied CSS 217 CBT question document, Section 4."
+  },
+  {
+    "id": "CSS201-032",
+    "courseCode": "CSS 201",
+    "topic": "Stages of criminal procedure",
+    "difficulty": "Easy",
+    "question": "According to the handout, which stage follows the initial contact with the police in the outline of criminal procedure?",
+    "options": [
+      "Trial",
+      "Investigation",
+      "Sentencing",
+      "Appeal"
+    ],
+    "answer": 1,
+    "explanation": "The handout lists initial contact with the police first, followed by investigation to identify the perpetrator.",
+    "sourceNote": "CSS 201 handout, page 1. Original practice question based on the supplied lecture note."
+  },
+  {
+    "id": "CSS201-033",
+    "courseCode": "CSS 201",
+    "topic": "Lawful arrest",
+    "difficulty": "Medium",
+    "question": "According to the handout, which combination describes conditions for an arrest to be legal?",
+    "options": [
+      "The officer has sufficient evidence or probable cause, the person is deprived of freedom, and the person understands they are in police custody and cannot leave voluntarily",
+      "A person is questioned in a public place, without any restriction on movement",
+      "A complaint is posted online and the suspect is named",
+      "A police officer merely asks a person to attend an interview voluntarily"
+    ],
+    "answer": 0,
+    "explanation": "The handout describes an arrest by reference to sufficient evidence or probable cause, deprivation of freedom, and the suspect's understanding that they are in police custody and cannot voluntarily leave.",
+    "sourceNote": "CSS 201 handout, pages 1–2. This question tests the handout's explanation of arrest."
+  },
+  {
+    "id": "CSS201-034",
+    "courseCode": "CSS 201",
+    "topic": "Arraignment",
+    "difficulty": "Medium",
+    "question": "Which of the following is identified in the handout as part of arraignment?",
+    "options": [
+      "The accused is brought before the court, the formal charge is read, rights are explained, and the plea is taken",
+      "The police determine the final sentence",
+      "The complainant chooses the court's judgment",
+      "The accused is automatically convicted once the charge is read"
+    ],
+    "answer": 0,
+    "explanation": "The handout describes arraignment as bringing the accused before the court, reading the formal charge, informing the accused of constitutional rights, considering bail where relevant, and setting the trial date.",
+    "sourceNote": "CSS 201 handout, page 3. Original practice question based on the supplied lecture note."
+  },
+  {
+    "id": "CSS201-035",
+    "courseCode": "CSS 201",
+    "topic": "Plea bargaining",
+    "difficulty": "Medium",
+    "question": "In the handout's explanation of plea bargaining, what may the prosecutor offer in exchange for the accused person's guilty plea?",
+    "options": [
+      "A reduction of charges or a more lenient sentence recommendation",
+      "An automatic declaration of innocence",
+      "A guarantee that no court record will exist",
+      "The right to select the trial judge"
+    ],
+    "answer": 0,
+    "explanation": "The handout explains that where a plea bargain is reached, the accused pleads guilty as charged and the prosecutor may reduce charges, request a lenient sentence, or offer another consideration.",
+    "sourceNote": "CSS 201 handout, page 3. Original practice question based on the supplied lecture note."
+  },
+  {
+    "id": "CSS201-036",
+    "courseCode": "CSS 201",
+    "topic": "Submission of no case to answer",
+    "difficulty": "Medium",
+    "question": "What is the central argument made by an accused person who submits that there is no case to answer?",
+    "options": [
+      "The prosecution has presented no evidence requiring the accused to enter a defence",
+      "The accused wants the trial transferred to another country",
+      "The prosecution has already proved every element",
+      "The accused accepts the charge but disputes the sentence"
+    ],
+    "answer": 0,
+    "explanation": "The handout describes a submission of no case to answer as an argument that there is no evidence on the prosecution's part of the case. It is made without addressing the facts of the case.",
+    "sourceNote": "CSS 201 handout, pages 4–5. Original practice question based on the supplied lecture note."
+  },
+  {
+    "id": "CSS201-037",
+    "courseCode": "CSS 201",
+    "topic": "Submission of no case to answer",
+    "difficulty": "Challenging",
+    "question": "According to the handout, what is the stated consequence when a submission of no case to answer is upheld?",
+    "options": [
+      "The accused is acquitted or discharged",
+      "The accused must automatically testify",
+      "The case proceeds directly to sentencing",
+      "The prosecution is allowed to convict the accused"
+    ],
+    "answer": 0,
+    "explanation": "The handout states that an upheld submission of no case to answer leads to acquittal or discharge.",
+    "sourceNote": "CSS 201 handout, page 5. Original practice question based on the supplied lecture note."
+  },
+  {
+    "id": "CSS201-038",
+    "courseCode": "CSS 201",
+    "topic": "Criminal complaints",
+    "difficulty": "Easy",
+    "question": "How does the handout define a complaint under the Criminal Procedure Code?",
+    "options": [
+      "An allegation that a person has committed an offence, made orally or in writing to a court for action under the Code",
+      "A final judgment delivered after trial",
+      "A police officer's private diary",
+      "A sentence imposed by a magistrate"
+    ],
+    "answer": 0,
+    "explanation": "The handout defines a complaint as an allegation that a person has committed an offence, made orally or in writing to a court with a view to action under the Criminal Procedure Code.",
+    "sourceNote": "CSS 201 handout, page 6. Original practice question based on the supplied lecture note."
+  },
+  {
+    "id": "CSS201-039",
+    "courseCode": "CSS 201",
+    "topic": "Summons and bench warrants",
+    "difficulty": "Medium",
+    "question": "According to the handout, what may a court issue to require an accused person to appear after a complaint has been laid?",
+    "options": [
+      "A summons",
+      "A certificate of acquittal",
+      "A sentencing warrant",
+      "A police promotion letter"
+    ],
+    "answer": 0,
+    "explanation": "The handout explains that a court may issue a summons requiring an accused person to appear. It should state the substance of the complaint and the accused person's name.",
+    "sourceNote": "CSS 201 handout, page 7. Original practice question based on the supplied lecture note."
+  },
+  {
+    "id": "CSS201-040",
+    "courseCode": "CSS 201",
+    "topic": "Summons and bench warrants",
+    "difficulty": "Medium",
+    "question": "What does the handout state may happen when an accused person jumps bail and fails to appear in court?",
+    "options": [
+      "A bench warrant may be issued to compel the person's appearance",
+      "The charge is automatically withdrawn",
+      "The accused is automatically acquitted",
+      "The court loses jurisdiction immediately"
+    ],
+    "answer": 0,
+    "explanation": "The handout states that where an accused person jumps bail, a bench warrant may be issued to compel the person's attendance before the court.",
+    "sourceNote": "CSS 201 handout, page 7. Original practice question based on the supplied lecture note."
+  },
+  {
+    "id": "CSS201-041",
+    "courseCode": "CSS 201",
+    "topic": "Judgment",
+    "difficulty": "Medium",
+    "question": "Which details does the handout say a written judgment must contain?",
+    "options": [
+      "Points for determination, the decision, reasons for the decision, date and signature at pronouncement",
+      "Only the accused person's name and photograph",
+      "Only the prosecutor's preferred sentence",
+      "The police station's daily attendance register"
+    ],
+    "answer": 0,
+    "explanation": "The handout says a judgment should be in writing and indicate the points for determination, the decision, reasons for the decision, date and signature at the time of pronouncement.",
+    "sourceNote": "CSS 201 handout, page 7. Original practice question based on the supplied lecture note."
+  },
+  {
+    "id": "CSS201-042",
+    "courseCode": "CSS 201",
+    "topic": "Sources of evidence law",
+    "difficulty": "Easy",
+    "question": "Which of the following is listed in the handout as a source of evidence law in Nigeria?",
+    "options": [
+      "The Constitution",
+      "Social media trends",
+      "Newspaper editorials alone",
+      "Police station customs alone"
+    ],
+    "answer": 0,
+    "explanation": "The handout lists the Constitution, the Evidence Act, case law, customary law and, to a lesser extent, received English law among the sources it discusses.",
+    "sourceNote": "CSS 201 handout, page 13. Original practice question based on the supplied lecture note."
+  },
+  {
+    "id": "CSS201-043",
+    "courseCode": "CSS 201",
+    "topic": "Case law and judicial precedent",
+    "difficulty": "Medium",
+    "question": "What is the doctrine of judicial precedent, as explained in the handout?",
+    "options": [
+      "Lower courts are bound to follow decisions of higher courts on similar legal issues",
+      "Every court may disregard all earlier decisions",
+      "Only police decisions bind the courts",
+      "A judgment becomes binding only when reported in a newspaper"
+    ],
+    "answer": 0,
+    "explanation": "The handout explains that decisions of higher courts on matters affecting an issue are binding on lower courts when the matter before the lower court is sufficiently similar.",
+    "sourceNote": "CSS 201 handout, page 16. Original practice question based on the supplied lecture note."
+  },
+  {
+    "id": "CSS201-044",
+    "courseCode": "CSS 201",
+    "topic": "Received English law",
+    "difficulty": "Challenging",
+    "question": "What position does the handout give to received English law following the enactment of the Evidence Act 2011?",
+    "options": [
+      "It has historical significance but is no longer treated as a current source of evidence law in Nigeria",
+      "It overrides the Evidence Act 2011 in every case",
+      "It is the only source of evidence law",
+      "It applies automatically whenever a Nigerian statute is silent"
+    ],
+    "answer": 0,
+    "explanation": "The handout explains that the Evidence Act 2011 changed the position and says received English law now has historical significance in Nigeria rather than operating as a current source of evidence law.",
+    "sourceNote": "CSS 201 handout, page 17. This question reflects the lecture note's stated position."
+  },
+  {
+    "id": "CSS201-045",
+    "courseCode": "CSS 201",
+    "topic": "Types of evidence",
+    "difficulty": "Medium",
+    "question": "A fact is established by another fact from which the court draws an inference. What type of evidence does the handout describe?",
+    "options": [
+      "Circumstantial evidence",
+      "Direct evidence",
+      "Documentary evidence",
+      "Oral evidence"
+    ],
+    "answer": 0,
+    "explanation": "The handout describes circumstantial evidence as evidence of a fact from which a fact in issue can be inferred.",
+    "sourceNote": "CSS 201 handout, page 18. Original practice question based on the supplied lecture note."
+  },
+  {
+    "id": "CSS201-046",
+    "courseCode": "CSS 201",
+    "topic": "Types of evidence",
+    "difficulty": "Medium",
+    "question": "Which example best illustrates real evidence as described in the handout?",
+    "options": [
+      "A physical object produced in court for inspection",
+      "A witness repeating what another person said",
+      "A lawyer's closing address",
+      "A newspaper opinion about the accused"
+    ],
+    "answer": 0,
+    "explanation": "The handout describes real evidence as evidence derived from the court's inspection of physical objects or entities, such as a material object produced for examination.",
+    "sourceNote": "CSS 201 handout, page 19. Original practice question based on the supplied lecture note."
   }
 ]
