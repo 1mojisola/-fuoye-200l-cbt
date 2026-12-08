@@ -3214,5 +3214,245 @@
     "answer": 0,
     "explanation": "Policies that expand fair access to essential services, decent employment, social protection and participation can help reduce unequal life chances.",
     "sourceNote": "Original practice question based on social policy principles; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-001",
+    "courseCode": "SOC 211",
+    "topic": "The state",
+    "difficulty": "Easy",
+    "question": "In political sociology, the state is generally understood as:",
+    "options": [
+      "A political organisation that exercises authority over a defined territory and population",
+      "Any voluntary club formed for recreation",
+      "A private business that provides security services",
+      "A group with no recognised institutions"
+    ],
+    "answer": 0,
+    "explanation": "The state is commonly understood as a political entity with institutions exercising authority over a territory and its population.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-002",
+    "courseCode": "SOC 211",
+    "topic": "The military",
+    "difficulty": "Easy",
+    "question": "The military is primarily established to:",
+    "options": [
+      "Defend the state and protect its territorial integrity against external threats",
+      "Administer every private business",
+      "Replace all civilian institutions",
+      "Make laws without constitutional authority"
+    ],
+    "answer": 0,
+    "explanation": "The military's traditional core role is national defence, particularly protecting sovereignty and territorial integrity. Other roles depend on law and policy.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-003",
+    "courseCode": "SOC 211",
+    "topic": "Civil-military relations",
+    "difficulty": "Easy",
+    "question": "Civil-military relations refer to:",
+    "options": [
+      "The relationship between the armed forces and civilian authorities and society",
+      "Relations only between soldiers of different ranks",
+      "Trade relations between private companies",
+      "The relationship between courts and private schools"
+    ],
+    "answer": 0,
+    "explanation": "Civil-military relations examine how armed forces interact with civilian political institutions, government, and society.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-004",
+    "courseCode": "SOC 211",
+    "topic": "Civilian control",
+    "difficulty": "Medium",
+    "question": "In a constitutional democracy, the principle of civilian control means that:",
+    "options": [
+      "The armed forces are subordinate to lawful civilian political authority",
+      "Military leaders may disregard the constitution",
+      "The armed forces appoint all elected officials",
+      "Civilian institutions have no role in defence policy"
+    ],
+    "answer": 0,
+    "explanation": "Democratic civilian control places the armed forces under lawful civilian authority, with constitutional and institutional checks.",
+    "sourceNote": "Original practice question based on democratic governance; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-005",
+    "courseCode": "SOC 211",
+    "topic": "Constitutional role",
+    "difficulty": "Medium",
+    "question": "Why should the military operate within constitutional limits?",
+    "options": [
+      "To ensure its powers are lawful, accountable and consistent with democratic governance",
+      "To prevent all forms of civilian oversight",
+      "To give military commanders unlimited political authority",
+      "To remove the need for public institutions"
+    ],
+    "answer": 0,
+    "explanation": "Constitutional limits help ensure that military power is exercised lawfully and remains accountable to legitimate institutions.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-006",
+    "courseCode": "SOC 211",
+    "topic": "Military professionalism",
+    "difficulty": "Medium",
+    "question": "Which quality is central to military professionalism in a democratic state?",
+    "options": [
+      "Discipline, political neutrality in party competition, and respect for lawful authority",
+      "Personal loyalty to a political party",
+      "Refusal to obey lawful civilian direction",
+      "Interference in electoral outcomes"
+    ],
+    "answer": 0,
+    "explanation": "Professional armed forces are expected to be disciplined, politically impartial in party politics, and subject to lawful command and oversight.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-007",
+    "courseCode": "SOC 211",
+    "topic": "Military and politics",
+    "difficulty": "Easy",
+    "question": "A military coup d'état is best described as:",
+    "options": [
+      "The unconstitutional seizure of political power by military actors",
+      "A peaceful transfer of power following a regular election",
+      "A routine change in military command",
+      "A legislative review of defence spending"
+    ],
+    "answer": 0,
+    "explanation": "A coup is an illegal or unconstitutional attempt to seize control of government, often involving the armed forces or elements within them.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-008",
+    "courseCode": "SOC 211",
+    "topic": "National security policy",
+    "difficulty": "Medium",
+    "question": "The military contributes to national security policy mainly by:",
+    "options": [
+      "Providing defence expertise and capabilities within the framework set by lawful state authorities",
+      "Making national policy independently of civilian institutions",
+      "Controlling all economic and social policy",
+      "Replacing diplomacy in every circumstance"
+    ],
+    "answer": 0,
+    "explanation": "Military institutions provide professional advice and defence capabilities, while policy direction and authorisation remain with lawful state institutions.",
+    "sourceNote": "Original practice question based on security governance; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-009",
+    "courseCode": "SOC 211",
+    "topic": "Legislative oversight",
+    "difficulty": "Medium",
+    "question": "One important role of a legislature in relation to the military is to:",
+    "options": [
+      "Scrutinise defence budgets, laws and security policy within its constitutional powers",
+      "Direct every battlefield decision",
+      "Replace the military chain of command",
+      "Prevent all public accountability"
+    ],
+    "answer": 0,
+    "explanation": "Legislatures can provide oversight through budget approval, legislation, hearings and scrutiny of defence policy, subject to constitutional arrangements.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-010",
+    "courseCode": "SOC 211",
+    "topic": "Military expenditure",
+    "difficulty": "Medium",
+    "question": "Why is transparency and oversight of military expenditure important?",
+    "options": [
+      "It promotes responsible use of public funds and helps limit waste and corruption",
+      "It guarantees that defence spending will never change",
+      "It removes the need for auditing",
+      "It allows public funds to be spent without records"
+    ],
+    "answer": 0,
+    "explanation": "Defence budgets involve public resources. Appropriate oversight supports accountability, value for money and safeguards against misuse while respecting legitimate security needs.",
+    "sourceNote": "Original practice question based on public accountability; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-011",
+    "courseCode": "SOC 211",
+    "topic": "Military in internal security",
+    "difficulty": "Challenging",
+    "question": "When military forces are deployed to assist with internal security, an important requirement is:",
+    "options": [
+      "A clear legal basis, defined mandate, proportionality and appropriate oversight",
+      "An unlimited mandate without time or review",
+      "Automatic suspension of all civilian institutions",
+      "Replacement of ordinary law with personal discretion"
+    ],
+    "answer": 0,
+    "explanation": "Domestic military assistance should be governed by law, clearly defined responsibilities, necessity, proportionality and accountability. The military should not displace ordinary civilian authorities without lawful justification.",
+    "sourceNote": "Original practice question based on democratic security-sector principles; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-012",
+    "courseCode": "SOC 211",
+    "topic": "Military and development",
+    "difficulty": "Medium",
+    "question": "Which statement best describes the military's possible role in national development?",
+    "options": [
+      "It may provide lawful support in emergencies or specialised tasks, while civilian institutions retain primary development responsibilities",
+      "It must permanently control schools, hospitals and local government",
+      "It should replace private enterprise",
+      "It has no possible role in disaster response"
+    ],
+    "answer": 0,
+    "explanation": "Armed forces may assist with disaster relief, logistics or other authorised tasks, but long-term development is primarily a responsibility of civilian institutions and agencies.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-013",
+    "courseCode": "SOC 211",
+    "topic": "Human rights and armed forces",
+    "difficulty": "Medium",
+    "question": "Why is human-rights training important for military personnel?",
+    "options": [
+      "It helps ensure operations respect legal obligations and protect civilians",
+      "It permits personnel to ignore operational law",
+      "It removes the need for discipline",
+      "It makes all uses of force automatically lawful"
+    ],
+    "answer": 0,
+    "explanation": "Human-rights and humanitarian-law training helps personnel understand legal duties, protect civilians and reduce unlawful conduct during operations.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-014",
+    "courseCode": "SOC 211",
+    "topic": "Security sector reform",
+    "difficulty": "Medium",
+    "question": "Security sector reform generally aims to:",
+    "options": [
+      "Make security institutions more effective, accountable, professional and responsive to democratic control",
+      "Expand security powers without legal safeguards",
+      "Remove all civilian participation in security policy",
+      "Replace institutional rules with informal arrangements"
+    ],
+    "answer": 0,
+    "explanation": "Security sector reform seeks capable, professional and accountable institutions operating under the rule of law and appropriate democratic oversight.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC211-015",
+    "courseCode": "SOC 211",
+    "topic": "Military and the state",
+    "difficulty": "Challenging",
+    "question": "Which condition most strongly supports stable democratic civil-military relations?",
+    "options": [
+      "Strong civilian institutions, constitutional rules, professional armed forces and effective oversight",
+      "Weak institutions and unrestricted military political involvement",
+      "Military control of elections and courts",
+      "The absence of laws governing defence"
+    ],
+    "answer": 0,
+    "explanation": "Stable democratic relations are supported by effective civilian institutions, clear legal frameworks, professional armed forces and meaningful oversight mechanisms.",
+    "sourceNote": "Original practice question based on civil-military relations; not an official FUOYE past question."
   }
 ]
