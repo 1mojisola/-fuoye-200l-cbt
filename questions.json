@@ -2017,7 +2017,7 @@
   },
   {
     "id": "CSS211-001",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Meaning of security management",
     "difficulty": "Easy",
     "question": "Security management is best described as:",
@@ -2033,7 +2033,7 @@
   },
   {
     "id": "CSS211-002",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Security objectives",
     "difficulty": "Easy",
     "question": "Which of the following is a fundamental objective of security practice?",
@@ -2049,7 +2049,7 @@
   },
   {
     "id": "CSS211-003",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Risk assessment",
     "difficulty": "Medium",
     "question": "In security management, risk is commonly understood as a combination of:",
@@ -2065,7 +2065,7 @@
   },
   {
     "id": "CSS211-004",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Threat and vulnerability",
     "difficulty": "Medium",
     "question": "Which statement correctly distinguishes a threat from a vulnerability?",
@@ -2081,7 +2081,7 @@
   },
   {
     "id": "CSS211-005",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Security policy",
     "difficulty": "Easy",
     "question": "What is the main purpose of an organisational security policy?",
@@ -2097,7 +2097,7 @@
   },
   {
     "id": "CSS211-006",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Physical security",
     "difficulty": "Easy",
     "question": "Which measure is an example of physical access control?",
@@ -2113,7 +2113,7 @@
   },
   {
     "id": "CSS211-007",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Layered security",
     "difficulty": "Medium",
     "question": "The principle of defence in depth means:",
@@ -2129,7 +2129,7 @@
   },
   {
     "id": "CSS211-008",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Personnel security",
     "difficulty": "Medium",
     "question": "Which practice best supports personnel security during recruitment?",
@@ -2145,7 +2145,7 @@
   },
   {
     "id": "CSS211-009",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Incident reporting",
     "difficulty": "Easy",
     "question": "An employee notices an unsecured door to a restricted records room. What should the employee do?",
@@ -2161,7 +2161,7 @@
   },
   {
     "id": "CSS211-010",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Emergency preparedness",
     "difficulty": "Medium",
     "question": "What is the purpose of an emergency response plan?",
@@ -2177,7 +2177,7 @@
   },
   {
     "id": "CSS211-011",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Business continuity",
     "difficulty": "Medium",
     "question": "Business continuity planning primarily seeks to:",
@@ -2193,7 +2193,7 @@
   },
   {
     "id": "CSS211-012",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Security supervision",
     "difficulty": "Medium",
     "question": "A security supervisor discovers that guards routinely leave their posts without relief. What is the best management response?",
@@ -2209,7 +2209,7 @@
   },
   {
     "id": "CSS211-013",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Information security",
     "difficulty": "Easy",
     "question": "Which practice best protects confidential organisational information?",
@@ -2225,7 +2225,7 @@
   },
   {
     "id": "CSS211-014",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Security audit and evaluation",
     "difficulty": "Medium",
     "question": "Why should an organisation periodically evaluate its security measures?",
@@ -2241,7 +2241,7 @@
   },
   {
     "id": "CSS211-015",
-    "courseCode": "CSS 211",
+    "courseCode": "CSS 211/CSS 213",
     "topic": "Ethics and use of authority",
     "difficulty": "Challenging",
     "question": "A security officer is asked by a manager to search an employee's personal belongings without a clear lawful or policy basis. What is the most responsible response?",
