@@ -3934,5 +3934,230 @@
     "answer": 0,
     "explanation": "Peacebuilding supports sustainable peace through stronger institutions, reconciliation, recovery, inclusion and efforts to reduce the risk of renewed conflict.",
     "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS215-001",
+    "courseCode": "CSS 215",
+    "topic": "Meaning and scope of traffic criminology",
+    "question": "What is the central concern of traffic criminology?",
+    "options": [
+      "The study of road traffic-related offences, violations, their causes and social consequences",
+      "The design of vehicle engines only",
+      "The study of maritime trade",
+      "The regulation of railway fares"
+    ],
+    "answer": 0,
+    "explanation": "Traffic criminology examines offending and harmful conduct connected with road use, as well as its causes and consequences.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-002",
+    "courseCode": "CSS 215",
+    "topic": "Road traffic law",
+    "question": "What is the main purpose of traffic legislation?",
+    "options": [
+      "To encourage drivers to compete on public roads",
+      "To establish rules that promote road safety and regulate road use",
+      "To replace all forms of driver education",
+      "To give road users unrestricted freedom"
+    ],
+    "answer": 1,
+    "explanation": "Traffic laws set standards for road-user behaviour, help prevent crashes and provide legal consequences for violations.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-003",
+    "courseCode": "CSS 215",
+    "topic": "Road safety administration",
+    "question": "Which activity is an example of road traffic administration?",
+    "options": [
+      "Organising traffic control, enforcement and road-safety programmes",
+      "Issuing passports to travellers",
+      "Managing private airline schedules",
+      "Setting prices for vehicle spare parts"
+    ],
+    "answer": 0,
+    "explanation": "Traffic administration involves implementing and coordinating systems, personnel and programmes that support safe and orderly road use.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-004",
+    "courseCode": "CSS 215",
+    "topic": "Road-user responsibility",
+    "question": "Which group has responsibilities under road traffic rules?",
+    "options": [
+      "Drivers only",
+      "Pedestrians only",
+      "Drivers, passengers, cyclists and pedestrians, according to their roles",
+      "Vehicle owners only"
+    ],
+    "answer": 2,
+    "explanation": "Road safety is a shared responsibility. Different road users have duties appropriate to how they use the road.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-005",
+    "courseCode": "CSS 215",
+    "topic": "Traffic offences",
+    "question": "Which of the following is a common traffic offence?",
+    "options": [
+      "Driving through a red traffic signal",
+      "Using a designated pedestrian crossing correctly",
+      "Wearing an appropriate seat belt",
+      "Obeying a lawful speed limit"
+    ],
+    "answer": 0,
+    "explanation": "Disobeying a traffic signal is a violation because it disregards a basic control intended to prevent collisions.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-006",
+    "courseCode": "CSS 215",
+    "topic": "Speed regulation",
+    "question": "Why do traffic authorities enforce speed limits?",
+    "options": [
+      "To make every journey take the same amount of time",
+      "To reduce the likelihood and severity of crashes",
+      "To prevent vehicles from using highways",
+      "To increase fuel consumption"
+    ],
+    "answer": 1,
+    "explanation": "Excessive speed reduces the time available to react and can increase the severity of a collision.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-007",
+    "courseCode": "CSS 215",
+    "topic": "Driving under influence",
+    "question": "Why is driving under the influence of alcohol or impairing drugs prohibited?",
+    "options": [
+      "It improves night vision too much",
+      "It can impair judgement, coordination and reaction time",
+      "It guarantees slower traffic",
+      "It affects only the vehicle, not the driver"
+    ],
+    "answer": 1,
+    "explanation": "Intoxicating substances can impair abilities essential for safe driving, increasing risks to the driver and other road users.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-008",
+    "courseCode": "CSS 215",
+    "topic": "Vehicle roadworthiness",
+    "question": "What does vehicle roadworthiness generally mean?",
+    "options": [
+      "The vehicle is suitable and safe for use on public roads",
+      "The vehicle is less than one year old",
+      "The vehicle has the largest engine available",
+      "The vehicle has been repainted recently"
+    ],
+    "answer": 0,
+    "explanation": "Roadworthiness concerns whether a vehicle meets applicable safety and operating requirements for use on public roads.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-009",
+    "courseCode": "CSS 215",
+    "topic": "Traffic enforcement",
+    "question": "Which principle should guide fair traffic-law enforcement?",
+    "options": [
+      "Selective enforcement based on personal relationships",
+      "Consistency, legality and impartial treatment",
+      "Punishment without evidence",
+      "Allowing officials to ignore written rules"
+    ],
+    "answer": 1,
+    "explanation": "Fair enforcement applies the law impartially, follows proper procedures and relies on evidence rather than favouritism.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-010",
+    "courseCode": "CSS 215",
+    "topic": "Traffic crash investigation",
+    "question": "What is an important objective of investigating a road traffic crash?",
+    "options": [
+      "To establish relevant facts and identify contributing factors",
+      "To assign blame before gathering evidence",
+      "To conceal unsafe road conditions",
+      "To prevent witnesses from giving accounts"
+    ],
+    "answer": 0,
+    "explanation": "A proper investigation documents evidence, reconstructs relevant events and identifies factors that may help prevent similar crashes.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-011",
+    "courseCode": "CSS 215",
+    "topic": "Evidence in traffic cases",
+    "question": "Which item may be relevant evidence in a traffic offence investigation?",
+    "options": [
+      "A properly documented witness statement",
+      "An unrelated rumour",
+      "A person's unverified social-media popularity",
+      "A guess made without observation"
+    ],
+    "answer": 0,
+    "explanation": "Relevant evidence may include reliable witness accounts, official records, physical observations and other material collected lawfully.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-012",
+    "courseCode": "CSS 215",
+    "topic": "Traffic management",
+    "question": "What is the purpose of traffic signs and road markings?",
+    "options": [
+      "To decorate roads",
+      "To communicate rules, warnings and guidance to road users",
+      "To replace the need for driver attention",
+      "To reserve roads for commercial vehicles only"
+    ],
+    "answer": 1,
+    "explanation": "Signs and markings provide standardised information that helps road users make safe and predictable decisions.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-013",
+    "courseCode": "CSS 215",
+    "topic": "Road safety education",
+    "question": "Which approach is most likely to improve voluntary compliance with traffic rules?",
+    "options": [
+      "Public education explaining risks and responsibilities",
+      "Withholding road-safety information",
+      "Encouraging drivers to ignore signs",
+      "Using confusing and inconsistent messages"
+    ],
+    "answer": 0,
+    "explanation": "Education helps road users understand the reasons for traffic rules and the consequences of unsafe behaviour.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-014",
+    "courseCode": "CSS 215",
+    "topic": "Institutional coordination",
+    "question": "Why is coordination among traffic and road-safety agencies important?",
+    "options": [
+      "It prevents agencies from sharing information",
+      "It supports consistent enforcement, planning and response",
+      "It removes the need for clear legal mandates",
+      "It makes road signs unnecessary"
+    ],
+    "answer": 1,
+    "explanation": "Coordination can reduce duplication and improve information-sharing and the delivery of road-safety services.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS215-015",
+    "courseCode": "CSS 215",
+    "topic": "Prevention and policy",
+    "question": "Which measure best reflects a preventive approach to traffic criminology?",
+    "options": [
+      "Identifying high-risk behaviours and designing education and enforcement responses",
+      "Waiting until every safety problem causes a crash",
+      "Ignoring repeated violations",
+      "Focusing only on punishment after serious incidents"
+    ],
+    "answer": 0,
+    "explanation": "Prevention addresses risk factors before harm occurs through education, safer systems, monitoring and proportionate enforcement.",
+    "sourceNote": "Original introductory practice question; not an official past question."
   }
 ]
