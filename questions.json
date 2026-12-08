@@ -3454,5 +3454,245 @@
     "answer": 0,
     "explanation": "Stable democratic relations are supported by effective civilian institutions, clear legal frameworks, professional armed forces and meaningful oversight mechanisms.",
     "sourceNote": "Original practice question based on civil-military relations; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-001",
+    "courseCode": "SOC 207",
+    "topic": "Population analysis",
+    "difficulty": "Easy",
+    "question": "Population analysis is primarily concerned with:",
+    "options": [
+      "The size, composition, distribution and changes of human populations",
+      "Only the study of government elections",
+      "The classification of rocks and minerals",
+      "The management of business inventories"
+    ],
+    "answer": 0,
+    "explanation": "Population analysis examines population size, structure, distribution and the processes that change them, such as births, deaths and migration.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-002",
+    "courseCode": "SOC 207",
+    "topic": "Population census",
+    "difficulty": "Easy",
+    "question": "A population census is best described as:",
+    "options": [
+      "A systematic counting and collection of information about people in a defined area at a specified time",
+      "A survey of only employed adults",
+      "A record of births in one hospital",
+      "An estimate of a country's exports"
+    ],
+    "answer": 0,
+    "explanation": "A census aims to enumerate the population and collect selected characteristics at a defined reference time.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-003",
+    "courseCode": "SOC 207",
+    "topic": "Demography",
+    "difficulty": "Easy",
+    "question": "The term demography refers to the scientific study of:",
+    "options": [
+      "Human populations and their characteristics and changes",
+      "Weather patterns and climate",
+      "The structure of political parties",
+      "The production of manufactured goods"
+    ],
+    "answer": 0,
+    "explanation": "Demography studies human populations, including their size, structure, distribution and change.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-004",
+    "courseCode": "SOC 207",
+    "topic": "Population density",
+    "difficulty": "Easy",
+    "question": "Population density is commonly calculated by dividing:",
+    "options": [
+      "The number of people by the land area they occupy",
+      "The land area by the number of schools",
+      "The number of births by the number of deaths",
+      "The number of households by annual income"
+    ],
+    "answer": 0,
+    "explanation": "Population density expresses the number of people per unit of land area, such as persons per square kilometre.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-005",
+    "courseCode": "SOC 207",
+    "topic": "Crude birth rate",
+    "difficulty": "Medium",
+    "question": "The crude birth rate is generally expressed as the number of live births in a year per:",
+    "options": [
+      "1,000 people in the mid-year population",
+      "100 married couples",
+      "10,000 women aged 15–49 only",
+      "1,000 deaths recorded that year"
+    ],
+    "answer": 0,
+    "explanation": "The crude birth rate is usually calculated as annual live births divided by the mid-year population, multiplied by 1,000.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-006",
+    "courseCode": "SOC 207",
+    "topic": "Crude death rate",
+    "difficulty": "Medium",
+    "question": "The crude death rate measures:",
+    "options": [
+      "The number of deaths in a year per 1,000 people in the mid-year population",
+      "The number of births per 100 women",
+      "The number of migrants per household",
+      "The percentage of people who are unemployed"
+    ],
+    "answer": 0,
+    "explanation": "The crude death rate is commonly expressed as annual deaths per 1,000 people in the mid-year population.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-007",
+    "courseCode": "SOC 207",
+    "topic": "Natural increase",
+    "difficulty": "Easy",
+    "question": "Natural increase in population is calculated as:",
+    "options": [
+      "Births minus deaths",
+      "Immigrants minus emigrants",
+      "Births plus emigrants",
+      "Deaths plus immigrants"
+    ],
+    "answer": 0,
+    "explanation": "Natural increase is the difference between births and deaths; it does not include migration.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-008",
+    "courseCode": "SOC 207",
+    "topic": "Migration",
+    "difficulty": "Easy",
+    "question": "Migration refers to:",
+    "options": [
+      "Movement of people from one place of residence to another",
+      "The biological process of ageing",
+      "An increase in the number of births",
+      "A change in the price of goods"
+    ],
+    "answer": 0,
+    "explanation": "Migration involves a change in a person's usual place of residence, whether within a country or across national borders.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-009",
+    "courseCode": "SOC 207",
+    "topic": "Immigration",
+    "difficulty": "Easy",
+    "question": "A person who moves into a country to live there is described as a(n):",
+    "options": [
+      "Immigrant",
+      "Emigrant",
+      "Visitor statistician",
+      "Natural increase"
+    ],
+    "answer": 0,
+    "explanation": "Immigration is movement into a country; the person entering is an immigrant.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-010",
+    "courseCode": "SOC 207",
+    "topic": "Age structure",
+    "difficulty": "Easy",
+    "question": "A population pyramid is commonly used to illustrate:",
+    "options": [
+      "The age and sex composition of a population",
+      "The distribution of annual rainfall",
+      "The number of political parties",
+      "The pattern of household expenditure only"
+    ],
+    "answer": 0,
+    "explanation": "A population pyramid displays the age-sex structure of a population, often using age groups and separate bars for males and females.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-011",
+    "courseCode": "SOC 207",
+    "topic": "Dependency ratio",
+    "difficulty": "Medium",
+    "question": "The dependency ratio compares:",
+    "options": [
+      "The dependent-age population with the working-age population",
+      "The number of births with the number of hospitals",
+      "The urban population with the land area",
+      "The number of immigrants with emigrants only"
+    ],
+    "answer": 0,
+    "explanation": "The dependency ratio relates people commonly classified as young and older dependants to the working-age population. Exact age bands may vary by convention.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-012",
+    "courseCode": "SOC 207",
+    "topic": "Fertility",
+    "difficulty": "Easy",
+    "question": "In population studies, fertility refers to:",
+    "options": [
+      "The actual reproductive performance of a population",
+      "The number of deaths in a population",
+      "The movement of people between regions",
+      "The amount of land available for farming"
+    ],
+    "answer": 0,
+    "explanation": "Fertility concerns actual childbearing, commonly measured through births and fertility rates.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-013",
+    "courseCode": "SOC 207",
+    "topic": "Life expectancy",
+    "difficulty": "Medium",
+    "question": "Life expectancy at birth estimates:",
+    "options": [
+      "The average number of years a newborn would live if current age-specific mortality conditions continued",
+      "The maximum possible human lifespan",
+      "The average age at which people begin working",
+      "The number of years between two censuses"
+    ],
+    "answer": 0,
+    "explanation": "Life expectancy at birth is a period measure based on current mortality rates; it is not a prediction of the maximum lifespan of an individual.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-014",
+    "courseCode": "SOC 207",
+    "topic": "Urbanisation",
+    "difficulty": "Easy",
+    "question": "Urbanisation generally refers to:",
+    "options": [
+      "An increasing share of a population living in urban areas",
+      "A decline in all forms of internal migration",
+      "The movement of people only from cities to villages",
+      "The reduction of the total population to zero growth"
+    ],
+    "answer": 0,
+    "explanation": "Urbanisation is the process by which a growing proportion of people live in urban settlements, often alongside the growth of towns and cities.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "SOC207-015",
+    "courseCode": "SOC 207",
+    "topic": "Population projection",
+    "difficulty": "Medium",
+    "question": "A population projection is:",
+    "options": [
+      "An estimate of a future population based on assumptions about demographic trends",
+      "An exact count of everyone currently living in a country",
+      "A list of all historical government officials",
+      "A record of annual rainfall"
+    ],
+    "answer": 0,
+    "explanation": "Population projections calculate possible future population size or structure using assumptions about fertility, mortality and migration. They are estimates, not certainties.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
   }
 ]
