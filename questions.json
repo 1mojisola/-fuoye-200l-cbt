@@ -1054,5 +1054,245 @@
     "answer": 0,
     "explanation": "The witness is repeating an out-of-court statement to establish the truth of what was said. That raises the hearsay rule. Whether the statement can be admitted depends on the Evidence Act and any applicable exception; it is not automatically admissible or automatically excluded in every possible context.",
     "sourceNote": "Based on the Evidence Act 2011 as amended and general principles of hearsay. Original practice question."
+  },
+  {
+    "id": "CSS201-016",
+    "courseCode": "CSS 201",
+    "topic": "Bail",
+    "difficulty": "Easy",
+    "question": "What is the general purpose of bail before trial?",
+    "options": [
+      "To punish an accused person before conviction",
+      "To secure the accused person's attendance in court, subject to lawful conditions",
+      "To establish guilt without a hearing",
+      "To replace the need for a charge"
+    ],
+    "answer": 1,
+    "explanation": "Bail is a conditional release mechanism intended primarily to ensure attendance at proceedings while respecting the presumption of innocence. The applicable law and circumstances determine whether bail is available and on what terms.",
+    "sourceNote": "Original general study practice question based on Nigerian criminal procedure principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-017",
+    "courseCode": "CSS 201",
+    "topic": "Bail considerations",
+    "difficulty": "Medium",
+    "question": "Which factor may properly be considered by a court when deciding a contested bail application?",
+    "options": [
+      "Whether the accused is unpopular online",
+      "The likelihood that the accused will attend trial and any legally relevant risk of interference with witnesses or evidence",
+      "Whether the accused has admitted guilt on social media",
+      "The personal preference of a newspaper editor"
+    ],
+    "answer": 1,
+    "explanation": "Bail decisions may consider attendance, the nature and circumstances of the allegation, risk of interference with witnesses or evidence, and other factors recognised by the applicable law. The decision must be judicial, not based on public hostility.",
+    "sourceNote": "Original general study practice question based on criminal procedure principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-018",
+    "courseCode": "CSS 201",
+    "topic": "Arraignment",
+    "difficulty": "Easy",
+    "question": "In criminal proceedings, arraignment generally involves:",
+    "options": [
+      "The accused being brought before the court, the charge being read or explained, and the plea being taken in accordance with law",
+      "The police announcing a sentence",
+      "The complainant selecting the judge",
+      "The accused serving the sentence before trial"
+    ],
+    "answer": 0,
+    "explanation": "Arraignment is a formal stage at which the accused is brought before the court, informed of the charge in the prescribed manner and called upon to plead. Applicable procedural requirements must be followed.",
+    "sourceNote": "Original general study practice question based on Nigerian criminal procedure principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-019",
+    "courseCode": "CSS 201",
+    "topic": "Plea",
+    "difficulty": "Easy",
+    "question": "When an accused person pleads 'not guilty', what does that ordinarily mean for the prosecution?",
+    "options": [
+      "The prosecution must still prove the charge at trial",
+      "The accused has admitted every allegation",
+      "The court must immediately dismiss the case",
+      "The defence must prove guilt"
+    ],
+    "answer": 0,
+    "explanation": "A plea of not guilty puts the prosecution to proof. The prosecution must establish the elements of the offence to the required criminal standard, subject to applicable law.",
+    "sourceNote": "Original general study practice question based on criminal trial principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-020",
+    "courseCode": "CSS 201",
+    "topic": "Jurisdiction",
+    "difficulty": "Medium",
+    "question": "Why is jurisdiction important in a criminal case?",
+    "options": [
+      "It determines whether a court has legal authority to hear and determine the matter",
+      "It determines the accused person's popularity",
+      "It allows any court to hear every offence",
+      "It replaces the need for evidence"
+    ],
+    "answer": 0,
+    "explanation": "Jurisdiction is the legal authority of a court to hear a particular class of case and grant the relevant relief. It may depend on the court's constitutional or statutory powers, the offence, territory and other legal requirements.",
+    "sourceNote": "Original general study practice question based on Nigerian court and criminal procedure principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-021",
+    "courseCode": "CSS 201",
+    "topic": "Criminal charge",
+    "difficulty": "Medium",
+    "question": "What is the principal function of a criminal charge?",
+    "options": [
+      "To inform the accused of the offence alleged with sufficient particulars as required by law",
+      "To announce the sentence before trial",
+      "To serve as the final judgment",
+      "To replace the prosecution's evidence"
+    ],
+    "answer": 0,
+    "explanation": "A charge formally sets out the allegation the accused must answer. It should comply with applicable procedural requirements and provide adequate information about the alleged offence.",
+    "sourceNote": "Original general study practice question based on criminal procedure principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-022",
+    "courseCode": "CSS 201",
+    "topic": "Role of the prosecution",
+    "difficulty": "Easy",
+    "question": "Which statement best describes the role of a prosecutor in a criminal trial?",
+    "options": [
+      "To assist the court by presenting the case for the state fairly and in accordance with law",
+      "To decide the verdict personally",
+      "To act as the accused person's judge",
+      "To guarantee conviction in every prosecution"
+    ],
+    "answer": 0,
+    "explanation": "The prosecutor presents the state's case and has duties to act fairly and comply with law and professional obligations. The court, not the prosecutor, determines guilt.",
+    "sourceNote": "Original general study practice question based on criminal justice principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-023",
+    "courseCode": "CSS 201",
+    "topic": "Role of defence counsel",
+    "difficulty": "Easy",
+    "question": "What is a central responsibility of defence counsel in criminal proceedings?",
+    "options": [
+      "To protect the accused person's legal rights and test the prosecution's case",
+      "To conceal evidence unlawfully",
+      "To determine the court's final judgment",
+      "To prosecute the accused on behalf of the state"
+    ],
+    "answer": 0,
+    "explanation": "Defence counsel advises and represents the accused, safeguards fair-trial rights, challenges evidence where appropriate and presents the defence in accordance with professional and legal duties.",
+    "sourceNote": "Original general study practice question based on criminal justice principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-024",
+    "courseCode": "CSS 201",
+    "topic": "Witness competence",
+    "difficulty": "Medium",
+    "question": "Which statement about witness competence is most accurate?",
+    "options": [
+      "Every person is automatically disqualified from giving evidence if they are related to a party",
+      "Competence is governed by legal rules, and relationship alone does not automatically make a person incompetent",
+      "Only police officers may testify in criminal cases",
+      "A witness must have personally investigated the offence"
+    ],
+    "answer": 1,
+    "explanation": "The Evidence Act sets rules on who is competent to testify. A person's relationship to a party does not, by itself, generally disqualify them; credibility and weight are separate questions.",
+    "sourceNote": "Based on the Evidence Act 2011 as amended, including provisions on competency and compellability. Original practice question."
+  },
+  {
+    "id": "CSS201-025",
+    "courseCode": "CSS 201",
+    "topic": "Examination-in-chief",
+    "difficulty": "Medium",
+    "question": "Examination-in-chief is ordinarily conducted by:",
+    "options": [
+      "The party who called the witness",
+      "The opposing party only",
+      "The court registrar",
+      "A journalist in the courtroom"
+    ],
+    "answer": 0,
+    "explanation": "Examination-in-chief is the initial questioning of a witness by the party who called that witness. It is generally followed by cross-examination and, where permitted, re-examination.",
+    "sourceNote": "Original general study practice question based on trial procedure; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-026",
+    "courseCode": "CSS 201",
+    "topic": "Re-examination",
+    "difficulty": "Medium",
+    "question": "What is the usual purpose of re-examination?",
+    "options": [
+      "To clarify matters arising from cross-examination, subject to the court's rules",
+      "To allow the witness to sentence the accused",
+      "To introduce any unrelated allegation without restriction",
+      "To repeat the entire prosecution case"
+    ],
+    "answer": 0,
+    "explanation": "Re-examination is generally used by the party who called the witness to clarify matters arising from cross-examination. The scope is controlled by procedural and evidential rules.",
+    "sourceNote": "Original general study practice question based on trial procedure; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-027",
+    "courseCode": "CSS 201",
+    "topic": "Standard of proof and reasonable doubt",
+    "difficulty": "Challenging",
+    "question": "At the end of a criminal trial, the evidence leaves the court with a reasonable doubt about an essential element of the offence. What is the proper general approach?",
+    "options": [
+      "Convict because the accused was charged",
+      "Resolve the doubt in favour of the accused and do not convict unless guilt is proved beyond reasonable doubt",
+      "Require the accused to prove innocence beyond reasonable doubt",
+      "Treat suspicion as sufficient proof"
+    ],
+    "answer": 1,
+    "explanation": "The prosecution must prove every essential element beyond reasonable doubt. If a reasonable doubt remains on an essential element after considering the evidence, the accused should receive the benefit of that doubt.",
+    "sourceNote": "Based on the Evidence Act 2011 as amended and Nigerian criminal law principles. Original practice question."
+  },
+  {
+    "id": "CSS201-028",
+    "courseCode": "CSS 201",
+    "topic": "Identification evidence",
+    "difficulty": "Challenging",
+    "question": "A witness identifies a suspect after seeing the person briefly during a stressful incident at night. Which issue should the court carefully assess?",
+    "options": [
+      "The reliability of the identification, including the witness's opportunity to observe and the conditions at the time",
+      "Only the suspect's clothing in court",
+      "Whether the witness has a large social-media following",
+      "Whether the suspect has already been arrested"
+    ],
+    "answer": 0,
+    "explanation": "Identification evidence must be assessed carefully. Relevant considerations can include duration and conditions of observation, distance, lighting, prior familiarity, time elapsed and the possibility of mistake. The weight depends on the full evidence and applicable law.",
+    "sourceNote": "Original general study practice question based on Nigerian evidence principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-029",
+    "courseCode": "CSS 201",
+    "topic": "Judicial impartiality",
+    "difficulty": "Medium",
+    "question": "Which situation most directly threatens the requirement of an impartial criminal trial?",
+    "options": [
+      "A judge deciding the case on admissible evidence and law",
+      "A judge having a personal interest in the outcome of the case",
+      "A witness being cross-examined",
+      "The prosecution presenting its evidence"
+    ],
+    "answer": 1,
+    "explanation": "A fair trial requires an independent and impartial adjudicator. A judge's personal interest or disqualifying bias may undermine the fairness of proceedings and raise a serious legal issue.",
+    "sourceNote": "Based on the fair-hearing guarantee in section 36 of the Constitution of the Federal Republic of Nigeria 1999 (as amended). Original practice question."
+  },
+  {
+    "id": "CSS201-030",
+    "courseCode": "CSS 201",
+    "topic": "Appeals",
+    "difficulty": "Medium",
+    "question": "What is the general purpose of an appeal in the criminal justice process?",
+    "options": [
+      "To ask a higher court, where jurisdiction and procedural rules permit, to review a decision of a lower court",
+      "To allow the police to rewrite the judgment",
+      "To guarantee a new trial in every case",
+      "To replace all trial evidence with public opinion"
+    ],
+    "answer": 0,
+    "explanation": "An appeal provides a legal route for a higher court to review a decision on grounds recognised by law. The right, forum, time limits and procedure depend on the applicable constitutional and statutory provisions.",
+    "sourceNote": "Original general study practice question based on Nigerian criminal appellate procedure; not an official FUOYE past question."
   }
 ]
