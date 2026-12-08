@@ -2254,5 +2254,245 @@
     "answer": 1,
     "explanation": "Security personnel must act within lawful authority and organisational procedures, use proportionate measures and respect privacy and dignity. A manager's instruction does not automatically make an action lawful.",
     "sourceNote": "Original scenario-based practice question based on professional ethics and rights; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-001",
+    "courseCode": "CSS 213",
+    "topic": "Meaning of national security",
+    "difficulty": "Easy",
+    "question": "National security is best understood as:",
+    "options": [
+      "The protection of a state's sovereignty, people, institutions and vital interests from serious threats",
+      "The protection of government buildings only",
+      "The use of military force in every foreign dispute",
+      "The elimination of all political disagreement"
+    ],
+    "answer": 0,
+    "explanation": "National security concerns the protection of a state's core interests and the safety and well-being of its population. It can include military and non-military dimensions.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-002",
+    "courseCode": "CSS 213",
+    "topic": "National security policy",
+    "difficulty": "Easy",
+    "question": "What is the primary purpose of a national security policy?",
+    "options": [
+      "To provide a framework for identifying security interests, priorities and responses to threats",
+      "To replace the constitution",
+      "To assign every security responsibility to one individual",
+      "To prevent cooperation with other states"
+    ],
+    "answer": 0,
+    "explanation": "A national security policy sets out a state's security objectives, principles, priorities and broad approach to protecting its interests.",
+    "sourceNote": "Original practice question based on general security-policy concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-003",
+    "courseCode": "CSS 213",
+    "topic": "National interest",
+    "difficulty": "Easy",
+    "question": "Which of the following is commonly considered a core national interest?",
+    "options": [
+      "Preserving sovereignty and territorial integrity",
+      "Promoting private disputes between citizens",
+      "Preventing all international trade",
+      "Replacing diplomacy with force"
+    ],
+    "answer": 0,
+    "explanation": "Sovereignty and territorial integrity are widely recognised national interests, alongside public safety, economic well-being and constitutional order.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-004",
+    "courseCode": "CSS 213",
+    "topic": "Traditional security",
+    "difficulty": "Easy",
+    "question": "Traditional national security approaches have historically focused most heavily on:",
+    "options": [
+      "Military threats and the defence of the state against external aggression",
+      "Public health communication alone",
+      "Online consumer protection alone",
+      "Local waste management only"
+    ],
+    "answer": 0,
+    "explanation": "Traditional security studies placed strong emphasis on military power, territorial defence and threats from other states. Contemporary approaches also consider non-military risks.",
+    "sourceNote": "Original practice question based on security-studies concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-005",
+    "courseCode": "CSS 213",
+    "topic": "Non-traditional security",
+    "difficulty": "Medium",
+    "question": "Which issue is an example of a non-traditional security concern?",
+    "options": [
+      "A pandemic that disrupts public health and essential services",
+      "A conventional border invasion only",
+      "A formal military alliance",
+      "A routine ceremonial parade"
+    ],
+    "answer": 0,
+    "explanation": "Non-traditional security includes risks such as pandemics, climate-related hazards, cyber threats, organised crime and severe economic disruption.",
+    "sourceNote": "Original practice question based on contemporary security concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-006",
+    "courseCode": "CSS 213",
+    "topic": "National security strategy",
+    "difficulty": "Medium",
+    "question": "A national security strategy is most useful when it:",
+    "options": [
+      "Connects security objectives with available capabilities, priorities and coordinated actions",
+      "Lists threats without assigning responsibilities",
+      "Treats every threat as equally urgent",
+      "Ignores changes in the strategic environment"
+    ],
+    "answer": 0,
+    "explanation": "Strategy links desired outcomes to resources, methods, priorities and coordination. It should be realistic and responsive to changing conditions.",
+    "sourceNote": "Original practice question based on strategic-planning concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-007",
+    "courseCode": "CSS 213",
+    "topic": "Threat assessment",
+    "difficulty": "Medium",
+    "question": "Why should a state conduct regular strategic threat assessments?",
+    "options": [
+      "To identify changing threats, vulnerabilities and potential consequences before setting priorities",
+      "To confirm that existing policies never need revision",
+      "To replace intelligence analysis with rumours",
+      "To guarantee that every threat can be eliminated"
+    ],
+    "answer": 0,
+    "explanation": "Regular assessment helps decision-makers understand the evolving security environment, compare risks and adapt policy and resource allocation.",
+    "sourceNote": "Original practice question based on risk and strategic assessment; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-008",
+    "courseCode": "CSS 213",
+    "topic": "Diplomacy and security",
+    "difficulty": "Easy",
+    "question": "How can diplomacy contribute to national security?",
+    "options": [
+      "By negotiating, building confidence, resolving disputes and developing cooperation",
+      "By making intelligence and defence institutions unnecessary in all cases",
+      "By guaranteeing that states will never disagree",
+      "By preventing communication between governments"
+    ],
+    "answer": 0,
+    "explanation": "Diplomacy can reduce tensions, establish agreements, build partnerships and help manage disputes before they escalate.",
+    "sourceNote": "Original practice question based on international relations and security concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-009",
+    "courseCode": "CSS 213",
+    "topic": "Collective security",
+    "difficulty": "Medium",
+    "question": "The idea of collective security is based on the principle that:",
+    "options": [
+      "States cooperate to respond to threats to peace and security, treating aggression as a concern for the wider group",
+      "Each state must ignore threats to other states",
+      "Only one state may maintain diplomatic relations",
+      "All disputes must be settled through unilateral force"
+    ],
+    "answer": 0,
+    "explanation": "Collective security arrangements seek cooperative responses to threats to international peace, although their effectiveness depends on political will and institutional capacity.",
+    "sourceNote": "Original practice question based on international security concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-010",
+    "courseCode": "CSS 213",
+    "topic": "Alliance and collective defence",
+    "difficulty": "Challenging",
+    "question": "Which statement best distinguishes collective defence from collective security?",
+    "options": [
+      "Collective defence is generally organised around protecting members against an external attack, while collective security addresses threats to peace more broadly",
+      "They are always identical in membership and purpose",
+      "Collective defence excludes military cooperation",
+      "Collective security applies only within one country's police service"
+    ],
+    "answer": 0,
+    "explanation": "Collective defence usually involves a defined group pledging mutual support against an attack on a member. Collective security is a broader concept aimed at responding to threats to peace.",
+    "sourceNote": "Original practice question based on comparative security arrangements; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-011",
+    "courseCode": "CSS 213",
+    "topic": "Regional security cooperation",
+    "difficulty": "Medium",
+    "question": "What is one potential advantage of regional security cooperation?",
+    "options": [
+      "States can share information and coordinate responses to cross-border threats",
+      "It removes the need for national institutions",
+      "It guarantees that all regional interests are identical",
+      "It prevents states from consulting one another"
+    ],
+    "answer": 0,
+    "explanation": "Cross-border threats such as trafficking, terrorism and organised crime may require information-sharing and coordinated action among neighbouring states.",
+    "sourceNote": "Original practice question based on regional-security concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-012",
+    "courseCode": "CSS 213",
+    "topic": "Civil-military relations",
+    "difficulty": "Medium",
+    "question": "Healthy civil-military relations in a constitutional democracy generally require:",
+    "options": [
+      "Professional armed forces operating under lawful civilian authority and constitutional oversight",
+      "Military institutions acting without legal accountability",
+      "The armed forces controlling all civilian institutions",
+      "The removal of legislative oversight"
+    ],
+    "answer": 0,
+    "explanation": "Democratic civil-military relations depend on constitutional authority, professional conduct, civilian oversight and respect for the rule of law.",
+    "sourceNote": "Original practice question based on democratic governance and security-sector principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-013",
+    "courseCode": "CSS 213",
+    "topic": "Human security",
+    "difficulty": "Medium",
+    "question": "The concept of human security shifts attention towards:",
+    "options": [
+      "The safety, dignity and essential needs of individuals and communities as well as the state",
+      "Territorial borders alone",
+      "Military equipment inventories only",
+      "The interests of political leaders alone"
+    ],
+    "answer": 0,
+    "explanation": "Human security places people at the centre and considers threats to their safety, livelihood, health, dignity and ability to live free from fear and deprivation.",
+    "sourceNote": "Original practice question based on human-security concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-014",
+    "courseCode": "CSS 213",
+    "topic": "Policy implementation",
+    "difficulty": "Medium",
+    "question": "A national security policy may fail during implementation when:",
+    "options": [
+      "Institutions lack coordination, resources, clear responsibilities or accountability",
+      "Objectives are communicated clearly",
+      "Relevant agencies cooperate and review progress",
+      "Resources are matched to assessed priorities"
+    ],
+    "answer": 0,
+    "explanation": "Even a sound policy can fail when institutions do not coordinate, responsibilities are unclear, resources are inadequate or oversight is weak.",
+    "sourceNote": "Original practice question based on public-policy implementation; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS213-015",
+    "courseCode": "CSS 213",
+    "topic": "Evaluating national security strategy",
+    "difficulty": "Challenging",
+    "question": "Which approach provides the strongest basis for evaluating a national security strategy?",
+    "options": [
+      "Reviewing outcomes, costs, rights impacts, institutional performance and whether objectives remain relevant",
+      "Counting announcements made by officials only",
+      "Assuming more spending always means greater security",
+      "Avoiding independent review"
+    ],
+    "answer": 0,
+    "explanation": "A balanced evaluation considers whether objectives are being achieved, whether resources are used effectively, whether rights are protected and whether the strategy adapts to new conditions.",
+    "sourceNote": "Original practice question based on strategic evaluation and governance; not an official FUOYE past question."
   }
 ]
