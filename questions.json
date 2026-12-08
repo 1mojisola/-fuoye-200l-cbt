@@ -4303,5 +4303,21 @@
     "answer": 0,
     "explanation": "Civil society organisations can contribute through research, advocacy, public consultation and monitoring, while respecting lawful institutional roles.",
     "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS201-031",
+    "courseCode": "CSS 201",
+    "topic": "Unsworn evidence of a child",
+    "difficulty": "Medium",
+    "question": "Under section 209 of Nigeria's Evidence Act, when may a child who has not attained the age of 14 give evidence?",
+    "options": [
+      "Whenever a parent or guardian gives permission, without any assessment by the court",
+      "When the court considers the child sufficiently intelligent to justify receiving the evidence and satisfied that the child understands the duty of speaking the truth",
+      "Only after the child takes an oath in the same way as an adult",
+      "Only when the accused person agrees to the child's testimony"
+    ],
+    "answer": 1,
+    "explanation": "Section 209(1) provides that a child below 14 gives evidence otherwise than on oath or affirmation if the court considers the child sufficiently intelligent to justify receiving the evidence and understands the duty of speaking the truth. Under section 209(3), a conviction cannot rest on such prosecution testimony unless it is corroborated by other material evidence implicating the defendant.",
+    "sourceNote": "Based on section 209 of the Nigerian Evidence Act, 2011, as amended. Original practice question; not an official FUOYE past question."
   }
 ]
