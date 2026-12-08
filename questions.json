@@ -1774,5 +1774,245 @@
     "answer": 1,
     "explanation": "Community partnership is valuable, but it does not authorise vigilantism or arbitrary detention. Information should be assessed and any intervention must comply with applicable law and rights protections.",
     "sourceNote": "Original scenario-based practice question based on community policing and rule-of-law principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-001",
+    "courseCode": "CSS 209",
+    "topic": "Meaning of corruption",
+    "difficulty": "Easy",
+    "question": "Which statement best describes corruption in public administration?",
+    "options": [
+      "The lawful use of public resources for public benefit",
+      "The abuse of entrusted power or position for private or improper benefit",
+      "Any disagreement between public officials",
+      "The ordinary implementation of government policy"
+    ],
+    "answer": 1,
+    "explanation": "Corruption involves misuse of entrusted authority or resources for an improper benefit. It can occur in public and private institutions.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-002",
+    "courseCode": "CSS 209",
+    "topic": "Bribery",
+    "difficulty": "Easy",
+    "question": "A public officer requests money before performing a duty that should be provided officially. This is best described as:",
+    "options": [
+      "Bribery or solicitation of an improper advantage",
+      "Routine budgeting",
+      "Whistleblowing",
+      "A lawful service charge in every circumstance"
+    ],
+    "answer": 0,
+    "explanation": "Requesting an unofficial payment in exchange for performing an official duty is a form of bribery or corrupt solicitation.",
+    "sourceNote": "Original practice question based on general anti-corruption concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-003",
+    "courseCode": "CSS 209",
+    "topic": "Embezzlement",
+    "difficulty": "Easy",
+    "question": "Which situation most clearly illustrates embezzlement?",
+    "options": [
+      "A citizen criticises a government policy",
+      "An employee diverts funds entrusted to their care for personal use",
+      "An agency publishes its annual report",
+      "A court reviews a contract"
+    ],
+    "answer": 1,
+    "explanation": "Embezzlement involves dishonest appropriation or conversion of money or property entrusted to a person, subject to the applicable legal definition.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-004",
+    "courseCode": "CSS 209",
+    "topic": "Money laundering",
+    "difficulty": "Easy",
+    "question": "The central purpose of money laundering is to:",
+    "options": [
+      "Conceal the illicit origin of proceeds and make them appear legitimate",
+      "Increase the transparency of public spending",
+      "Register a lawful business",
+      "Prevent all cash transactions"
+    ],
+    "answer": 0,
+    "explanation": "Money laundering disguises the criminal origin, ownership or movement of proceeds so they may appear to come from legitimate sources.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-005",
+    "courseCode": "CSS 209",
+    "topic": "Stages of money laundering",
+    "difficulty": "Medium",
+    "question": "Which sequence is commonly used to explain the stages of money laundering?",
+    "options": [
+      "Detection, arrest, trial",
+      "Placement, layering, integration",
+      "Budgeting, auditing, taxation",
+      "Recruitment, training, deployment"
+    ],
+    "answer": 1,
+    "explanation": "The commonly described stages are placement of illicit funds into the financial system, layering to obscure their origin, and integration into the legitimate economy. Real cases may not follow a neat sequence.",
+    "sourceNote": "Original practice question based on general financial-crime concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-006",
+    "courseCode": "CSS 209",
+    "topic": "Procurement fraud",
+    "difficulty": "Medium",
+    "question": "A procurement officer secretly helps a preferred bidder manipulate tender requirements in exchange for a benefit. This is an example of:",
+    "options": [
+      "Procurement-related corruption and conflict of interest",
+      "Ordinary competition",
+      "Public consultation",
+      "Independent auditing"
+    ],
+    "answer": 0,
+    "explanation": "Manipulating procurement for private benefit undermines fairness, value for money and public confidence.",
+    "sourceNote": "Original scenario-based practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-007",
+    "courseCode": "CSS 209",
+    "topic": "Conflict of interest",
+    "difficulty": "Medium",
+    "question": "Why should a public official disclose a personal interest in a contract being considered by their department?",
+    "options": [
+      "Disclosure automatically proves guilt",
+      "It allows the institution to assess and manage the risk of biased decision-making",
+      "It guarantees the official will receive the contract",
+      "It removes the need for procurement rules"
+    ],
+    "answer": 1,
+    "explanation": "Disclosure helps an institution identify, prevent or manage actual, potential or perceived conflicts of interest. The official may need to recuse themselves under applicable rules.",
+    "sourceNote": "Original practice question based on public-sector ethics; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-008",
+    "courseCode": "CSS 209",
+    "topic": "Cyber-enabled financial crime",
+    "difficulty": "Easy",
+    "question": "A fraudster sends a fake bank message directing a customer to a counterfeit login page to steal credentials. This is commonly known as:",
+    "options": [
+      "Phishing",
+      "Legitimate authentication",
+      "Public procurement",
+      "Forensic auditing"
+    ],
+    "answer": 0,
+    "explanation": "Phishing uses deceptive communications or websites to trick people into disclosing sensitive information, which may then be used for fraud.",
+    "sourceNote": "Original practice question based on general cybercrime awareness; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-009",
+    "courseCode": "CSS 209",
+    "topic": "Insider fraud",
+    "difficulty": "Medium",
+    "question": "Which control is most useful in reducing the risk that one employee can secretly create and approve a fraudulent payment?",
+    "options": [
+      "Allowing unrestricted access to all accounts",
+      "Segregation of duties and independent approval",
+      "Removing transaction records",
+      "Using shared passwords"
+    ],
+    "answer": 1,
+    "explanation": "Segregation of duties divides important tasks among different people, while independent approvals and audit trails make unauthorised transactions harder to conceal.",
+    "sourceNote": "Original practice question based on internal-control principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-010",
+    "courseCode": "CSS 209",
+    "topic": "Forensic accounting",
+    "difficulty": "Medium",
+    "question": "What is a major role of forensic accounting in investigating financial crime?",
+    "options": [
+      "Preparing fictional sales figures",
+      "Examining financial records and transactions to identify, explain and document possible irregularities",
+      "Replacing the court's role in determining guilt",
+      "Guaranteeing that every unusual transaction is criminal"
+    ],
+    "answer": 1,
+    "explanation": "Forensic accounting applies accounting and investigative skills to analyse records, trace funds and present findings. An unusual transaction is an investigative lead, not automatic proof of crime.",
+    "sourceNote": "Original practice question based on forensic-accounting concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-011",
+    "courseCode": "CSS 209",
+    "topic": "Suspicious transaction reporting",
+    "difficulty": "Challenging",
+    "question": "A bank employee notices transactions that appear inconsistent with a customer's known business activity. What is the appropriate general response?",
+    "options": [
+      "Ignore the pattern because the customer is wealthy",
+      "Follow the institution's lawful reporting and escalation procedures without tipping off the customer where prohibited",
+      "Post the customer's details online",
+      "Immediately declare the customer guilty"
+    ],
+    "answer": 1,
+    "explanation": "Financial institutions should assess and escalate suspicious activity through applicable compliance and reporting channels. Suspicion requires assessment; it is not a finding of guilt.",
+    "sourceNote": "Original practice question based on anti-money-laundering compliance principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-012",
+    "courseCode": "CSS 209",
+    "topic": "Whistleblowing",
+    "difficulty": "Medium",
+    "question": "Which condition most encourages responsible whistleblowing within an organisation?",
+    "options": [
+      "A confidential reporting channel and protection against retaliation under applicable policy and law",
+      "Automatic dismissal of anyone who reports wrongdoing",
+      "Public release of every reporter's identity",
+      "A rule that only senior managers may raise concerns"
+    ],
+    "answer": 0,
+    "explanation": "Safe, accessible reporting channels and credible protection against retaliation can help people report suspected wrongdoing. Reports should be assessed fairly and responsibly.",
+    "sourceNote": "Original practice question based on accountability and organisational integrity; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-013",
+    "courseCode": "CSS 209",
+    "topic": "Evidence preservation",
+    "difficulty": "Challenging",
+    "question": "During a financial-crime investigation, why is it important to preserve original records and maintain a clear chain of custody?",
+    "options": [
+      "To make evidence easier to alter",
+      "To support authenticity, integrity and the ability to explain how evidence was obtained and handled",
+      "To prevent the defence from examining evidence",
+      "To replace the need for lawful investigative authority"
+    ],
+    "answer": 1,
+    "explanation": "Proper preservation and documentation help demonstrate that records and devices have not been improperly altered and support their evidential reliability, subject to applicable rules of evidence.",
+    "sourceNote": "Original practice question based on general investigative and evidential principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-014",
+    "courseCode": "CSS 209",
+    "topic": "Institutional prevention",
+    "difficulty": "Medium",
+    "question": "Which combination is most likely to reduce opportunities for corruption in a public institution?",
+    "options": [
+      "Opaque procedures and unchecked discretion",
+      "Transparent processes, independent audits, clear rules, effective oversight and accessible complaint channels",
+      "Destroying financial records after each transaction",
+      "Allowing officials to approve their own expenses without review"
+    ],
+    "answer": 1,
+    "explanation": "Prevention is strongest when institutions combine transparency, sound internal controls, independent oversight, accountability and meaningful consequences for misconduct.",
+    "sourceNote": "Original practice question based on anti-corruption prevention principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-015",
+    "courseCode": "CSS 209",
+    "topic": "Investigation and presumption of innocence",
+    "difficulty": "Challenging",
+    "question": "Investigators find unexplained wealth linked to a public official. Which approach is most appropriate?",
+    "options": [
+      "Treat the official as convicted immediately",
+      "Document the facts, trace relevant transactions, seek lawful corroborating evidence and respect due process",
+      "Publicly announce guilt before completing inquiries",
+      "Ignore evidence that may contradict the initial suspicion"
+    ],
+    "answer": 1,
+    "explanation": "A sound investigation follows evidence, tests alternative explanations, uses lawful procedures and respects the presumption of innocence. Unexplained wealth may warrant inquiry but does not by itself establish guilt.",
+    "sourceNote": "Original scenario-based practice question based on investigative integrity and due-process principles; not an official FUOYE past question."
   }
 ]
