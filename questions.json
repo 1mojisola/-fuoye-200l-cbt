@@ -3694,5 +3694,245 @@
     "answer": 0,
     "explanation": "Population projections calculate possible future population size or structure using assumptions about fertility, mortality and migration. They are estimates, not certainties.",
     "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-001",
+    "courseCode": "PCS 207",
+    "topic": "Conflict",
+    "difficulty": "Easy",
+    "question": "In social and political studies, conflict generally refers to:",
+    "options": [
+      "A situation in which individuals or groups have incompatible interests, goals or values",
+      "A condition in which everyone agrees on every issue",
+      "The absence of social interaction",
+      "A process limited only to international trade"
+    ],
+    "answer": 0,
+    "explanation": "Conflict occurs when parties perceive their interests, goals, values or needs as incompatible. It may be managed peacefully or escalate into violence.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-002",
+    "courseCode": "PCS 207",
+    "topic": "Levels of conflict",
+    "difficulty": "Easy",
+    "question": "Which of the following is commonly recognised as a level at which conflict can occur?",
+    "options": [
+      "Interpersonal, within groups, between groups and between states",
+      "Only between countries",
+      "Only within families",
+      "Only between political parties"
+    ],
+    "answer": 0,
+    "explanation": "Conflict can occur at several levels, including between individuals, within groups, between groups and among states.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-003",
+    "courseCode": "PCS 207",
+    "topic": "Interstate conflict",
+    "difficulty": "Easy",
+    "question": "An interstate conflict is a conflict that occurs primarily:",
+    "options": [
+      "Between two or more sovereign states",
+      "Between individuals in one household",
+      "Within a single organisation",
+      "Between neighbouring communities only"
+    ],
+    "answer": 0,
+    "explanation": "Interstate conflict involves states as the principal parties, although other actors may also become involved.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-004",
+    "courseCode": "PCS 207",
+    "topic": "Intrastate conflict",
+    "difficulty": "Easy",
+    "question": "An intrastate conflict is best described as conflict:",
+    "options": [
+      "Occurring within the boundaries of a state, often involving domestic groups or government",
+      "Between two continents",
+      "Exclusively between two sovereign countries",
+      "Between international organisations over office space"
+    ],
+    "answer": 0,
+    "explanation": "Intrastate conflict takes place within a state and may involve government and domestic groups or factions.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-005",
+    "courseCode": "PCS 207",
+    "topic": "Causes of conflict",
+    "difficulty": "Medium",
+    "question": "Which combination can contribute to the outbreak or escalation of conflict?",
+    "options": [
+      "Competition over resources, political exclusion, identity tensions and weak institutions",
+      "Universal trust and effective dispute resolution",
+      "Equal access to opportunities in every circumstance",
+      "Consistent respect for the rule of law"
+    ],
+    "answer": 0,
+    "explanation": "Conflicts can have multiple interacting causes, including resource competition, exclusion, identity-related tensions and weak institutions.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-006",
+    "courseCode": "PCS 207",
+    "topic": "Structural causes",
+    "difficulty": "Medium",
+    "question": "In conflict analysis, structural causes are best understood as:",
+    "options": [
+      "Deep-rooted political, economic or social conditions that create grievances or vulnerability to conflict",
+      "A disagreement that lasts for only a few minutes",
+      "The immediate statement made during a negotiation",
+      "A temporary change in weather"
+    ],
+    "answer": 0,
+    "explanation": "Structural causes are underlying conditions, such as persistent inequality, exclusion or weak governance, that can make conflict more likely.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-007",
+    "courseCode": "PCS 207",
+    "topic": "Security dilemma",
+    "difficulty": "Medium",
+    "question": "The security dilemma occurs when:",
+    "options": [
+      "Measures taken by one state to increase its security make another state feel less secure, encouraging reciprocal actions",
+      "Two states agree to reduce tensions through dialogue",
+      "A state has no concerns about its security",
+      "A country abolishes all defence institutions"
+    ],
+    "answer": 0,
+    "explanation": "The security dilemma describes how defensive measures by one state may be interpreted as threatening by another, creating mutual suspicion and competition.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-008",
+    "courseCode": "PCS 207",
+    "topic": "War",
+    "difficulty": "Easy",
+    "question": "War is generally distinguished from other forms of conflict by:",
+    "options": [
+      "Organised armed violence between political or organised groups",
+      "The existence of any disagreement, however minor",
+      "A peaceful debate in a legislature",
+      "A disagreement resolved through mediation"
+    ],
+    "answer": 0,
+    "explanation": "War involves organised armed violence. Not every political or social conflict becomes war.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-009",
+    "courseCode": "PCS 207",
+    "topic": "Diplomacy",
+    "difficulty": "Easy",
+    "question": "The main purpose of diplomacy in managing international conflict is to:",
+    "options": [
+      "Communicate, negotiate and seek peaceful solutions between actors",
+      "Replace all international law",
+      "Ensure that every disagreement leads to force",
+      "Prevent states from maintaining relations"
+    ],
+    "answer": 0,
+    "explanation": "Diplomacy provides channels for communication, negotiation and peaceful management of disputes between states and other international actors.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-010",
+    "courseCode": "PCS 207",
+    "topic": "Mediation",
+    "difficulty": "Easy",
+    "question": "Mediation is a conflict-resolution process in which:",
+    "options": [
+      "A neutral third party helps disputing parties communicate and seek an agreed solution",
+      "A third party imposes a final decision without discussion",
+      "One party is prevented from expressing its position",
+      "The dispute is automatically referred to armed force"
+    ],
+    "answer": 0,
+    "explanation": "A mediator facilitates dialogue and agreement but ordinarily does not impose a binding outcome on the parties.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-011",
+    "courseCode": "PCS 207",
+    "topic": "International law",
+    "difficulty": "Medium",
+    "question": "One important purpose of international humanitarian law is to:",
+    "options": [
+      "Limit the effects of armed conflict and protect people who are not, or are no longer, participating in hostilities",
+      "Encourage attacks on civilians",
+      "Remove all legal obligations during wartime",
+      "Replace every domestic legal system"
+    ],
+    "answer": 0,
+    "explanation": "International humanitarian law regulates conduct during armed conflict and seeks to protect people who are not, or are no longer, taking part in hostilities.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-012",
+    "courseCode": "PCS 207",
+    "topic": "United Nations",
+    "difficulty": "Medium",
+    "question": "Which UN organ has primary responsibility under the UN Charter for maintaining international peace and security?",
+    "options": [
+      "The Security Council",
+      "The International Court of Justice alone",
+      "The Secretariat's public information office",
+      "The Economic and Social Council alone"
+    ],
+    "answer": 0,
+    "explanation": "The UN Charter gives the Security Council primary responsibility for maintaining international peace and security, acting within the Charter framework.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-013",
+    "courseCode": "PCS 207",
+    "topic": "Peacekeeping",
+    "difficulty": "Medium",
+    "question": "A central purpose of many United Nations peacekeeping operations is to:",
+    "options": [
+      "Help maintain or support peace in accordance with an authorised mandate and relevant principles",
+      "Conquer territory for contributing states",
+      "Replace all national governments permanently",
+      "Punish populations collectively"
+    ],
+    "answer": 0,
+    "explanation": "UN peacekeeping operations are established under mandates and commonly support ceasefires, political processes and protection-related tasks, subject to mission principles and circumstances.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-014",
+    "courseCode": "PCS 207",
+    "topic": "Conflict resolution",
+    "difficulty": "Medium",
+    "question": "Conflict resolution differs from simply suppressing violence because it seeks to:",
+    "options": [
+      "Address the issues and relationships underlying a dispute to achieve a more durable settlement",
+      "Ignore the grievances of affected communities",
+      "Prevent all future disagreement by banning discussion",
+      "Focus only on temporary silence between parties"
+    ],
+    "answer": 0,
+    "explanation": "Conflict resolution aims to address underlying incompatibilities and relationships, rather than merely stopping visible violence for a short period.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "PCS207-015",
+    "courseCode": "PCS 207",
+    "topic": "Post-conflict peacebuilding",
+    "difficulty": "Medium",
+    "question": "Post-conflict peacebuilding commonly includes:",
+    "options": [
+      "Rebuilding institutions, supporting reconciliation, restoring services and addressing causes of renewed violence",
+      "Destroying public institutions and excluding affected communities",
+      "Ending all international cooperation",
+      "Ignoring justice and economic recovery"
+    ],
+    "answer": 0,
+    "explanation": "Peacebuilding supports sustainable peace through stronger institutions, reconciliation, recovery, inclusion and efforts to reduce the risk of renewed conflict.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
   }
 ]
