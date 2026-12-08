@@ -4319,5 +4319,469 @@
     "answer": 1,
     "explanation": "Section 209(1) provides that a child below 14 gives evidence otherwise than on oath or affirmation if the court considers the child sufficiently intelligent to justify receiving the evidence and understands the duty of speaking the truth. Under section 209(3), a conviction cannot rest on such prosecution testimony unless it is corroborated by other material evidence implicating the defendant.",
     "sourceNote": "Based on section 209 of the Nigerian Evidence Act, 2011, as amended. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-016",
+    "courseCode": "CSS 203",
+    "topic": "History of the Nigeria Police Force",
+    "difficulty": "Easy",
+    "question": "Who was the first indigenous Inspector-General of Police in Nigeria?",
+    "options": [
+      "Louis Orok Edet",
+      "Kam Salem",
+      "Muhammadu Gambo",
+      "Sunday Adewusi"
+    ],
+    "answer": 0,
+    "explanation": "Louis Orok Edet became the first indigenous Inspector-General of Police in 1964.",
+    "sourceNote": "Based on historical accounts of the Nigeria Police Force. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS203-017",
+    "courseCode": "CSS 203",
+    "topic": "Formation of the Nigeria Police Force",
+    "difficulty": "Easy",
+    "question": "In which year were the Northern and Southern Nigeria Police forces merged to form the Nigeria Police Force?",
+    "options": [
+      "1861",
+      "1914",
+      "1930",
+      "1960"
+    ],
+    "answer": 2,
+    "explanation": "The Northern and Southern police forces continued to operate separately after the 1914 amalgamation of the territories and were merged to form the Nigeria Police Force in 1930.",
+    "sourceNote": "Based on the Nigeria Police Force's published history. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS203-018",
+    "courseCode": "CSS 203",
+    "topic": "Police rank structure",
+    "difficulty": "Easy",
+    "question": "Which rank is immediately above Assistant Superintendent of Police (ASP) in the Nigeria Police Force?",
+    "options": [
+      "Deputy Superintendent of Police (DSP)",
+      "Inspector",
+      "Sergeant",
+      "Constable"
+    ],
+    "answer": 0,
+    "explanation": "In the commonly stated rank hierarchy, DSP is above ASP and below Superintendent of Police (SP).",
+    "sourceNote": "Based on the published Nigeria Police Force rank hierarchy. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS203-019",
+    "courseCode": "CSS 203",
+    "topic": "Police reform",
+    "difficulty": "Easy",
+    "question": "What happened to the Special Anti-Robbery Squad (SARS) following the 2020 #EndSARS protests?",
+    "options": [
+      "It was disbanded",
+      "It was renamed the Police Service Commission",
+      "It became a branch of the armed forces",
+      "It was expanded into a national court"
+    ],
+    "answer": 0,
+    "explanation": "The Nigeria Police Force announced the dissolution of SARS in October 2020 following widespread protests and allegations of abuse.",
+    "sourceNote": "Based on the publicly announced 2020 dissolution of SARS. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS205-016",
+    "courseCode": "CSS 205",
+    "topic": "Problem-oriented policing",
+    "difficulty": "Medium",
+    "question": "In the SARA model of problem-oriented policing, what does the letter A after Scanning stand for?",
+    "options": [
+      "Analysis",
+      "Arrest",
+      "Administration",
+      "Allocation"
+    ],
+    "answer": 0,
+    "explanation": "SARA stands for Scanning, Analysis, Response and Assessment. Analysis helps identify the underlying causes and patterns of a recurring problem.",
+    "sourceNote": "Original practice question based on the SARA model; not an official past question."
+  },
+  {
+    "id": "CSS207-016",
+    "courseCode": "CSS 207",
+    "topic": "Merton's strain theory",
+    "difficulty": "Medium",
+    "question": "In Merton's strain theory, innovation occurs when a person:",
+    "options": [
+      "Accepts culturally approved goals but uses illegitimate means to pursue them",
+      "Rejects both cultural goals and legitimate means",
+      "Accepts both cultural goals and legitimate means",
+      "Rejects cultural goals but continues to use legitimate means"
+    ],
+    "answer": 0,
+    "explanation": "Innovation accepts the dominant cultural goals but rejects or lacks access to legitimate means, turning instead to alternative means.",
+    "sourceNote": "Original practice question based on Merton's strain theory; not an official past question."
+  },
+  {
+    "id": "CSS209-016",
+    "courseCode": "CSS 209",
+    "topic": "Advance-fee fraud",
+    "difficulty": "Easy",
+    "question": "Advance-fee fraud in Nigeria is commonly associated with which section of the Criminal Code tradition and popular label?",
+    "options": [
+      "419",
+      "420",
+      "421",
+      "418"
+    ],
+    "answer": 0,
+    "explanation": "Advance-fee fraud is widely known in Nigeria as '419', a reference to section 419 of the Criminal Code. The precise applicable offence and statute depend on the facts and current law.",
+    "sourceNote": "Original practice question; legal references should be checked against the applicable current statute."
+  },
+  {
+    "id": "CSS211-016",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Security assessment",
+    "difficulty": "Easy",
+    "question": "What is the primary purpose of a security survey in an organisation?",
+    "options": [
+      "To identify risks, vulnerabilities and security weaknesses",
+      "To determine employees' salaries",
+      "To count uniforms",
+      "To replace all staff training"
+    ],
+    "answer": 0,
+    "explanation": "A security survey examines an organisation's premises, procedures and operations to identify vulnerabilities and recommend proportionate protective measures.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS211-017",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Security patrol supervision",
+    "difficulty": "Easy",
+    "question": "What is the main purpose of a guard-tour system?",
+    "options": [
+      "To help verify that assigned patrol points are visited as required",
+      "To allow guards to leave their posts without notice",
+      "To replace emergency procedures",
+      "To record visitors' personal opinions"
+    ],
+    "answer": 0,
+    "explanation": "A guard-tour system records or verifies patrol activity and helps supervisors monitor whether required patrol points are checked.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS211-018",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Key control",
+    "difficulty": "Easy",
+    "question": "A properly managed key-control system primarily helps prevent:",
+    "options": [
+      "Unauthorised access and uncontrolled key duplication",
+      "Routine cleaning",
+      "Scheduled staff training",
+      "The use of visitor registers"
+    ],
+    "answer": 0,
+    "explanation": "Key control tracks who holds keys, restricts access and reduces the risk of unauthorised duplication or use.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS211-019",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Visitor management",
+    "difficulty": "Easy",
+    "question": "Which procedure is a basic part of visitor management at a restricted facility?",
+    "options": [
+      "Recording visitors and arranging escorts where required",
+      "Allowing every visitor to enter without checks",
+      "Keeping no entry records",
+      "Giving visitors unrestricted access to all rooms"
+    ],
+    "answer": 0,
+    "explanation": "Visitor management commonly includes registration, identity or authorisation checks, access limits and escorting visitors in restricted areas where necessary.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS219-016",
+    "courseCode": "CSS 219",
+    "topic": "Security intelligence agencies",
+    "difficulty": "Easy",
+    "question": "Which Nigerian agency is primarily responsible for domestic intelligence and internal security?",
+    "options": [
+      "Department of State Services (DSS)",
+      "National Intelligence Agency (NIA)",
+      "Federal Road Safety Corps (FRSC)",
+      "Nigerian Correctional Service"
+    ],
+    "answer": 0,
+    "explanation": "The DSS is Nigeria's domestic intelligence and security service. Its functions should be understood within the limits of its legal mandate.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS219-017",
+    "courseCode": "CSS 219",
+    "topic": "External intelligence",
+    "difficulty": "Easy",
+    "question": "Which Nigerian agency is primarily associated with foreign or external intelligence?",
+    "options": [
+      "National Intelligence Agency (NIA)",
+      "Department of State Services (DSS)",
+      "Nigeria Security and Civil Defence Corps (NSCDC)",
+      "Federal Road Safety Corps (FRSC)"
+    ],
+    "answer": 0,
+    "explanation": "The NIA is Nigeria's foreign intelligence agency, while the DSS is primarily concerned with domestic intelligence and internal security.",
+    "sourceNote": "Original introductory practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-016",
+    "courseCode": "CSS 221",
+    "topic": "Realism in security studies",
+    "difficulty": "Easy",
+    "question": "Realist approaches generally describe the international system as:",
+    "options": [
+      "Anarchic, with no central world government above sovereign states",
+      "Governed by a single world police force",
+      "A system in which states have no competing interests",
+      "A fully unified political community"
+    ],
+    "answer": 0,
+    "explanation": "In international relations, anarchy means the absence of a central authority above sovereign states; it does not simply mean disorder.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-017",
+    "courseCode": "CSS 221",
+    "topic": "Realism in security studies",
+    "difficulty": "Easy",
+    "question": "Which concern is commonly central to realist explanations of state behaviour?",
+    "options": [
+      "Survival, power and national interest",
+      "Charity as the sole foreign-policy goal",
+      "The elimination of all national interests",
+      "The absence of competition"
+    ],
+    "answer": 0,
+    "explanation": "Realist theories commonly emphasise state survival, power, security and the pursuit of national interests in an anarchic international system.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-018",
+    "courseCode": "CSS 221",
+    "topic": "Liberal institutionalism",
+    "difficulty": "Medium",
+    "question": "Liberal institutionalists argue that international institutions can:",
+    "options": [
+      "Facilitate cooperation by reducing uncertainty and supporting agreements",
+      "Guarantee that war will never occur",
+      "Replace every national government",
+      "Make international rules irrelevant"
+    ],
+    "answer": 0,
+    "explanation": "Institutions can support cooperation by providing information, monitoring commitments, establishing expectations and lowering some barriers to collective action.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-019",
+    "courseCode": "CSS 221",
+    "topic": "Copenhagen School",
+    "difficulty": "Medium",
+    "question": "Which scholar is strongly associated with the Copenhagen School of security studies?",
+    "options": [
+      "Barry Buzan",
+      "Hans Morgenthau",
+      "Karl Marx",
+      "Sigmund Freud"
+    ],
+    "answer": 0,
+    "explanation": "Barry Buzan is a leading scholar associated with the Copenhagen School and its work on broadening the study of security.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-020",
+    "courseCode": "CSS 221",
+    "topic": "Securitization theory",
+    "difficulty": "Medium",
+    "question": "In securitization theory, securitization refers most closely to:",
+    "options": [
+      "A process through which an issue is presented and accepted as an existential security threat",
+      "The routine purchase of military equipment",
+      "The automatic declaration of every social problem as a crime",
+      "The transfer of all public services to the military"
+    ],
+    "answer": 0,
+    "explanation": "Securitization examines how political actors frame an issue as an existential threat and how relevant audiences accept or contest that framing.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-021",
+    "courseCode": "CSS 221",
+    "topic": "Human security",
+    "difficulty": "Easy",
+    "question": "Which group of concerns best reflects the human-security approach?",
+    "options": [
+      "Food, health, personal and community security",
+      "Military strength and borders only",
+      "Weapons procurement alone",
+      "Territorial expansion alone"
+    ],
+    "answer": 0,
+    "explanation": "Human security broadens attention from state and military security to the safety, dignity and well-being of people, including economic, food, health, personal and community dimensions.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-022",
+    "courseCode": "CSS 221",
+    "topic": "Constructivism",
+    "difficulty": "Medium",
+    "question": "Constructivist approaches to security emphasise that:",
+    "options": [
+      "Ideas, identities and shared norms help shape actors' interests and threat perceptions",
+      "Material power is the only influence on state behaviour",
+      "All states have identical interests",
+      "Anarchy has one fixed meaning in every relationship"
+    ],
+    "answer": 0,
+    "explanation": "Constructivists examine how social interaction, identities, norms and shared meanings shape how states and other actors understand their interests and threats.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-023",
+    "courseCode": "CSS 221",
+    "topic": "Security dilemma",
+    "difficulty": "Medium",
+    "question": "What is the security dilemma in international relations?",
+    "options": [
+      "One state's measures to increase its security can make another state feel less secure",
+      "All states automatically trust one another",
+      "A situation in which states have no security concerns",
+      "A guarantee that military competition will end"
+    ],
+    "answer": 0,
+    "explanation": "A state may take defensive measures that another interprets as threatening, prompting countermeasures and increasing insecurity on both sides.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-024",
+    "courseCode": "CSS 221",
+    "topic": "Marxist perspectives on security",
+    "difficulty": "Medium",
+    "question": "Marxist approaches to security commonly draw attention to:",
+    "options": [
+      "Class relations, capitalism and material inequalities",
+      "Individual personality alone",
+      "The idea that economic structures never affect security",
+      "Military technology without social context"
+    ],
+    "answer": 0,
+    "explanation": "Marxist perspectives examine how class relations, economic power and capitalist structures shape conflict, insecurity and the distribution of resources.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS221-025",
+    "courseCode": "CSS 221",
+    "topic": "Traditional security threats",
+    "difficulty": "Easy",
+    "question": "Which of the following is a traditional state-centred security threat?",
+    "options": [
+      "Interstate armed conflict",
+      "A seasonal change in fashion",
+      "A routine change in school timetable",
+      "A local sporting competition"
+    ],
+    "answer": 0,
+    "explanation": "Traditional security studies have placed particular emphasis on military threats to states, including armed conflict between states.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-016",
+    "courseCode": "CSS 217",
+    "topic": "Deterrence",
+    "difficulty": "Easy",
+    "question": "General deterrence is intended primarily to:",
+    "options": [
+      "Discourage the wider public from committing offences",
+      "Discourage only one particular offender",
+      "Compensate a victim financially",
+      "Determine whether a witness is competent"
+    ],
+    "answer": 0,
+    "explanation": "General deterrence seeks to discourage offending by people generally through the example or perceived consequences of sanctions.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-017",
+    "courseCode": "CSS 217",
+    "topic": "Deterrence",
+    "difficulty": "Easy",
+    "question": "Specific deterrence is directed primarily at:",
+    "options": [
+      "The individual offender, to discourage future offending",
+      "The general public only",
+      "The victim's family",
+      "The court registry"
+    ],
+    "answer": 0,
+    "explanation": "Specific deterrence aims to discourage the particular person sanctioned from committing further offences.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-018",
+    "courseCode": "CSS 217",
+    "topic": "Awaiting-trial persons",
+    "difficulty": "Easy",
+    "question": "A person held in custody while awaiting the determination of a criminal charge should generally be described as:",
+    "options": [
+      "An awaiting-trial detainee who has not yet been convicted of that charge",
+      "A convicted prisoner serving a sentence",
+      "A person who has been acquitted",
+      "A person on parole"
+    ],
+    "answer": 0,
+    "explanation": "A person awaiting trial has not been convicted of the charge and is entitled to the presumption of innocence, subject to lawful remand and detention procedures.",
+    "sourceNote": "Original practice question; not an official past question."
+  },
+  {
+    "id": "FSS101-016",
+    "courseCode": "FSS 101",
+    "topic": "Factorials",
+    "difficulty": "Easy",
+    "question": "What is the value of 3! (three factorial)?",
+    "options": [
+      "6",
+      "9",
+      "3",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "A factorial is the product of the positive integers from the given number down to 1: 3! = 3 × 2 × 1 = 6.",
+    "sourceNote": "Original introductory mathematics practice question; not an official past question."
+  },
+  {
+    "id": "FSS101-017",
+    "courseCode": "FSS 101",
+    "topic": "Fractions",
+    "difficulty": "Easy",
+    "question": "What is 6/12 in its simplest form?",
+    "options": [
+      "1/2",
+      "2",
+      "6",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Divide the numerator and denominator by their greatest common divisor, 6: 6/12 = 1/2.",
+    "sourceNote": "Original introductory mathematics practice question; not an official past question."
+  },
+  {
+    "id": "FSS101-018",
+    "courseCode": "FSS 101",
+    "topic": "Operations with integers",
+    "difficulty": "Easy",
+    "question": "Evaluate 15 − (−5).",
+    "options": [
+      "20",
+      "10",
+      "−20",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "Subtracting a negative number is equivalent to adding its positive value: 15 − (−5) = 15 + 5 = 20.",
+    "sourceNote": "Original introductory mathematics practice question; not an official past question."
   }
 ]
