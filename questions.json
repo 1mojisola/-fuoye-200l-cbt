@@ -1534,5 +1534,245 @@
     "answer": 1,
     "explanation": "Integrity requires truthful records and appropriate reporting of misconduct. Falsifying official records can obstruct accountability and damage the administration of justice.",
     "sourceNote": "Original scenario-based practice question on police integrity; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-001",
+    "courseCode": "CSS 205",
+    "topic": "Meaning of police-community relations",
+    "difficulty": "Easy",
+    "question": "Police-community relations primarily refers to:",
+    "options": [
+      "The relationship and interaction between police institutions and the communities they serve",
+      "The relationship between police officers and foreign armies only",
+      "The process of selecting judges",
+      "The internal promotion system of the police alone"
+    ],
+    "answer": 0,
+    "explanation": "Police-community relations concerns the quality of interaction, cooperation, communication and mutual expectations between police and members of the public.",
+    "sourceNote": "Original introductory practice question based on general policing concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-002",
+    "courseCode": "CSS 205",
+    "topic": "Community policing",
+    "difficulty": "Easy",
+    "question": "Which statement best describes community policing?",
+    "options": [
+      "A strategy based only on increasing arrests",
+      "A partnership approach in which police and communities work together to identify and solve safety problems",
+      "A system that transfers all police powers to neighbourhood groups",
+      "A policy of avoiding communication with residents"
+    ],
+    "answer": 1,
+    "explanation": "Community policing emphasises partnerships, public participation, problem-solving and proactive responses to local safety concerns. It does not replace lawful police authority.",
+    "sourceNote": "Original introductory practice question based on general community-policing concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-003",
+    "courseCode": "CSS 205",
+    "topic": "Public trust",
+    "difficulty": "Medium",
+    "question": "A community is more likely to cooperate with police when officers consistently demonstrate:",
+    "options": [
+      "Arbitrary treatment and secrecy",
+      "Fairness, integrity, respect and accountability",
+      "Favouritism towards influential residents",
+      "Indifference to complaints"
+    ],
+    "answer": 1,
+    "explanation": "Trust grows when people believe police exercise authority fairly, respectfully and transparently, and that misconduct is addressed.",
+    "sourceNote": "Original practice question based on procedural justice and police legitimacy concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-004",
+    "courseCode": "CSS 205",
+    "topic": "Procedural justice",
+    "difficulty": "Medium",
+    "question": "Which example best illustrates procedural justice during a police encounter?",
+    "options": [
+      "An officer listens to a person's explanation, behaves respectfully and explains the reason for an action",
+      "An officer makes a decision based on the person's wealth",
+      "An officer refuses to explain any decision in every circumstance",
+      "An officer uses threats to obtain agreement"
+    ],
+    "answer": 0,
+    "explanation": "Procedural justice concerns the fairness of the process: giving people a voice, treating them with dignity, acting neutrally and demonstrating trustworthy motives.",
+    "sourceNote": "Original practice question based on procedural justice concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-005",
+    "courseCode": "CSS 205",
+    "topic": "Community participation",
+    "difficulty": "Easy",
+    "question": "Which activity is a practical example of community participation in local crime prevention?",
+    "options": [
+      "Residents and police jointly identify unsafe locations and discuss lawful preventive measures",
+      "Residents are told never to report suspicious activity",
+      "Community members are encouraged to punish suspects themselves",
+      "Police exclude local organisations from all safety discussions"
+    ],
+    "answer": 0,
+    "explanation": "Community participation can include neighbourhood meetings, safety forums, reporting channels and joint problem-solving. Enforcement and punishment remain subject to law.",
+    "sourceNote": "Original practice question based on general community safety principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-006",
+    "courseCode": "CSS 205",
+    "topic": "Police-public communication",
+    "difficulty": "Easy",
+    "question": "Why is effective communication important in police-community relations?",
+    "options": [
+      "It prevents every crime automatically",
+      "It helps clarify concerns, reduce misunderstandings, build confidence and support cooperation",
+      "It removes the need for police accountability",
+      "It allows officers to disclose confidential case information freely"
+    ],
+    "answer": 1,
+    "explanation": "Clear, respectful and timely communication can improve understanding, encourage reporting and reduce tensions. Confidential information must still be protected.",
+    "sourceNote": "Original introductory practice question based on general policing concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-007",
+    "courseCode": "CSS 205",
+    "topic": "Conflict resolution",
+    "difficulty": "Medium",
+    "question": "Two neighbouring groups disagree over the use of a shared market space. Which police approach best supports constructive relations?",
+    "options": [
+      "Take sides without hearing either group",
+      "Facilitate calm communication, help prevent violence and refer non-criminal disputes to appropriate resolution channels",
+      "Encourage each group to confront the other",
+      "Arrest all members of both groups without assessing any offence"
+    ],
+    "answer": 1,
+    "explanation": "Police can help maintain safety, communicate impartially and prevent violence. Where a matter is a civil or community dispute, appropriate mediation or other lawful dispute-resolution mechanisms may be more suitable than criminal enforcement.",
+    "sourceNote": "Original scenario-based practice question based on conflict management and community policing; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-008",
+    "courseCode": "CSS 205",
+    "topic": "Vulnerable groups",
+    "difficulty": "Medium",
+    "question": "When engaging with children, older persons or people with disabilities, police officers should:",
+    "options": [
+      "Use the same communication method regardless of individual needs",
+      "Make reasonable communication adjustments, show respect and apply relevant legal safeguards",
+      "Assume they cannot provide useful information",
+      "Disclose their personal details publicly"
+    ],
+    "answer": 1,
+    "explanation": "Inclusive policing requires respectful treatment and appropriate communication adjustments. Officers should observe applicable protections and avoid discriminatory assumptions.",
+    "sourceNote": "Original practice question based on general human-rights and inclusive-policing principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-009",
+    "courseCode": "CSS 205",
+    "topic": "Police accountability",
+    "difficulty": "Medium",
+    "question": "A resident alleges that an officer demanded money to perform an official duty. Which response best supports accountability?",
+    "options": [
+      "Record and refer the complaint through appropriate official channels for impartial assessment",
+      "Tell the resident that complaints against police are never accepted",
+      "Ask the officer accused to destroy any records",
+      "Publish the resident's private information online"
+    ],
+    "answer": 0,
+    "explanation": "Accessible complaint mechanisms and impartial investigation help address misconduct, protect the public and strengthen institutional legitimacy.",
+    "sourceNote": "Original practice question based on police accountability principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-010",
+    "courseCode": "CSS 205",
+    "topic": "Problem-oriented policing",
+    "difficulty": "Medium",
+    "question": "A neighbourhood experiences repeated thefts around a poorly lit transport stop. Which response best reflects problem-oriented policing?",
+    "options": [
+      "Make arrests without examining the recurring conditions",
+      "Analyse the pattern and underlying conditions, work with relevant partners and assess whether interventions reduce the problem",
+      "Ignore the location after one patrol",
+      "Blame all residents who live nearby"
+    ],
+    "answer": 1,
+    "explanation": "Problem-oriented policing identifies recurring problems, analyses their causes, develops tailored responses and evaluates results. Environmental improvements may complement lawful enforcement.",
+    "sourceNote": "Original practice question based on problem-oriented policing concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-011",
+    "courseCode": "CSS 205",
+    "topic": "Fear of crime",
+    "difficulty": "Medium",
+    "question": "Residents report feeling unsafe in a public park even though recorded offences there are low. What should police and local partners recognise?",
+    "options": [
+      "Fear of crime is irrelevant and should never be discussed",
+      "Perceptions of safety matter and should be explored alongside reliable crime data",
+      "Low recorded crime proves that residents are lying",
+      "The only response is to close the park permanently"
+    ],
+    "answer": 1,
+    "explanation": "Perceptions of safety can affect public use of spaces and willingness to cooperate. Authorities should listen to residents, examine environmental concerns and interpret recorded data carefully.",
+    "sourceNote": "Original practice question based on community safety concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-012",
+    "courseCode": "CSS 205",
+    "topic": "Cultural sensitivity",
+    "difficulty": "Medium",
+    "question": "An officer working in a culturally diverse community is unsure how a local custom affects a public gathering. What is the most appropriate approach?",
+    "options": [
+      "Make assumptions about every person in the community",
+      "Seek accurate information, communicate respectfully and apply the law impartially",
+      "Ignore the community's explanation",
+      "Enforce personal preferences as if they were law"
+    ],
+    "answer": 1,
+    "explanation": "Cultural awareness helps officers understand community context and communicate effectively. It does not permit discrimination or override the law.",
+    "sourceNote": "Original practice question based on cultural competence and impartial policing; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-013",
+    "courseCode": "CSS 205",
+    "topic": "Media and police relations",
+    "difficulty": "Challenging",
+    "question": "A journalist asks police to confirm an unverified rumour that a named person committed a serious offence. What is the most responsible response?",
+    "options": [
+      "Confirm the rumour to satisfy public curiosity",
+      "Avoid presenting unverified allegations as fact and provide only accurate information authorised for release",
+      "Publish confidential witness statements",
+      "Declare the person guilty before trial"
+    ],
+    "answer": 1,
+    "explanation": "Police communication should be accurate, responsible and consistent with the presumption of innocence, privacy and investigative requirements. Unverified allegations should not be presented as established facts.",
+    "sourceNote": "Original practice question based on responsible public communication and fair-trial principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-014",
+    "courseCode": "CSS 205",
+    "topic": "Measuring police-community relations",
+    "difficulty": "Challenging",
+    "question": "Which combination would provide the most useful picture of police-community relations in a local area?",
+    "options": [
+      "Arrest totals alone",
+      "Community surveys, complaint patterns, response quality, public participation and relevant crime data",
+      "The number of police vehicles only",
+      "The personal opinions of one officer"
+    ],
+    "answer": 1,
+    "explanation": "No single indicator captures the quality of police-community relations. A balanced assessment uses quantitative and qualitative evidence, including trust, accessibility, fairness, complaints and safety outcomes.",
+    "sourceNote": "Original practice question based on evaluation of policing and community safety; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-015",
+    "courseCode": "CSS 205",
+    "topic": "Partnership and boundaries",
+    "difficulty": "Challenging",
+    "question": "A neighbourhood association offers to help police identify a suspected offender and proposes physically detaining anyone it considers suspicious. What should police emphasise?",
+    "options": [
+      "Community partnership means residents may exercise unrestricted arrest and punishment powers",
+      "Residents can support lawful information-sharing and prevention, but coercive action must remain within legal authority and safeguards",
+      "Police should accept every accusation without verification",
+      "Community groups should replace the courts"
+    ],
+    "answer": 1,
+    "explanation": "Community partnership is valuable, but it does not authorise vigilantism or arbitrary detention. Information should be assessed and any intervention must comply with applicable law and rights protections.",
+    "sourceNote": "Original scenario-based practice question based on community policing and rule-of-law principles; not an official FUOYE past question."
   }
 ]
