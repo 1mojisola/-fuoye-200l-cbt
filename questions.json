@@ -814,5 +814,245 @@
     "answer": 0,
     "explanation": "Community-based prevention involves cooperation between residents, organisations and relevant agencies. It can combine local problem-solving, support services and improvements to the environment.",
     "sourceNote": "Original introductory practice question based on general sociological criminology concepts; not an official past question."
+  },
+  {
+    "id": "CSS201-001",
+    "courseCode": "CSS 201",
+    "topic": "Criminal procedure and substantive law",
+    "difficulty": "Easy",
+    "question": "What is the main concern of criminal procedure?",
+    "options": [
+      "Defining every person's moral beliefs",
+      "Providing the legal rules and processes through which suspected offences are investigated, prosecuted and tried",
+      "Determining the price of court services",
+      "Regulating only private contracts"
+    ],
+    "answer": 1,
+    "explanation": "Criminal procedure concerns the processes used by criminal justice institutions, including arrest, investigation, charging, trial and related safeguards. Substantive criminal law, by contrast, defines offences and penalties.",
+    "sourceNote": "Original general study practice question based on introductory criminal justice principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-002",
+    "courseCode": "CSS 201",
+    "topic": "Criminal justice institutions",
+    "difficulty": "Easy",
+    "question": "Which institution ordinarily determines the guilt or innocence of an accused person at trial?",
+    "options": [
+      "The investigating police officer",
+      "The prosecution counsel",
+      "The court",
+      "The complainant"
+    ],
+    "answer": 2,
+    "explanation": "The court is responsible for hearing the evidence and applying the law impartially. Investigators gather evidence, while prosecutors present the case on behalf of the state.",
+    "sourceNote": "Original general study practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-003",
+    "courseCode": "CSS 201",
+    "topic": "Presumption of innocence",
+    "difficulty": "Easy",
+    "question": "The presumption of innocence means that an accused person is:",
+    "options": [
+      "Treated as guilty once arrested",
+      "Presumed innocent until proved guilty according to law",
+      "Required to prove that no offence occurred",
+      "Automatically acquitted whenever charged"
+    ],
+    "answer": 1,
+    "explanation": "Section 36(5) of the Constitution of the Federal Republic of Nigeria 1999 (as amended) protects the presumption of innocence, subject to lawful exceptions. Arrest or accusation alone is not proof of guilt.",
+    "sourceNote": "Based on the Constitution of the Federal Republic of Nigeria 1999 (as amended), section 36(5). Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS201-004",
+    "courseCode": "CSS 201",
+    "topic": "Burden and standard of proof",
+    "difficulty": "Medium",
+    "question": "As a general rule in a criminal trial, who bears the burden of proving the accused person's guilt?",
+    "options": [
+      "The accused person",
+      "The prosecution",
+      "The court registrar",
+      "The defence witness"
+    ],
+    "answer": 1,
+    "explanation": "The prosecution generally bears the burden of proving the charge. The constitutional presumption of innocence and the criminal standard of proof protect an accused person from having to establish their innocence.",
+    "sourceNote": "Based on the Constitution of the Federal Republic of Nigeria 1999 (as amended), section 36(5), and the Evidence Act 2011 as amended. Original practice question."
+  },
+  {
+    "id": "CSS201-005",
+    "courseCode": "CSS 201",
+    "topic": "Standard of proof",
+    "difficulty": "Medium",
+    "question": "What standard of proof generally applies when the prosecution seeks a criminal conviction?",
+    "options": [
+      "A mere suspicion",
+      "Balance of convenience",
+      "Proof beyond reasonable doubt",
+      "Proof by public opinion"
+    ],
+    "answer": 2,
+    "explanation": "The prosecution must prove the essential elements of the offence beyond reasonable doubt. This does not mean eliminating every imaginable doubt, but the evidence must establish guilt to the required criminal standard.",
+    "sourceNote": "Based on the Evidence Act 2011 as amended and Nigerian criminal law principles. Original practice question."
+  },
+  {
+    "id": "CSS201-006",
+    "courseCode": "CSS 201",
+    "topic": "Arrest and suspect rights",
+    "difficulty": "Easy",
+    "question": "Under the federal Administration of Criminal Justice Act 2015, which right must generally be communicated to a suspect upon arrest?",
+    "options": [
+      "The right to choose the trial judge",
+      "The right to remain silent until after consultation with a legal practitioner or another person of the suspect's choice",
+      "The right to destroy suspected evidence",
+      "The right to refuse every court order"
+    ],
+    "answer": 1,
+    "explanation": "Section 6 of the federal ACJA 2015 requires that a suspect be informed of relevant rights, including the right to remain silent pending consultation and the right to consult a legal practitioner. The Act's application must be considered under its section 2 and applicable state legislation.",
+    "sourceNote": "Based on the Administration of Criminal Justice Act 2015, sections 2 and 6. The federal Act's territorial and subject-matter application must be checked; state ACJ laws may differ."
+  },
+  {
+    "id": "CSS201-007",
+    "courseCode": "CSS 201",
+    "topic": "Arrest in lieu",
+    "difficulty": "Easy",
+    "question": "What does the rule against arrest in lieu prohibit?",
+    "options": [
+      "Arresting a person suspected of an offence on lawful grounds",
+      "Arresting one person merely in place of another person suspected of an offence",
+      "Recording the details of an arrest",
+      "Taking a suspect before a court"
+    ],
+    "answer": 1,
+    "explanation": "Arrest in lieu means arresting or detaining someone as a substitute for the actual suspect, often because of a family or other relationship. The federal ACJA 2015 expressly prohibits this practice in section 7, subject to the Act's application.",
+    "sourceNote": "Based on the Administration of Criminal Justice Act 2015, section 7. Original practice question."
+  },
+  {
+    "id": "CSS201-008",
+    "courseCode": "CSS 201",
+    "topic": "Humane treatment",
+    "difficulty": "Easy",
+    "question": "Which treatment of an arrested suspect is consistent with basic criminal justice safeguards?",
+    "options": [
+      "Torture to obtain a confession",
+      "Public humiliation as punishment before trial",
+      "Humane treatment and respect for the person's dignity",
+      "Denial of all access to legal advice"
+    ],
+    "answer": 2,
+    "explanation": "The federal ACJA 2015 section 8 requires humane treatment and prohibits torture, cruel, inhuman or degrading treatment. Constitutional protections and other applicable laws also safeguard dignity and fair treatment.",
+    "sourceNote": "Based on the Administration of Criminal Justice Act 2015, section 8, and constitutional protections. Original practice question."
+  },
+  {
+    "id": "CSS201-009",
+    "courseCode": "CSS 201",
+    "topic": "Relevance of evidence",
+    "difficulty": "Medium",
+    "question": "In a criminal trial, evidence is generally relevant when it:",
+    "options": [
+      "Is popular on social media",
+      "Relates to a fact in issue or another fact made relevant by law",
+      "Makes the accused look unpopular",
+      "Is introduced only by a senior officer"
+    ],
+    "answer": 1,
+    "explanation": "The Evidence Act 2011, particularly sections 1 and 2, makes evidence of facts in issue and relevant facts generally admissible, subject to statutory rules and exclusions. Relevance and admissibility are related but not identical concepts.",
+    "sourceNote": "Based on the Evidence Act 2011 as amended, sections 1–2. Original practice question."
+  },
+  {
+    "id": "CSS201-010",
+    "courseCode": "CSS 201",
+    "topic": "Admissibility of evidence",
+    "difficulty": "Medium",
+    "question": "Which statement best distinguishes relevance from admissibility?",
+    "options": [
+      "They are always identical",
+      "Relevant evidence is automatically admissible in every circumstance",
+      "Relevance concerns the connection to an issue, while admissibility also depends on legal rules governing whether the court may receive it",
+      "Admissibility is decided by the police alone"
+    ],
+    "answer": 2,
+    "explanation": "Evidence may relate to a fact in issue yet still be excluded because a legal rule makes it inadmissible. The court applies the Evidence Act and any other applicable law when deciding whether evidence can be received.",
+    "sourceNote": "Based on the Evidence Act 2011 as amended, sections 1–3. Original practice question."
+  },
+  {
+    "id": "CSS201-011",
+    "courseCode": "CSS 201",
+    "topic": "Types of evidence",
+    "difficulty": "Easy",
+    "question": "A witness who tells the court what they personally saw is primarily giving:",
+    "options": [
+      "Oral evidence",
+      "Documentary evidence",
+      "Real evidence",
+      "An expert report"
+    ],
+    "answer": 0,
+    "explanation": "Oral evidence is testimony given by a witness in court. Documentary evidence is contained in documents or records, while real evidence refers to physical objects presented for examination.",
+    "sourceNote": "Original general study practice question based on introductory evidence law; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-012",
+    "courseCode": "CSS 201",
+    "topic": "Documentary and electronic evidence",
+    "difficulty": "Medium",
+    "question": "A printed business record or a properly tendered electronic record may be considered by a court as:",
+    "options": [
+      "Documentary evidence, subject to applicable admissibility requirements",
+      "Oral evidence only",
+      "A judicial sentence",
+      "A substitute for the entire trial"
+    ],
+    "answer": 0,
+    "explanation": "Documents include a broad range of recorded information, including certain electronic records. The Evidence Act contains requirements governing the admissibility of documentary and computer-generated evidence; the relevant conditions must be satisfied.",
+    "sourceNote": "Based on the Evidence Act 2011 as amended, including provisions on documents and computer-generated evidence. Original practice question."
+  },
+  {
+    "id": "CSS201-013",
+    "courseCode": "CSS 201",
+    "topic": "Confessional statements",
+    "difficulty": "Medium",
+    "question": "Why does the law pay particular attention to whether a confession was made voluntarily?",
+    "options": [
+      "Because every confession must automatically result in conviction",
+      "Because a confession obtained by oppression or other legally improper means may be excluded",
+      "Because a confession removes the need for a court",
+      "Because only police officers may confess"
+    ],
+    "answer": 1,
+    "explanation": "The Evidence Act regulates the admissibility of confessions. A confession must satisfy the applicable legal requirements, including voluntariness; a disputed confession may require the court to conduct a trial-within-trial or another appropriate procedure.",
+    "sourceNote": "Based on the Evidence Act 2011 as amended, provisions governing confessions. Original practice question."
+  },
+  {
+    "id": "CSS201-014",
+    "courseCode": "CSS 201",
+    "topic": "Examination of witnesses",
+    "difficulty": "Medium",
+    "question": "What is the main purpose of cross-examination?",
+    "options": [
+      "To allow a witness to sentence the accused",
+      "To test the accuracy, credibility and reliability of a witness's testimony",
+      "To replace the judge's decision",
+      "To prevent the opposing party from asking questions"
+    ],
+    "answer": 1,
+    "explanation": "Cross-examination gives the opposing party an opportunity to test a witness's evidence, including perception, memory, consistency and credibility, within the rules of evidence and procedure.",
+    "sourceNote": "Original general study practice question based on introductory trial procedure; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS201-015",
+    "courseCode": "CSS 201",
+    "topic": "Hearsay evidence",
+    "difficulty": "Challenging",
+    "question": "A witness tells the court, 'My neighbour said that the accused committed the offence,' and the statement is offered to prove that the accused committed it. What issue does this most directly raise?",
+    "options": [
+      "Hearsay and the applicable rules on its admissibility",
+      "The court's power to write legislation",
+      "The automatic proof of guilt",
+      "The rule against arrest in lieu"
+    ],
+    "answer": 0,
+    "explanation": "The witness is repeating an out-of-court statement to establish the truth of what was said. That raises the hearsay rule. Whether the statement can be admitted depends on the Evidence Act and any applicable exception; it is not automatically admissible or automatically excluded in every possible context.",
+    "sourceNote": "Based on the Evidence Act 2011 as amended and general principles of hearsay. Original practice question."
   }
 ]
