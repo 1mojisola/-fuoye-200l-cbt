@@ -2494,5 +2494,245 @@
     "answer": 0,
     "explanation": "A balanced evaluation considers whether objectives are being achieved, whether resources are used effectively, whether rights are protected and whether the strategy adapts to new conditions.",
     "sourceNote": "Original practice question based on strategic evaluation and governance; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-001",
+    "courseCode": "CSS 219",
+    "topic": "Meaning of intelligence",
+    "difficulty": "Easy",
+    "question": "In security and law-enforcement contexts, intelligence is best described as:",
+    "options": [
+      "Information that has been collected, evaluated and analysed to support decisions",
+      "Any rumour shared on social media",
+      "A final court judgment",
+      "A public relations announcement"
+    ],
+    "answer": 0,
+    "explanation": "Intelligence is processed and assessed information that helps decision-makers understand threats, reduce uncertainty and plan action.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-002",
+    "courseCode": "CSS 219",
+    "topic": "Intelligence cycle",
+    "difficulty": "Medium",
+    "question": "Which sequence most closely represents the intelligence cycle?",
+    "options": [
+      "Planning and direction, collection, processing, analysis, dissemination and feedback",
+      "Arrest, conviction, sentencing and appeal",
+      "Recruitment, promotion, transfer and retirement",
+      "Observation, punishment, publicity and closure"
+    ],
+    "answer": 0,
+    "explanation": "The intelligence cycle is commonly presented as a repeating process involving direction, collection, processing, analysis, dissemination and feedback or evaluation.",
+    "sourceNote": "Original practice question based on general intelligence-cycle concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-003",
+    "courseCode": "CSS 219",
+    "topic": "Strategic intelligence",
+    "difficulty": "Easy",
+    "question": "Strategic intelligence is primarily intended to:",
+    "options": [
+      "Support long-term policy, planning and high-level decisions",
+      "Direct only the immediate actions of a patrol officer",
+      "Replace all operational reports",
+      "Determine guilt in a criminal trial"
+    ],
+    "answer": 0,
+    "explanation": "Strategic intelligence provides a broad assessment of trends, capabilities and risks to guide senior-level planning and policy.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-004",
+    "courseCode": "CSS 219",
+    "topic": "Tactical intelligence",
+    "difficulty": "Easy",
+    "question": "Tactical intelligence is most directly used to:",
+    "options": [
+      "Support immediate or short-term operational decisions",
+      "Set a country's foreign policy for several decades",
+      "Replace the need for evidence",
+      "Publish general academic commentary"
+    ],
+    "answer": 0,
+    "explanation": "Tactical intelligence is oriented towards near-term operational needs, helping personnel make timely decisions in specific situations.",
+    "sourceNote": "Original practice question based on intelligence levels; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-005",
+    "courseCode": "CSS 219",
+    "topic": "Human intelligence",
+    "difficulty": "Easy",
+    "question": "Human intelligence (HUMINT) is information obtained primarily through:",
+    "options": [
+      "Human sources and interactions",
+      "Satellite imagery only",
+      "Automated network logs only",
+      "Public weather reports only"
+    ],
+    "answer": 0,
+    "explanation": "HUMINT is derived from human sources, such as interviews, debriefings and other lawful interactions with people.",
+    "sourceNote": "Original practice question based on intelligence disciplines; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-006",
+    "courseCode": "CSS 219",
+    "topic": "Open-source intelligence",
+    "difficulty": "Easy",
+    "question": "Open-source intelligence (OSINT) involves:",
+    "options": [
+      "Collecting and analysing information from publicly available sources",
+      "Accessing private accounts without authorisation",
+      "Using only confidential informants",
+      "Destroying publicly available records"
+    ],
+    "answer": 0,
+    "explanation": "OSINT uses publicly available material, such as media reports, public records and online content, which must still be checked for reliability and context.",
+    "sourceNote": "Original practice question based on intelligence disciplines; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-007",
+    "courseCode": "CSS 219",
+    "topic": "Source evaluation",
+    "difficulty": "Medium",
+    "question": "When evaluating an intelligence source, an investigator should consider:",
+    "options": [
+      "The source's access, reliability, possible bias and corroboration",
+      "Whether the information supports an existing assumption",
+      "How confidently the source speaks, without further checks",
+      "Whether the information is popular online"
+    ],
+    "answer": 0,
+    "explanation": "Source evaluation considers access to the information, past reliability, possible motives or bias, and whether independent evidence supports the claim.",
+    "sourceNote": "Original practice question based on intelligence assessment; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-008",
+    "courseCode": "CSS 219",
+    "topic": "Information versus intelligence",
+    "difficulty": "Medium",
+    "question": "What is the key difference between raw information and intelligence?",
+    "options": [
+      "Intelligence has been assessed and analysed to make it useful for decisions",
+      "Information is always false while intelligence is always true",
+      "Intelligence cannot contain uncertainty",
+      "Raw information is automatically admissible evidence"
+    ],
+    "answer": 0,
+    "explanation": "Analysis and evaluation add meaning and context to collected information. Intelligence can still contain uncertainty and should communicate confidence and limitations.",
+    "sourceNote": "Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-009",
+    "courseCode": "CSS 219",
+    "topic": "Investigation planning",
+    "difficulty": "Medium",
+    "question": "A sound criminal investigation plan should begin by:",
+    "options": [
+      "Defining the allegation, objectives, known facts, risks and lawful lines of inquiry",
+      "Choosing a suspect before reviewing the facts",
+      "Publicly disclosing every investigative lead",
+      "Assuming that the first account is complete"
+    ],
+    "answer": 0,
+    "explanation": "Planning clarifies what is being investigated, what is known, what must be established, possible risks and the lawful steps required.",
+    "sourceNote": "Original practice question based on general investigation-management principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-010",
+    "courseCode": "CSS 219",
+    "topic": "Evidence continuity",
+    "difficulty": "Medium",
+    "question": "Why is a proper chain of custody important?",
+    "options": [
+      "It documents who collected, handled, transferred and stored an item of evidence",
+      "It guarantees that every suspect will be convicted",
+      "It allows evidence to be handled without records",
+      "It replaces the need to authenticate evidence"
+    ],
+    "answer": 0,
+    "explanation": "A documented chain of custody helps demonstrate the integrity and continuity of an exhibit and identify any unexplained handling or access.",
+    "sourceNote": "Original practice question based on evidence-management principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-011",
+    "courseCode": "CSS 219",
+    "topic": "Investigative interviewing",
+    "difficulty": "Medium",
+    "question": "Which approach is most appropriate when interviewing a witness?",
+    "options": [
+      "Use fair, non-coercive questions, record the account accurately and allow clarification",
+      "Threaten the witness to obtain agreement",
+      "Supply answers and ask the witness to repeat them",
+      "Promise a particular court outcome"
+    ],
+    "answer": 0,
+    "explanation": "Ethical interviewing relies on accurate recording, open and clarifying questions, respect for the interviewee and avoidance of coercion or contamination.",
+    "sourceNote": "Original practice question based on investigative interviewing principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-012",
+    "courseCode": "CSS 219",
+    "topic": "Intelligence sharing",
+    "difficulty": "Medium",
+    "question": "A major consideration when sharing intelligence between agencies is:",
+    "options": [
+      "A lawful purpose, appropriate authorisation, relevance and protection of sensitive information",
+      "Sharing every detail with everyone",
+      "Removing all source references regardless of risk",
+      "Using informal channels to avoid accountability"
+    ],
+    "answer": 0,
+    "explanation": "Intelligence sharing should be necessary, proportionate and authorised, with safeguards for privacy, sources, methods and operational security.",
+    "sourceNote": "Original practice question based on inter-agency cooperation and governance; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-013",
+    "courseCode": "CSS 219",
+    "topic": "Analytical bias",
+    "difficulty": "Medium",
+    "question": "Confirmation bias in intelligence analysis occurs when an analyst:",
+    "options": [
+      "Favours information that supports an existing belief while discounting contrary evidence",
+      "Tests competing explanations fairly",
+      "Records uncertainty and gaps",
+      "Seeks independent corroboration"
+    ],
+    "answer": 0,
+    "explanation": "Confirmation bias can distort assessments by giving excessive weight to evidence that supports an existing view and insufficient attention to contradictory information.",
+    "sourceNote": "Original practice question based on analytical reasoning; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-014",
+    "courseCode": "CSS 219",
+    "topic": "Investigation supervision",
+    "difficulty": "Medium",
+    "question": "The main purpose of supervisory review in an investigation is to:",
+    "options": [
+      "Check legality, progress, evidence quality, resource use and compliance with procedures",
+      "Guarantee a preferred result regardless of evidence",
+      "Prevent investigators from documenting decisions",
+      "Replace independent judicial oversight"
+    ],
+    "answer": 0,
+    "explanation": "Effective supervision promotes lawful and proportionate conduct, sound evidence handling, clear decisions, accountability and timely progress.",
+    "sourceNote": "Original practice question based on investigation management; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS219-015",
+    "courseCode": "CSS 219",
+    "topic": "Intelligence ethics and rights",
+    "difficulty": "Challenging",
+    "question": "Which principle should guide intelligence collection in a democratic society?",
+    "options": [
+      "Legality, necessity, proportionality, accountability and respect for human rights",
+      "Collecting any information by any means",
+      "Avoiding oversight whenever information is sensitive",
+      "Treating privacy rights as irrelevant"
+    ],
+    "answer": 0,
+    "explanation": "Intelligence work should operate within the law and be subject to appropriate safeguards and oversight, balancing legitimate security needs with fundamental rights.",
+    "sourceNote": "Original practice question based on democratic security governance; not an official FUOYE past question."
   }
 ]
