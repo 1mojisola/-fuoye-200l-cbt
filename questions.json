@@ -2014,5 +2014,245 @@
     "answer": 1,
     "explanation": "A sound investigation follows evidence, tests alternative explanations, uses lawful procedures and respects the presumption of innocence. Unexplained wealth may warrant inquiry but does not by itself establish guilt.",
     "sourceNote": "Original scenario-based practice question based on investigative integrity and due-process principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-001",
+    "courseCode": "CSS 211",
+    "topic": "Meaning of security management",
+    "difficulty": "Easy",
+    "question": "Security management is best described as:",
+    "options": [
+      "The organised process of identifying risks and coordinating measures to protect people, assets and operations",
+      "The use of force in every disagreement",
+      "The prevention of all business activity",
+      "The replacement of public institutions by private guards"
+    ],
+    "answer": 0,
+    "explanation": "Security management involves identifying and assessing threats, selecting controls, coordinating resources and reviewing how well protective measures work.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-002",
+    "courseCode": "CSS 211",
+    "topic": "Security objectives",
+    "difficulty": "Easy",
+    "question": "Which of the following is a fundamental objective of security practice?",
+    "options": [
+      "To create uncertainty",
+      "To protect people, information, property and critical operations from harm",
+      "To restrict every form of communication",
+      "To eliminate the need for emergency planning"
+    ],
+    "answer": 1,
+    "explanation": "Security practice aims to reduce harm and protect important people, assets, information and operations while supporting organisational objectives.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-003",
+    "courseCode": "CSS 211",
+    "topic": "Risk assessment",
+    "difficulty": "Medium",
+    "question": "In security management, risk is commonly understood as a combination of:",
+    "options": [
+      "Threat, vulnerability and potential impact",
+      "Staff uniforms and office location only",
+      "Public opinion and advertising",
+      "Punishment and imprisonment"
+    ],
+    "answer": 0,
+    "explanation": "Risk assessment considers threats, vulnerabilities and the likelihood and consequences of harmful events. Different frameworks express the relationship in different ways.",
+    "sourceNote": "Original practice question based on general risk-management concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-004",
+    "courseCode": "CSS 211",
+    "topic": "Threat and vulnerability",
+    "difficulty": "Medium",
+    "question": "Which statement correctly distinguishes a threat from a vulnerability?",
+    "options": [
+      "A threat is a weakness; a vulnerability is a possible source of harm",
+      "A threat is a potential cause of harm; a vulnerability is a weakness that may be exploited",
+      "Both terms mean exactly the same thing",
+      "A vulnerability is always a completed crime"
+    ],
+    "answer": 1,
+    "explanation": "A threat is something capable of causing harm, while a vulnerability is a weakness that could allow the threat to succeed.",
+    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-005",
+    "courseCode": "CSS 211",
+    "topic": "Security policy",
+    "difficulty": "Easy",
+    "question": "What is the main purpose of an organisational security policy?",
+    "options": [
+      "To provide clear rules, responsibilities and standards for managing security",
+      "To replace all staff training",
+      "To guarantee that incidents can never happen",
+      "To give every employee unrestricted access"
+    ],
+    "answer": 0,
+    "explanation": "A security policy communicates the organisation's security expectations, responsibilities and broad requirements. Procedures translate policy into practical steps.",
+    "sourceNote": "Original practice question based on security governance; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-006",
+    "courseCode": "CSS 211",
+    "topic": "Physical security",
+    "difficulty": "Easy",
+    "question": "Which measure is an example of physical access control?",
+    "options": [
+      "Encrypting an email attachment",
+      "Using identification cards and controlled entry points",
+      "Publishing an organisation's passwords",
+      "Deleting incident reports"
+    ],
+    "answer": 1,
+    "explanation": "Physical access controls such as badges, locks, visitor logs and staffed checkpoints help restrict entry to authorised people.",
+    "sourceNote": "Original practice question based on physical security principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-007",
+    "courseCode": "CSS 211",
+    "topic": "Layered security",
+    "difficulty": "Medium",
+    "question": "The principle of defence in depth means:",
+    "options": [
+      "Depending on one security measure alone",
+      "Using multiple complementary security controls so that failure of one does not defeat the whole system",
+      "Removing all perimeter controls",
+      "Responding only after a major incident"
+    ],
+    "answer": 1,
+    "explanation": "Defence in depth uses layers of preventive, detective and response controls to reduce reliance on any single safeguard.",
+    "sourceNote": "Original practice question based on general security-management concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-008",
+    "courseCode": "CSS 211",
+    "topic": "Personnel security",
+    "difficulty": "Medium",
+    "question": "Which practice best supports personnel security during recruitment?",
+    "options": [
+      "Skipping identity and reference checks for every role",
+      "Conducting proportionate, lawful background and reference checks relevant to the position",
+      "Sharing applicants' private data publicly",
+      "Assuming a personal recommendation guarantees trustworthiness"
+    ],
+    "answer": 1,
+    "explanation": "Appropriate screening helps assess role-related risks. Checks should be lawful, proportionate, relevant and respectful of privacy and non-discrimination requirements.",
+    "sourceNote": "Original practice question based on personnel-security principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-009",
+    "courseCode": "CSS 211",
+    "topic": "Incident reporting",
+    "difficulty": "Easy",
+    "question": "An employee notices an unsecured door to a restricted records room. What should the employee do?",
+    "options": [
+      "Ignore it because no loss has been confirmed",
+      "Secure the area where safe and promptly report the weakness through the established channel",
+      "Post the access details on social media",
+      "Allow unauthorised visitors to enter"
+    ],
+    "answer": 1,
+    "explanation": "Prompt reporting allows the organisation to address vulnerabilities before they are exploited and to document corrective action.",
+    "sourceNote": "Original scenario-based practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-010",
+    "courseCode": "CSS 211",
+    "topic": "Emergency preparedness",
+    "difficulty": "Medium",
+    "question": "What is the purpose of an emergency response plan?",
+    "options": [
+      "To assign roles and actions for responding to emergencies and limiting harm",
+      "To ensure nobody needs emergency training",
+      "To replace all routine risk assessments",
+      "To delay communication until an incident ends"
+    ],
+    "answer": 0,
+    "explanation": "An emergency plan clarifies responsibilities, communication, evacuation or shelter procedures, resource use and coordination during an incident.",
+    "sourceNote": "Original practice question based on emergency-management principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-011",
+    "courseCode": "CSS 211",
+    "topic": "Business continuity",
+    "difficulty": "Medium",
+    "question": "Business continuity planning primarily seeks to:",
+    "options": [
+      "Keep or restore essential services during and after disruptive events",
+      "Prevent organisations from reviewing their operations",
+      "Focus only on staff discipline",
+      "Guarantee that disruptions are impossible"
+    ],
+    "answer": 0,
+    "explanation": "Business continuity planning identifies critical activities and arrangements to maintain or restore them when disruptions occur.",
+    "sourceNote": "Original practice question based on business-continuity concepts; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-012",
+    "courseCode": "CSS 211",
+    "topic": "Security supervision",
+    "difficulty": "Medium",
+    "question": "A security supervisor discovers that guards routinely leave their posts without relief. What is the best management response?",
+    "options": [
+      "Ignore the practice if no incident has occurred",
+      "Investigate the cause, reinforce post orders and supervision, and arrange reliable relief coverage",
+      "Punish visitors for the staffing gap",
+      "Remove all duty records"
+    ],
+    "answer": 1,
+    "explanation": "Effective supervision addresses operational weaknesses through clear instructions, monitoring, staffing arrangements, documentation and fair accountability.",
+    "sourceNote": "Original scenario-based practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-013",
+    "courseCode": "CSS 211",
+    "topic": "Information security",
+    "difficulty": "Easy",
+    "question": "Which practice best protects confidential organisational information?",
+    "options": [
+      "Sharing passwords among colleagues",
+      "Applying access controls, strong authentication and staff awareness",
+      "Leaving sensitive files open on public computers",
+      "Sending confidential records to unknown recipients"
+    ],
+    "answer": 1,
+    "explanation": "Information security relies on appropriate access restrictions, authentication, secure handling, awareness and other controls suited to the information's sensitivity.",
+    "sourceNote": "Original practice question based on information-security principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-014",
+    "courseCode": "CSS 211",
+    "topic": "Security audit and evaluation",
+    "difficulty": "Medium",
+    "question": "Why should an organisation periodically evaluate its security measures?",
+    "options": [
+      "To confirm whether controls work and identify areas requiring improvement",
+      "To avoid learning from incidents",
+      "To ensure policies never change",
+      "To replace all operational supervision"
+    ],
+    "answer": 0,
+    "explanation": "Evaluation, audits, exercises and incident reviews help determine whether controls remain effective as threats, technology and organisational needs change.",
+    "sourceNote": "Original practice question based on security evaluation; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS211-015",
+    "courseCode": "CSS 211",
+    "topic": "Ethics and use of authority",
+    "difficulty": "Challenging",
+    "question": "A security officer is asked by a manager to search an employee's personal belongings without a clear lawful or policy basis. What is the most responsible response?",
+    "options": [
+      "Proceed immediately because every manager's request is automatically lawful",
+      "Check the applicable law and policy, establish proper authority and respect the person's rights",
+      "Threaten the employee until consent is given",
+      "Publish the employee's private details"
+    ],
+    "answer": 1,
+    "explanation": "Security personnel must act within lawful authority and organisational procedures, use proportionate measures and respect privacy and dignity. A manager's instruction does not automatically make an action lawful.",
+    "sourceNote": "Original scenario-based practice question based on professional ethics and rights; not an official FUOYE past question."
   }
 ]
