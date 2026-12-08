@@ -1294,5 +1294,245 @@
     "answer": 0,
     "explanation": "An appeal provides a legal route for a higher court to review a decision on grounds recognised by law. The right, forum, time limits and procedure depend on the applicable constitutional and statutory provisions.",
     "sourceNote": "Original general study practice question based on Nigerian criminal appellate procedure; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-001",
+    "courseCode": "CSS 203",
+    "topic": "Police discretion",
+    "difficulty": "Easy",
+    "question": "An officer stops two motorists for the same minor traffic violation. The officer warns one but demands money from the other. Which issue is most clearly illustrated?",
+    "options": [
+      "Consistent and impartial enforcement",
+      "Abuse of discretion and possible corruption",
+      "Effective evidence preservation",
+      "Judicial independence"
+    ],
+    "answer": 1,
+    "explanation": "Police discretion must be exercised lawfully, fairly and consistently. Demanding an unofficial payment is corrupt conduct and undermines public confidence.",
+    "sourceNote": "Original scenario-based introductory practice question on police service ethics; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-002",
+    "courseCode": "CSS 203",
+    "topic": "Use of force",
+    "difficulty": "Medium",
+    "question": "During an arrest, a suspect stops resisting and is under control. An officer continues to strike the suspect. What is the strongest assessment of the officer's conduct?",
+    "options": [
+      "It is justified because an arrest has occurred",
+      "It may amount to unnecessary or excessive force and requires accountability",
+      "It is acceptable if members of the public are watching",
+      "It is automatically authorised by the suspect's silence"
+    ],
+    "answer": 1,
+    "explanation": "Police use of force must be lawful, necessary and proportionate to the circumstances. Force should not continue as punishment once the threat or resistance has ended.",
+    "sourceNote": "Original scenario-based practice question reflecting general human-rights and policing principles; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-003",
+    "courseCode": "CSS 203",
+    "topic": "Crime-scene management",
+    "difficulty": "Easy",
+    "question": "The first officers arrive at a suspected burglary scene. What should they generally do first?",
+    "options": [
+      "Allow bystanders to enter and inspect the scene",
+      "Secure the scene, protect people and prevent unnecessary disturbance of potential evidence",
+      "Immediately move every object",
+      "Publish photographs of the scene online"
+    ],
+    "answer": 1,
+    "explanation": "Initial responders should address immediate safety, secure the scene, restrict access and preserve its condition for proper examination and investigation.",
+    "sourceNote": "Original scenario-based practice question on basic police investigation; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-004",
+    "courseCode": "CSS 203",
+    "topic": "Evidence preservation",
+    "difficulty": "Medium",
+    "question": "An investigating officer collects a mobile phone as potential evidence but does not record who handled it or where it was kept. What problem may arise?",
+    "options": [
+      "The phone automatically becomes proof of guilt",
+      "The continuity and integrity of the evidence may be challenged",
+      "The court must accept every item collected by police",
+      "The investigation no longer requires documentation"
+    ],
+    "answer": 1,
+    "explanation": "A clear chain of custody documents the handling, transfer and storage of evidence. Gaps can raise questions about integrity, contamination or substitution and may affect evidential weight or admissibility.",
+    "sourceNote": "Original scenario-based practice question on evidence handling; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-005",
+    "courseCode": "CSS 203",
+    "topic": "Interviewing and interrogation",
+    "difficulty": "Medium",
+    "question": "A suspect is questioned for several hours and officers threaten to harm the suspect unless a confession is signed. Which principle is violated?",
+    "options": [
+      "Voluntariness and protection against coercive treatment",
+      "The principle of public relations",
+      "The rule of road traffic management",
+      "The principle of territorial administration"
+    ],
+    "answer": 0,
+    "explanation": "Threats and coercion undermine the voluntariness and reliability of a statement and violate basic safeguards. Investigators should use lawful, non-coercive interview methods.",
+    "sourceNote": "Original scenario-based practice question reflecting general Nigerian criminal justice safeguards; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-006",
+    "courseCode": "CSS 203",
+    "topic": "Police-community relations",
+    "difficulty": "Easy",
+    "question": "Residents report repeated thefts in their neighbourhood. Which police response best reflects community-oriented policing?",
+    "options": [
+      "Ignore residents unless a suspect is already arrested",
+      "Engage residents, identify local concerns and work with relevant partners on lawful prevention measures",
+      "Promise that no crime will ever occur again",
+      "Encourage residents to punish suspected offenders themselves"
+    ],
+    "answer": 1,
+    "explanation": "Community-oriented policing emphasises communication, partnership, problem-solving and public participation while leaving enforcement to lawful authorities.",
+    "sourceNote": "Original scenario-based practice question on community policing; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-007",
+    "courseCode": "CSS 203",
+    "topic": "Police accountability",
+    "difficulty": "Medium",
+    "question": "A member of the public alleges that an officer assaulted a detainee. What is the most appropriate institutional response?",
+    "options": [
+      "Dismiss the complaint without recording it",
+      "Ensure the allegation is properly recorded, referred for impartial investigation and handled through applicable accountability procedures",
+      "Ask the accused officer to decide whether the complaint is genuine",
+      "Publish the complainant's private details"
+    ],
+    "answer": 1,
+    "explanation": "Complaints of misconduct should be recorded and handled through lawful, impartial procedures. Accountability systems help protect rights and maintain confidence in policing.",
+    "sourceNote": "Original scenario-based practice question on police accountability; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-008",
+    "courseCode": "CSS 203",
+    "topic": "Conflict de-escalation",
+    "difficulty": "Medium",
+    "question": "At a tense public gathering, two groups begin shouting at each other. There is no immediate attack. Which initial approach is generally most appropriate?",
+    "options": [
+      "Escalate the confrontation with insults",
+      "Use communication, clear instructions, separation where safe and proportionate measures to reduce tension",
+      "Arrest everyone present without assessment",
+      "Use force as the first response in every situation"
+    ],
+    "answer": 1,
+    "explanation": "De-escalation can reduce the risk of violence. Officers should communicate clearly, assess threats, protect safety and use only lawful and proportionate interventions when necessary.",
+    "sourceNote": "Original scenario-based practice question on public-order policing; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-009",
+    "courseCode": "CSS 203",
+    "topic": "Confidentiality",
+    "difficulty": "Easy",
+    "question": "An officer shares a victim's address and statement in a public social-media group for entertainment. What is the main concern?",
+    "options": [
+      "A breach of confidentiality and possible risk to the victim",
+      "Improved evidence management",
+      "A normal part of every investigation",
+      "A substitute for formal reporting"
+    ],
+    "answer": 0,
+    "explanation": "Sensitive information obtained through police work should be handled lawfully and confidentially. Unauthorised disclosure can harm victims, compromise investigations and undermine trust.",
+    "sourceNote": "Original scenario-based practice question on police professionalism; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-010",
+    "courseCode": "CSS 203",
+    "topic": "Conflict of interest",
+    "difficulty": "Medium",
+    "question": "An officer is assigned to investigate a complaint against a close relative. What should the officer do?",
+    "options": [
+      "Proceed secretly because family relationships are irrelevant",
+      "Disclose the relationship and follow supervisory directions to avoid or manage the conflict of interest",
+      "Destroy the complaint",
+      "Ask the relative to write the investigation report"
+    ],
+    "answer": 1,
+    "explanation": "A personal relationship can create an actual or perceived conflict of interest. Disclosure and appropriate reassignment or safeguards help preserve impartiality.",
+    "sourceNote": "Original scenario-based practice question on police ethics; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-011",
+    "courseCode": "CSS 203",
+    "topic": "Domestic violence response",
+    "difficulty": "Challenging",
+    "question": "Police respond to a report of domestic violence. The complainant appears injured and fears further harm. What should guide the officers' immediate response?",
+    "options": [
+      "Treat it as a private matter and leave immediately",
+      "Prioritise immediate safety, arrange urgent medical assistance where needed, document the report and take lawful investigative steps",
+      "Force the complainant to reconcile with the other party",
+      "Publish the complainant's identity to discourage future reports"
+    ],
+    "answer": 1,
+    "explanation": "A responsible response prioritises safety and medical needs, treats the report seriously, preserves relevant evidence and follows applicable procedures for investigation and protection.",
+    "sourceNote": "Original scenario-based practice question on victim-centred policing; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-012",
+    "courseCode": "CSS 203",
+    "topic": "Supervision and command responsibility",
+    "difficulty": "Medium",
+    "question": "A station supervisor learns that officers routinely collect unofficial payments from detainees. What is the most appropriate response?",
+    "options": [
+      "Ignore the practice because it is longstanding",
+      "Take steps to stop the misconduct, report it through appropriate channels and ensure allegations are investigated",
+      "Share the proceeds equally",
+      "Transfer complainants without recording their complaints"
+    ],
+    "answer": 1,
+    "explanation": "Supervisors should not tolerate corrupt practices. They have responsibilities to act within their authority, report misconduct and support proper investigation and institutional controls.",
+    "sourceNote": "Original scenario-based practice question on police leadership and integrity; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-013",
+    "courseCode": "CSS 203",
+    "topic": "Traffic-stop procedure",
+    "difficulty": "Easy",
+    "question": "During a routine traffic stop, a driver asks why the vehicle was stopped. Which response best reflects professional policing?",
+    "options": [
+      "Explain the lawful reason calmly and provide relevant instructions",
+      "Threaten the driver for asking a question",
+      "Demand an unofficial payment",
+      "Refuse to identify any reason even when disclosure is appropriate"
+    ],
+    "answer": 0,
+    "explanation": "Professional communication, transparency and respectful treatment help ensure that traffic enforcement is understood and carried out fairly.",
+    "sourceNote": "Original scenario-based practice question on routine police service; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-014",
+    "courseCode": "CSS 203",
+    "topic": "Intelligence and verification",
+    "difficulty": "Challenging",
+    "question": "Police receive an anonymous message accusing a named person of planning a robbery. What is the soundest investigative approach?",
+    "options": [
+      "Treat the message as conclusive proof and immediately announce guilt",
+      "Assess the information, seek independent corroboration and take lawful steps based on credible grounds",
+      "Publish the person's name and photograph as a convicted criminal",
+      "Ignore every anonymous tip regardless of its detail"
+    ],
+    "answer": 1,
+    "explanation": "An anonymous tip may provide an investigative lead but is not, by itself, proof of guilt. Officers should assess credibility, corroborate relevant details and act within legal limits.",
+    "sourceNote": "Original scenario-based practice question on police intelligence and investigation; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS203-015",
+    "courseCode": "CSS 203",
+    "topic": "Professional ethics and public trust",
+    "difficulty": "Medium",
+    "question": "An officer witnesses a colleague falsifying an incident report to conceal an unlawful arrest. What should the officer do?",
+    "options": [
+      "Join in to protect the unit's reputation",
+      "Preserve relevant information and report the suspected misconduct through appropriate lawful channels",
+      "Delete the original report",
+      "Tell the suspect to remain silent about the incident"
+    ],
+    "answer": 1,
+    "explanation": "Integrity requires truthful records and appropriate reporting of misconduct. Falsifying official records can obstruct accountability and damage the administration of justice.",
+    "sourceNote": "Original scenario-based practice question on police integrity; not an official FUOYE past question."
   }
 ]
