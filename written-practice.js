@@ -16,28 +16,12 @@ const writtenPrompts = [
     "id": "CSS203-01"
   },
   {
-    "courseCode": "CSS 205",
-    "title": "Police-community relations",
-    "format": "Essay · 250–400 words",
-    "question": "Examine the importance of police-community relations in crime prevention. Identify challenges that may weaken cooperation and suggest practical ways to improve trust.",
-    "guide": "Start with a clear definition. Discuss information-sharing, legitimacy and community participation; then address mistrust, misconduct or poor communication. Offer realistic improvements.",
-    "id": "CSS205-01"
-  },
-  {
     "courseCode": "CSS 207",
     "title": "Sociological explanations of crime",
     "format": "Essay · 250–400 words",
     "question": "Explain how social environment and social institutions can influence crime and delinquency. Use at least two sociological perspectives or concepts in your discussion.",
     "guide": "Define crime and delinquency in context. Explain relevant concepts from your lectures, show how family, peers, education, neighbourhood or inequality may matter, and provide examples.",
     "id": "CSS207-01"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Corruption and financial crimes",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss the causes and consequences of corruption in society and evaluate measures that can help prevent and control corruption and financial crimes.",
-    "guide": "Separate causes from consequences. Discuss institutional, economic and social factors, then explain prevention, detection, enforcement, transparency and accountability.",
-    "id": "CSS209-01"
   },
   {
     "courseCode": "CSS 219",
@@ -54,14 +38,6 @@ const writtenPrompts = [
     "question": "Compare the realist and liberal perspectives on international security. Explain how each perspective understands the causes of insecurity and the possibilities for cooperation.",
     "guide": "Introduce both perspectives, compare their assumptions about actors, power and institutions, and use a clear paragraph for similarities and differences. End with a balanced conclusion.",
     "id": "CSS221-01"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Democracy and security-sector governance",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss the principles of democratic governance of the security sector and explain the roles of civilian oversight, transparency and accountability.",
-    "guide": "Define security-sector governance. Explain constitutional civilian authority, legislative and judicial oversight, lawful conduct, transparency and mechanisms for complaints or review.",
-    "id": "CSS223-01"
   },
   {
     "courseCode": "FSS 101",
@@ -110,14 +86,6 @@ const writtenPrompts = [
     "question": "Discuss the importance of traffic legislation and effective administration in promoting road safety in Nigeria. Include examples of common violations and preventive measures.",
     "guide": "Explain why traffic rules exist. Discuss enforcement, road-user education, vehicle roadworthiness, infrastructure and fair administration. Use examples without assuming every crash has one cause.",
     "id": "CSS215-01"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Sociology of punishment and corrections",
-    "format": "Essay · 250–400 words",
-    "question": "Explain the major aims of punishment and discuss how correctional programmes can support rehabilitation and reintegration into society.",
-    "guide": "Explain deterrence, retribution, incapacitation and rehabilitation as taught in your course. Discuss education, skills, counselling and post-release support, noting that approaches may have limitations.",
-    "id": "CSS217-01"
   },
   {
     "courseCode": "CSS 213",
@@ -432,158 +400,6 @@ const writtenPrompts = [
     "id": "CSS203-20"
   },
   {
-    "courseCode": "CSS 205",
-    "title": "Meaning and principles of police-community relations",
-    "format": "Essay · 250–400 words",
-    "question": "Explain meaning and principles of police-community relations in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-02"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "The history and development of community policing",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss the history and development of community policing in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-03"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Public trust and police legitimacy",
-    "format": "Essay · 250–400 words",
-    "question": "Examine public trust and police legitimacy in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-04"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Community participation in crime prevention",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse community participation in crime prevention in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-05"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Partnerships between police and local communities",
-    "format": "Essay · 250–400 words",
-    "question": "Explain partnerships between police and local communities in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-06"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Problem-oriented policing",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss problem-oriented policing in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-07"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "The SARA problem-solving model",
-    "format": "Essay · 250–400 words",
-    "question": "Examine the sara problem-solving model in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-08"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Communication and information sharing",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse communication and information sharing in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-09"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Police-public cooperation in investigations",
-    "format": "Essay · 250–400 words",
-    "question": "Explain police-public cooperation in investigations in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-10"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Social media and police-community relations",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss social media and police-community relations in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-11"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Cultural diversity and policing",
-    "format": "Essay · 250–400 words",
-    "question": "Examine cultural diversity and policing in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-12"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Youth engagement and crime prevention",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse youth engagement and crime prevention in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-13"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "The role of traditional and community leaders",
-    "format": "Essay · 250–400 words",
-    "question": "Explain the role of traditional and community leaders in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-14"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Causes of mistrust between police and citizens",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss causes of mistrust between police and citizens in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-15"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Police misconduct and its effect on legitimacy",
-    "format": "Essay · 250–400 words",
-    "question": "Examine police misconduct and its effect on legitimacy in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-16"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Accountability and complaint mechanisms",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse accountability and complaint mechanisms in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-17"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Community safety partnerships",
-    "format": "Essay · 250–400 words",
-    "question": "Explain community safety partnerships in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-18"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Evaluating community policing programmes",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss evaluating community policing programmes in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-19"
-  },
-  {
-    "courseCode": "CSS 205",
-    "title": "Strategies for rebuilding public confidence",
-    "format": "Essay · 250–400 words",
-    "question": "Examine strategies for rebuilding public confidence in the context of Police-Community Relations. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the central concept, explain how it affects trust and crime prevention, and analyse the roles of police, residents and community institutions. Include practical Nigerian examples and realistic recommendations.",
-    "id": "CSS205-20"
-  },
-  {
     "courseCode": "CSS 207",
     "title": "The sociological meaning of crime and deviance",
     "format": "Essay · 250–400 words",
@@ -734,158 +550,6 @@ const writtenPrompts = [
     "question": "Examine the role of social institutions in social control in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
     "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
     "id": "CSS207-20"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Meaning and forms of corruption",
-    "format": "Essay · 250–400 words",
-    "question": "Explain meaning and forms of corruption in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-02"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Petty corruption and grand corruption",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss petty corruption and grand corruption in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-03"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Causes of corruption in public institutions",
-    "format": "Essay · 250–400 words",
-    "question": "Examine causes of corruption in public institutions in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-04"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Economic and social consequences of corruption",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse economic and social consequences of corruption in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-05"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Bribery and abuse of public office",
-    "format": "Essay · 250–400 words",
-    "question": "Explain bribery and abuse of public office in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-06"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Embezzlement and misappropriation of funds",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss embezzlement and misappropriation of funds in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-07"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Money laundering and its stages",
-    "format": "Essay · 250–400 words",
-    "question": "Examine money laundering and its stages in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-08"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Advance-fee fraud and cyber-enabled financial crime",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse advance-fee fraud and cyber-enabled financial crime in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-09"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Identity theft and financial fraud",
-    "format": "Essay · 250–400 words",
-    "question": "Explain identity theft and financial fraud in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-10"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Procurement fraud and contract inflation",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss procurement fraud and contract inflation in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-11"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Tax evasion and illicit financial flows",
-    "format": "Essay · 250–400 words",
-    "question": "Examine tax evasion and illicit financial flows in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-12"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "The role of financial intelligence",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse the role of financial intelligence in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-13"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Anti-corruption institutions in Nigeria",
-    "format": "Essay · 250–400 words",
-    "question": "Explain anti-corruption institutions in nigeria in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-14"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Investigation and prosecution of financial crimes",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss investigation and prosecution of financial crimes in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-15"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Asset tracing, recovery and forfeiture",
-    "format": "Essay · 250–400 words",
-    "question": "Examine asset tracing, recovery and forfeiture in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-16"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Whistleblowing and protection of informants",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse whistleblowing and protection of informants in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-17"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Transparency and accountability mechanisms",
-    "format": "Essay · 250–400 words",
-    "question": "Explain transparency and accountability mechanisms in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-18"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "International cooperation against financial crime",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss international cooperation against financial crime in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-19"
-  },
-  {
-    "courseCode": "CSS 209",
-    "title": "Preventive strategies and ethics in public service",
-    "format": "Essay · 250–400 words",
-    "question": "Examine preventive strategies and ethics in public service in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
-    "id": "CSS209-20"
   },
   {
     "courseCode": "CSS 219",
@@ -1190,158 +854,6 @@ const writtenPrompts = [
     "question": "Examine comparing state-centric and people-centred security in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
     "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
     "id": "CSS221-20"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Meaning and scope of security-sector governance",
-    "format": "Essay · 250–400 words",
-    "question": "Explain meaning and scope of security-sector governance in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-02"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Democratic principles in security governance",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss democratic principles in security governance in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-03"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Civilian control of the armed forces",
-    "format": "Essay · 250–400 words",
-    "question": "Examine civilian control of the armed forces in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-04"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Legislative oversight of security institutions",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse legislative oversight of security institutions in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-05"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Judicial oversight and the rule of law",
-    "format": "Essay · 250–400 words",
-    "question": "Explain judicial oversight and the rule of law in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-06"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Executive authority and security policy",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss executive authority and security policy in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-07"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Transparency and public access to information",
-    "format": "Essay · 250–400 words",
-    "question": "Examine transparency and public access to information in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-08"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Accountability mechanisms in the security sector",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse accountability mechanisms in the security sector in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-09"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Human rights standards for security agencies",
-    "format": "Essay · 250–400 words",
-    "question": "Explain human rights standards for security agencies in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-10"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "The role of civil society organisations",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss the role of civil society organisations in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-11"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "The media and democratic security governance",
-    "format": "Essay · 250–400 words",
-    "question": "Examine the media and democratic security governance in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-12"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Gender responsiveness in security institutions",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse gender responsiveness in security institutions in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-13"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Security-sector reform and institutional development",
-    "format": "Essay · 250–400 words",
-    "question": "Explain security-sector reform and institutional development in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-14"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Corruption and impunity in security institutions",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss corruption and impunity in security institutions in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-15"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Community participation in security governance",
-    "format": "Essay · 250–400 words",
-    "question": "Examine community participation in security governance in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-16"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Parliamentary committees and budget oversight",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse parliamentary committees and budget oversight in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-17"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Managing intelligence agencies in a democracy",
-    "format": "Essay · 250–400 words",
-    "question": "Explain managing intelligence agencies in a democracy in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-18"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Security governance during emergencies",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss security governance during emergencies in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-19"
-  },
-  {
-    "courseCode": "CSS 223",
-    "title": "Challenges to democratic security-sector governance",
-    "format": "Essay · 250–400 words",
-    "question": "Examine challenges to democratic security-sector governance in the context of Democracy and Governance of Security Sector. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the governance principle, identify the institutions responsible and describe the mechanisms through which oversight or accountability operates. Relate your answer to democracy, constitutionalism and human rights.",
-    "id": "CSS223-20"
   },
   {
     "courseCode": "FSS 101",
@@ -2256,158 +1768,6 @@ const writtenPrompts = [
     "id": "CSS215-20"
   },
   {
-    "courseCode": "CSS 217",
-    "title": "Meaning and sociological study of punishment",
-    "format": "Essay · 250–400 words",
-    "question": "Explain meaning and sociological study of punishment in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-02"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Historical development of punishment",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss historical development of punishment in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-03"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Retribution as a theory of punishment",
-    "format": "Essay · 250–400 words",
-    "question": "Examine retribution as a theory of punishment in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-04"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Deterrence: general and specific",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse deterrence: general and specific in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-05"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Incapacitation and public protection",
-    "format": "Essay · 250–400 words",
-    "question": "Explain incapacitation and public protection in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-06"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Rehabilitation and offender reform",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss rehabilitation and offender reform in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-07"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Restorative justice and reparation",
-    "format": "Essay · 250–400 words",
-    "question": "Examine restorative justice and reparation in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-08"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Theories explaining the purpose of punishment",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse theories explaining the purpose of punishment in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-09"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Imprisonment and its social consequences",
-    "format": "Essay · 250–400 words",
-    "question": "Explain imprisonment and its social consequences in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-10"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Non-custodial sentences and alternatives to prison",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss non-custodial sentences and alternatives to prison in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-11"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Probation and parole",
-    "format": "Essay · 250–400 words",
-    "question": "Examine probation and parole in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-12"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Correctional institutions and administration",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse correctional institutions and administration in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-13"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Awaiting-trial detention and its implications",
-    "format": "Essay · 250–400 words",
-    "question": "Explain awaiting-trial detention and its implications in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-14"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Prison overcrowding and correctional challenges",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss prison overcrowding and correctional challenges in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-15"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Classification and treatment of offenders",
-    "format": "Essay · 250–400 words",
-    "question": "Examine classification and treatment of offenders in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-16"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Rehabilitation through education and vocational t...",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse rehabilitation through education and vocational training in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-17"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Reintegration and aftercare for released offenders",
-    "format": "Essay · 250–400 words",
-    "question": "Explain reintegration and aftercare for released offenders in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-18"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Recidivism and factors associated with reoffending",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss recidivism and factors associated with reoffending in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-19"
-  },
-  {
-    "courseCode": "CSS 217",
-    "title": "Human rights and standards in correctional settings",
-    "format": "Essay · 250–400 words",
-    "question": "Examine human rights and standards in correctional settings in the context of Sociology of Punishment and Corrections. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the punishment or correctional concept, explain its objectives and theoretical basis, and assess its effects on offenders, victims and society. Include relevant correctional examples and limitations.",
-    "id": "CSS217-20"
-  },
-  {
     "courseCode": "CSS 213",
     "title": "Meaning and components of national security",
     "format": "Essay · 250–400 words",
@@ -2718,8 +2078,648 @@ const writtenPrompts = [
     "format": "Essay · 250–400 words",
     "question": "Develop an organised plan for improving security practices and management in Nigeria, drawing on the challenges and corrective measures identified in the course.",
     "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-01",
+    "title": "Meaning and purpose of police-community relations",
+    "format": "Essay · 250–400 words",
+    "question": "Define police-community relations and explain why a positive relationship between police agencies and their host communities is essential to peace and public safety.",
+    "guide": "Use the note's emphasis on mutual understanding, public security, equal protection and cooperation. Distinguish the relationship itself from community policing as a strategy."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-02",
+    "title": "Community policing",
+    "format": "Essay · 250–400 words",
+    "question": "Explain community policing as a philosophy and strategy. Discuss its emphasis on partnership, problem-solving and proactive engagement.",
+    "guide": "Cover the note's idea of policing the people by the people and for the people, collective responsibility, neighbourhood surveillance and accountability."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-03",
+    "title": "Features of community policing",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the key features of community policing identified in the lecture note.",
+    "guide": "Address partnership building, problem-solving orientation, decentralised decision-making, community engagement and outreach, problem-oriented policing, and preventive measures."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-04",
+    "title": "Importance of the police to the community",
+    "format": "Essay · 250–400 words",
+    "question": "Examine the importance of the police to the community in maintaining public safety and equal justice.",
+    "guide": "Use the note's points on peace, protection under the law and impartial protection regardless of wealth, race or culture."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-05",
+    "title": "Importance of police-community relations",
+    "format": "Essay · 250–400 words",
+    "question": "Explain why positive police-community relations are important for effective policing and public safety.",
+    "guide": "Include trust, cooperation, professional growth and the note's stated importance of positive relationships."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-06",
+    "title": "Challenges in police-community relations",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the challenges in police-community relations identified in the lecture note.",
+    "guide": "Include low societal trust, centralised control-dominated police systems and failure to be recognised as legitimate. Distinguish these from any additional examples in other material."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-07",
+    "title": "Types of police-community relations programmes",
+    "format": "Essay · 250–400 words",
+    "question": "Identify and explain the three types of police-community relations programmes in the lecture note.",
+    "guide": "Explain public information programmes, public relations programmes and civic action programmes, using the lecturer's descriptions."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-08",
+    "title": "Personal and mass media",
+    "format": "Essay · 250–400 words",
+    "question": "Differentiate personal media from mass media as forms of public information used in police-community relations.",
+    "guide": "Use the note's examples: face-to-face meetings, rallies, speeches and house-to-house visits; printed materials, billboards and audio-visual communication."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-09",
+    "title": "Public Relations Officer",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the duties of a Police Public Relations Officer as stated in the lecture note.",
+    "guide": "Cover issuing press releases on matters of public concern, building a good image through commendable performance, and evaluating public opinion about police policies, methods and personnel."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-10",
+    "title": "Civic Action Officer",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the duties of a Civic Action Officer in strengthening police-community relations.",
+    "guide": "Use the lecturer's listed duties concerning youth athletic activities, fundraising for juvenile delinquents undergoing rehabilitation, and safeguarding the community during calamities."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-11",
+    "title": "Measures to enhance police public image",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the measures identified in the lecture note for enhancing the public image of the police.",
+    "guide": "Address increased police visibility, efficient service delivery, regular dialogue with local officials, community service-oriented policing and media coordination."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-12",
+    "title": "Transparency in police-community relations",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the importance of transparency in strengthening relations between police officers and the public.",
+    "guide": "Use the note's explanation of openness, availability and friendly informal interaction as ways to build trust and public confidence."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-13",
+    "title": "Accountability in police-community relations",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss accountability as a principle for strengthening relations between the police and the community.",
+    "guide": "Explain that police conduct should meet community expectations and that officers must be held to standards they enforce."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-14",
+    "title": "Police values and community goals",
+    "format": "Essay · 250–400 words",
+    "question": "Explain why the values and goals of the police and the public should be aligned.",
+    "guide": "Discuss shared goals, cooperation and how common purpose supports public security."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-15",
+    "title": "Building trust and collaboration",
+    "format": "Essay · 250–400 words",
+    "question": "Examine practical ways of building trust and collaboration between police and community members.",
+    "guide": "Use community engagement, advisory structures, town hall meetings, transparency and accountability as covered in the notes."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-16",
+    "title": "Communication and public engagement",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the role of communication and regular engagement in improving police-community relations.",
+    "guide": "Draw on public information programmes, face-to-face contact, mass media and dialogue with community stakeholders."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-17",
+    "title": "Police legitimacy and public cooperation",
+    "format": "Essay · 250–400 words",
+    "question": "Explain how public recognition of police legitimacy affects cooperation and security outcomes.",
+    "guide": "Relate legitimacy to trust, impartiality, transparency and the challenges identified in the lecture note."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-18",
+    "title": "Community policing and crime prevention",
+    "format": "Essay · 250–400 words",
+    "question": "Show how community policing can help prevent crime before it occurs.",
+    "guide": "Discuss neighbourhood watch, community education, preventive measures, local partnerships and problem-oriented policing as stated in the notes."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-19",
+    "title": "Applying police-community relations programmes",
+    "format": "Essay · 250–400 words",
+    "question": "A police division is experiencing public distrust and poor communication. Propose a response using the programmes and officers' duties in the lecture note.",
+    "guide": "Apply public information, public relations and civic action programmes. Identify the relevant responsibilities of the Public Relations Officer and Civic Action Officer."
+  },
+  {
+    "courseCode": "CSS 205",
+    "id": "CSS205-20",
+    "title": "Improving police-community relations",
+    "format": "Essay · 250–400 words",
+    "question": "Develop a practical plan for improving police-community relations in a Nigerian community using the lecture note.",
+    "guide": "Organise the plan around trust, transparency, accountability, public engagement, police visibility, service delivery and collaboration. Keep recommendations tied to the course material."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-01",
+    "title": "Meaning and nature of corruption",
+    "format": "Essay · 250–400 words",
+    "question": "Explain corruption as presented in the lecture note and discuss why it is described as an impairment of moral values.",
+    "guide": "Use the lecturer's framing that corruption denies citizens what belongs to them and may occur beyond finance, including character, thoughts, relationships and family."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-02",
+    "title": "Bribery and corruption",
+    "format": "Essay · 250–400 words",
+    "question": "Differentiate bribery from corruption while explaining why the lecture note says the line between them is not always clear.",
+    "guide": "Explain bribery as payment in money or kind given or taken in a corrupt relationship. Do not assume the two terms are always identical."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-03",
+    "title": "Definitions of corruption",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the definitional approaches to corruption presented in the lecture note.",
+    "guide": "Include the note's definition involving unlawful use of official power or influence for private enrichment, and the IMF formulations of abuse of authority or trust for private benefit."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-04",
+    "title": "Forms of corruption",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the forms of corruption identified in the lecture note, including well-organised and chaotic corruption.",
+    "guide": "Distinguish certainty of outcome and known bribe amount in well-organised corruption from uncertain outcomes and repeated demands in chaotic corruption."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-05",
+    "title": "Corruption in Nigerian society",
+    "format": "Essay · 250–400 words",
+    "question": "Examine the manifestations of corruption in Nigerian society as described in the lecture note.",
+    "guide": "Use the examples provided, such as slow movement of files, extortion, port congestion, ghost workers, election irregularities and diversion of public funds."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-06",
+    "title": "Causes and persistence of corruption",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss factors that contribute to the persistence of corruption, drawing strictly on the lecture note.",
+    "guide": "Distinguish structural conditions from individual conduct where the note does so. Avoid introducing unsupported causes as lecturer statements."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-07",
+    "title": "Consequences of corruption",
+    "format": "Essay · 250–400 words",
+    "question": "Examine the effects of corruption on public administration, the economy and Nigerian society.",
+    "guide": "Include weakened public services, economic and organised crime, reduced investor confidence and intergenerational effects where discussed in the notes."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-08",
+    "title": "Economic and financial crimes",
+    "format": "Essay · 250–400 words",
+    "question": "Define economic and financial crimes using the statutory description reproduced in the lecture note.",
+    "guide": "Explain the note's description of non-violent illicit activity intended to earn wealth illegally and identify examples it lists, such as fraud, money laundering, embezzlement, smuggling and tax evasion."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-09",
+    "title": "Money laundering",
+    "format": "Essay · 250–400 words",
+    "question": "Explain money laundering and discuss the stages or processes identified in the lecture note.",
+    "guide": "Use the lecturer's sequence and terminology for placement, layering and integration where those terms appear. Explain each stage without adding operational instructions."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-10",
+    "title": "Typologies of money laundering",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the money-laundering typologies identified in the lecture note.",
+    "guide": "Use the exact typologies and descriptions in the lecturer's material; distinguish mixing illicit and legitimate funds from other methods covered there."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-11",
+    "title": "Customer due diligence",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the role of customer due diligence in preventing financial crimes.",
+    "guide": "Discuss identifying and verifying customers, understanding the nature of customer relationships and monitoring activity as stated in the lecture note."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-12",
+    "title": "Politically exposed persons",
+    "format": "Essay · 250–400 words",
+    "question": "Who are politically exposed persons (PEPs) according to the lecture note, and why do they receive particular attention in financial-crime prevention?",
+    "guide": "Use the note's definition and categories. Do not extend the categories beyond what the supplied material states."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-13",
+    "title": "Anti-corruption agencies in Nigeria",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the roles of the ICPC and EFCC in combating corruption and financial crimes in Nigeria.",
+    "guide": "Explain the lecture note's distinction: ICPC focuses on corruption related to public bodies and public service, while EFCC investigates and prosecutes economic and financial crimes."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-14",
+    "title": "Functions of the ICPC",
+    "format": "Essay · 250–400 words",
+    "question": "Outline and explain the functions of the Independent Corrupt Practices and Other Related Offences Commission listed in the lecture note.",
+    "guide": "Cover receiving and investigating complaints, prosecution where appropriate, reviewing public-body systems, advising institutions, public education and fostering public support."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-15",
+    "title": "Legal measures against corruption",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the laws and initiatives listed in the lecture note as measures against corruption and financial crimes in Nigeria.",
+    "guide": "Use the specific Acts and dates as presented in the lecturer's note. Do not silently substitute updated legislation."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-16",
+    "title": "Why anti-corruption laws may fail",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the reasons given in the lecture note for the failure of laws to curb corruption effectively.",
+    "guide": "Address inadequate resources, fragmented legal provisions, poverty, porous borders and protection for criminals, lack of political will and weak institutional capacity."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-17",
+    "title": "Remedies for money laundering",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the remedies for money laundering identified in the lecture note.",
+    "guide": "Use the lecturer's listed remedies and explain how they relate to prevention, detection, investigation and enforcement."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-18",
+    "title": "International cooperation and financial crime",
+    "format": "Essay · 250–400 words",
+    "question": "Evaluate the role of international cooperation and anti-money-laundering measures in combating financial crimes.",
+    "guide": "Separate the lecturer's note content from your own evaluation. Address cross-border dimensions only to the extent supported by the supplied material."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-19",
+    "title": "Fintech and financial crime",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss how financial technology and cryptocurrencies may create both opportunities and challenges for financial-crime prevention.",
+    "guide": "Treat this as a class-discussion theme from the supplied presentation topics, not as a settled conclusion in the lecture notes."
+  },
+  {
+    "courseCode": "CSS 209",
+    "id": "CSS209-20",
+    "title": "Corruption prevention in Nigeria",
+    "format": "Essay · 250–400 words",
+    "question": "Develop a structured plan for reducing corruption and financial crimes in Nigeria using the agencies, laws and institutional remedies covered in the notes.",
+    "guide": "Connect each proposal to the lecture note's identified enforcement gaps, ICPC and EFCC functions, public education and implementation challenges."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-01",
+    "title": "Meaning of correction",
+    "format": "Essay · 250–400 words",
+    "question": "Define correction in criminology and explain why it is regarded as the third arm of the criminal justice system.",
+    "guide": "Use the notes' definition and distinguish custodial from non-custodial measures, including imprisonment, probation and parole."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-02",
+    "title": "The correctional system",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the correctional system and describe its place within the wider criminal justice system.",
+    "guide": "Cover the network of institutions and agencies administering custodial sentences and community-based programmes after conviction."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-03",
+    "title": "Correctional classification",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss correctional classification and explain the factors considered when placing individuals in custody or supervision.",
+    "guide": "Use the note's factors: offence seriousness, offending history, escape risk, danger to others, behaviour, institutional adjustment and rehabilitation needs."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-04",
+    "title": "Maximum-security prisons",
+    "format": "Essay · 250–400 words",
+    "question": "Describe maximum-security prisons and explain the characteristics that distinguish them from other correctional facilities.",
+    "guide": "Refer to high assessed security risk, extensive security arrangements, close supervision and restricted movement."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-05",
+    "title": "Medium-security prisons",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the purpose and features of medium-security prisons.",
+    "guide": "Discuss controlled perimeters, moderate supervision and access to education, vocational training, recreation, healthcare and rehabilitation."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-06",
+    "title": "Minimum-security prisons",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss minimum-security institutions and the kinds of inmates and programmes associated with them.",
+    "guide": "Use the notes' description of relatively low risk, fewer physical restrictions, productive work, education and rehabilitation. Do not classify juvenile facilities automatically as ordinary minimum-security prisons."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-07",
+    "title": "Open prisons",
+    "format": "Essay · 250–400 words",
+    "question": "Explain open prisons and discuss their role in rehabilitation and reintegration.",
+    "guide": "Address fewer physical restrictions, careful assessment of lower-risk inmates, trust, responsibility and authorised community activities."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-08",
+    "title": "Federal prison system in the United States",
+    "format": "Essay · 250–400 words",
+    "question": "Trace the development of the Federal Bureau of Prisons as described in the notes.",
+    "guide": "Include its formal establishment in 1930, Sanford Bates as first Director and the development of coordinated federal correctional administration."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-09",
+    "title": "State prison systems in the United States",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the organisation and features of state prison systems in the United States.",
+    "guide": "Explain that individual state governments administer them and use the note's examples of penitentiaries, reformatories, prison farms, industrial institutions and halfway houses."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-10",
+    "title": "Halfway houses",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the role of halfway houses in the correctional process.",
+    "guide": "Use the notes' description of structured transitional settings supporting movement from custody to independent community living."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-11",
+    "title": "Institutions for women",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the historical development of correctional institutions for women.",
+    "guide": "Use the notes' account of separate sections, development of separate facilities and the work of Nicole Hahn Rafter. Avoid treating women's experiences as simply identical to men's."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-12",
+    "title": "Historical stages of women's prisons",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the three-stage framework for the historical development of women's prisons presented in the notes.",
+    "guide": "Reproduce the stated periods and explain that the notes caution that this is a framework, not a universal chronology for every country."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-13",
+    "title": "Sociology of punishment",
+    "format": "Essay · 250–400 words",
+    "question": "Explain how the sociology of punishment differs from the philosophy of punishment.",
+    "guide": "Use the supplied CBT material's distinction between punishment as a social institution and punishment as a moral problem."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-14",
+    "title": "Process of punishment",
+    "format": "Essay · 250–400 words",
+    "question": "Set out and explain the stages in the process of punishment in the order given in the supplied material.",
+    "guide": "Use the sequence: making of laws, trial, conviction, sentencing and administration of penalties."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-15",
+    "title": "Retribution",
+    "format": "Essay · 250–400 words",
+    "question": "Explain retribution as a rationale for punishment.",
+    "guide": "Discuss the principle of proportional deserved punishment and the phrase 'an eye for an eye and a tooth for a tooth' as presented in the material."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-16",
+    "title": "Deterrence and utilitarianism",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss deterrence as a rationale for punishment and explain its utilitarian basis.",
+    "guide": "Distinguish general deterrence from specific deterrence and identify Cesare Beccaria and Jeremy Bentham as the scholars linked in the notes."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-17",
+    "title": "Incapacitation",
+    "format": "Essay · 250–400 words",
+    "question": "Explain incapacitation and show how physical restraint is intended to prevent further offending.",
+    "guide": "Use the notes' emphasis on restricting opportunity to commit crime; distinguish this rationale from rehabilitation and deterrence."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-18",
+    "title": "Rehabilitation",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss rehabilitation as a rationale for punishment and correction.",
+    "guide": "Explain the principle of change and the aim of helping an offender become law-abiding."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-19",
+    "title": "Restorative justice",
+    "format": "Essay · 250–400 words",
+    "question": "Explain restorative justice and discuss the objectives and historical roots stated in the supplied material.",
+    "guide": "Include repairing harm and the reference to ancient Hebrew justice as given in the notes."
+  },
+  {
+    "courseCode": "CSS 217",
+    "id": "CSS217-20",
+    "title": "Means of punishment and non-custodial measures",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the means of punishment covered in the supplied material, including probation, suspended sentence, community service, forfeiture and capital punishment.",
+    "guide": "Define each measure using the lecturer's wording. Include the note's concern about the possibility of executing an innocent person when discussing capital punishment."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-01",
+    "title": "Meaning of security",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the different ways security is conceptualised in the lecture note and state the course-specific definition.",
+    "guide": "Include the lay definition as protection of life and property and the broader course framing involving freedom, peace, safety, participation, human rights, resources, health and secure systems."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-02",
+    "title": "Basic elements of security",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the basic elements of security identified in the lecture note.",
+    "guide": "Explain protection from danger and use the note's examples of physical security and cyber-security without extending the list as if it were quoted from the lecturer."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-03",
+    "title": "Democracy",
+    "format": "Essay · 250–400 words",
+    "question": "Define democracy using the conceptual explanations in the lecture note.",
+    "guide": "Discuss popular sovereignty, the people as the source of power, elections or referenda, majority decision-making and the position of minority views."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-04",
+    "title": "Good governance",
+    "format": "Essay · 250–400 words",
+    "question": "Explain good governance and identify the principles emphasised in the lecture note.",
+    "guide": "Include good leadership, rule of law, due process, accountability of political leadership to the electorate and transparency in government operations."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-05",
+    "title": "Rule of law",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the rule of law as a defining characteristic of democracy and good governance.",
+    "guide": "Use the note's principles: supremacy of law, equality before the law, inherent liberties, judicial independence, fair hearing and freedom from bias."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-06",
+    "title": "Democracy and security",
+    "format": "Essay · 250–400 words",
+    "question": "Examine the relationship between democracy and security in Nigeria.",
+    "guide": "Explain the notes' position that democracy and security mutually reinforce one another and that democratic governance supports security and human rights."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-07",
+    "title": "Security sector governance",
+    "format": "Essay · 250–400 words",
+    "question": "Define security sector governance and explain its objectives.",
+    "guide": "Use the note's framing of processes, structures and values for managing and overseeing security institutions under civilian authority, the rule of law and respect for human rights."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-08",
+    "title": "Security sector reform",
+    "format": "Essay · 250–400 words",
+    "question": "Explain security sector reform (SSR) and discuss why it may be necessary.",
+    "guide": "Use the note's definition of reforming or rebuilding dysfunctional or abusive security institutions to provide effective services under democratic principles."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-09",
+    "title": "SSR and SSG",
+    "format": "Essay · 250–400 words",
+    "question": "Differentiate Security Sector Reform (SSR) from Security Sector Governance (SSG).",
+    "guide": "SSR concerns reform or rebuilding; SSG concerns ongoing mechanisms and processes of oversight, management and accountability. Keep the distinction as set out in the notes."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-10",
+    "title": "Civilian control of security institutions",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the importance of democratic civilian control over the security sector.",
+    "guide": "Explain oversight by democratically legitimate political leaders and institutions, checks and balances and accountability to the public."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-11",
+    "title": "Accountability and transparency",
+    "format": "Essay · 250–400 words",
+    "question": "Examine accountability and transparency as key aspects of democratic governance of the security sector.",
+    "guide": "Relate them to public confidence, scrutiny of security institutions and transparent operation of public and private security providers."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-12",
+    "title": "Legal and regulatory framework",
+    "format": "Essay · 250–400 words",
+    "question": "Explain why a legal and regulatory framework is required for democratic security-sector governance.",
+    "guide": "Discuss clear rules governing security providers and the integration of democratic standards, accountability, human rights and the rule of law."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-13",
+    "title": "Oversight and control",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the institutions and mechanisms that can oversee and control the security sector.",
+    "guide": "Use the notes' references to parliamentary committees, anti-corruption bodies, human rights commissions, civil society, media and local government."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-14",
+    "title": "Role of civil society and media",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the role of civil society organisations and the media in security-sector governance and reform.",
+    "guide": "Discuss advocacy for transparency, accountability, reform and contribution to public discourse as described in the notes."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-15",
+    "title": "Professionalism and ethics",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the importance of professionalism and ethics among security-sector personnel.",
+    "guide": "Relate professional conduct to human rights, rule of law, accountability and effective service delivery."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-16",
+    "title": "Challenges to democratic security governance",
+    "format": "Essay · 250–400 words",
+    "question": "Examine the challenges hindering democracy and governance of the security sector in Nigeria.",
+    "guide": "Cover weak and corrupt institutions, lack of transparency, socio-economic inequalities, politicisation, insecurity and terrorism, flawed elections, militarism and lack of public trust."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-17",
+    "title": "Legacy of militarism",
+    "format": "Essay · 250–400 words",
+    "question": "Explain how the legacy of military rule affects democratic governance of the security sector.",
+    "guide": "Use the notes' description of politicised institutions, opacity, personalised power and weak accountability to civilian authorities."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-18",
+    "title": "Socio-economic inequality and insecurity",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss how poverty, unemployment and inequality can affect security and democratic stability.",
+    "guide": "Use the lecturer's links to criminal activity, insurgency, banditry, communal conflict and social unrest."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-19",
+    "title": "Measures for improving security-sector governance",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the measures proposed in the lecture note for improving democracy and governance of the security sector.",
+    "guide": "Include stronger democratic institutions, inclusive economic growth, security-sector reform, human rights and rule of law, citizen participation and transparency."
+  },
+  {
+    "courseCode": "CSS 223",
+    "id": "CSS223-20",
+    "title": "International and regional cooperation",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the role of international and regional cooperation in security-sector governance.",
+    "guide": "Use the note's reference to regional cooperation through ECOWAS in addressing trans-boundary threats. Distinguish this from wider outside research."
   }
-];
+]
 
 const wp$=id=>document.getElementById(id);
 let wpCurrent=null,wpInterval=null,wpSeconds=1800;
