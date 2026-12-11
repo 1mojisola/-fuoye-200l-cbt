@@ -16,28 +16,12 @@ const writtenPrompts = [
     "id": "CSS203-01"
   },
   {
-    "courseCode": "CSS 207",
-    "title": "Sociological explanations of crime",
-    "format": "Essay · 250–400 words",
-    "question": "Explain how social environment and social institutions can influence crime and delinquency. Use at least two sociological perspectives or concepts in your discussion.",
-    "guide": "Define crime and delinquency in context. Explain relevant concepts from your lectures, show how family, peers, education, neighbourhood or inequality may matter, and provide examples.",
-    "id": "CSS207-01"
-  },
-  {
     "courseCode": "CSS 219",
     "title": "Intelligence and investigation management",
     "format": "Essay · 250–400 words",
     "question": "Explain the intelligence cycle and discuss the importance of reliable sources, analysis and dissemination in supporting sound security decisions.",
     "guide": "Describe direction, collection, processing, analysis and dissemination. Explain source evaluation and the difference between raw information and assessed intelligence.",
     "id": "CSS219-01"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Theoretical perspectives on security studies",
-    "format": "Compare and contrast · 250–400 words",
-    "question": "Compare the realist and liberal perspectives on international security. Explain how each perspective understands the causes of insecurity and the possibilities for cooperation.",
-    "guide": "Introduce both perspectives, compare their assumptions about actors, power and institutions, and use a clear paragraph for similarities and differences. End with a balanced conclusion.",
-    "id": "CSS221-01"
   },
   {
     "courseCode": "FSS 101",
@@ -400,158 +384,6 @@ const writtenPrompts = [
     "id": "CSS203-20"
   },
   {
-    "courseCode": "CSS 207",
-    "title": "The sociological meaning of crime and deviance",
-    "format": "Essay · 250–400 words",
-    "question": "Explain the sociological meaning of crime and deviance in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-02"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "The social construction of crime",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss the social construction of crime in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-03"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Classical and positivist explanations of crime",
-    "format": "Essay · 250–400 words",
-    "question": "Examine classical and positivist explanations of crime in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-04"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Differential association theory",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse differential association theory in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-05"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Social learning theory",
-    "format": "Essay · 250–400 words",
-    "question": "Explain social learning theory in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-06"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Strain and anomie theories",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss strain and anomie theories in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-07"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Merton's modes of adaptation",
-    "format": "Essay · 250–400 words",
-    "question": "Examine merton's modes of adaptation in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-08"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Social disorganisation theory",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse social disorganisation theory in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-09"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Labelling theory and primary deviance",
-    "format": "Essay · 250–400 words",
-    "question": "Explain labelling theory and primary deviance in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-10"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Secondary deviance and stigma",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss secondary deviance and stigma in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-11"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Control and social bond theories",
-    "format": "Essay · 250–400 words",
-    "question": "Examine control and social bond theories in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-12"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Conflict and Marxist perspectives on crime",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse conflict and marxist perspectives on crime in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-13"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Subculture theories of delinquency",
-    "format": "Essay · 250–400 words",
-    "question": "Explain subculture theories of delinquency in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-14"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Family structure and juvenile delinquency",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss family structure and juvenile delinquency in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-15"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Peer groups and youth offending",
-    "format": "Essay · 250–400 words",
-    "question": "Examine peer groups and youth offending in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-16"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Poverty, inequality and crime",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse poverty, inequality and crime in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-17"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Urbanisation and crime patterns",
-    "format": "Essay · 250–400 words",
-    "question": "Explain urbanisation and crime patterns in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-18"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "Gender and the sociology of crime",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss gender and the sociology of crime in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-19"
-  },
-  {
-    "courseCode": "CSS 207",
-    "title": "The role of social institutions in social control",
-    "format": "Essay · 250–400 words",
-    "question": "Examine the role of social institutions in social control in the context of The Sociology of Crime and Delinquency. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Define the theory or concept, identify its major assumptions, explain how it accounts for crime or delinquency, and apply it to a relevant social situation. Where appropriate, compare it with another sociological explanation.",
-    "id": "CSS207-20"
-  },
-  {
     "courseCode": "CSS 219",
     "title": "Meaning, nature and purpose of intelligence",
     "format": "Essay · 250–400 words",
@@ -702,158 +534,6 @@ const writtenPrompts = [
     "question": "Examine ethics and accountability in intelligence work in the context of Intelligence and Investigation Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
     "guide": "Define the intelligence concept, explain the relevant stages, methods or actors, and show how it supports security decision-making. Address reliability, legality, confidentiality and ethical safeguards where relevant.",
     "id": "CSS219-20"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "The meaning and scope of security studies",
-    "format": "Essay · 250–400 words",
-    "question": "Explain the meaning and scope of security studies in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-02"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Traditional and non-traditional approaches to sec...",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss traditional and non-traditional approaches to security in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-03"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Realism and the role of power in security",
-    "format": "Essay · 250–400 words",
-    "question": "Examine realism and the role of power in security in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-04"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Liberalism and international cooperation",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse liberalism and international cooperation in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-05"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "The security dilemma",
-    "format": "Essay · 250–400 words",
-    "question": "Explain the security dilemma in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-06"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Balance of power and deterrence",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss balance of power and deterrence in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-07"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Constructivism and the social construction of thr...",
-    "format": "Essay · 250–400 words",
-    "question": "Examine constructivism and the social construction of threats in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-08"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "The Copenhagen School and securitisation",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse the copenhagen school and securitisation in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-09"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Human security and its dimensions",
-    "format": "Essay · 250–400 words",
-    "question": "Explain human security and its dimensions in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-10"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Critical security studies",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss critical security studies in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-11"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Marxist approaches to security",
-    "format": "Essay · 250–400 words",
-    "question": "Examine marxist approaches to security in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-12"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Feminist perspectives on security",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse feminist perspectives on security in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-13"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Postcolonial perspectives on security",
-    "format": "Essay · 250–400 words",
-    "question": "Explain postcolonial perspectives on security in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-14"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "National security and state sovereignty",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss national security and state sovereignty in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-15"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Collective security and alliances",
-    "format": "Essay · 250–400 words",
-    "question": "Examine collective security and alliances in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-16"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Regional security complexes",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse regional security complexes in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-17"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Environmental and climate security",
-    "format": "Essay · 250–400 words",
-    "question": "Explain environmental and climate security in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-18"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Cybersecurity as an emerging security concern",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss cybersecurity as an emerging security concern in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-19"
-  },
-  {
-    "courseCode": "CSS 221",
-    "title": "Comparing state-centric and people-centred security",
-    "format": "Essay · 250–400 words",
-    "question": "Examine comparing state-centric and people-centred security in the context of Theoretical Perspectives on Security Studies. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Introduce the perspective and its core assumptions, explain how it interprets security, identify its strengths and limitations, and illustrate its argument with an appropriate international or Nigerian example.",
-    "id": "CSS221-20"
   },
   {
     "courseCode": "FSS 101",
@@ -2718,6 +2398,326 @@ const writtenPrompts = [
     "format": "Essay · 250–400 words",
     "question": "Explain the role of international and regional cooperation in security-sector governance.",
     "guide": "Use the note's reference to regional cooperation through ECOWAS in addressing trans-boundary threats. Distinguish this from wider outside research."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-01",
+    "title": "Conflict perspective: basic assumptions",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the four basic assumptions of the conflict perspective of crime as set out in the supplied assignment.",
+    "guide": "Discuss conflict rather than consensus as normal, unequal power, law as reflecting powerful interests, and crime as a status conferred through legal definition and enforcement."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-02",
+    "title": "Conflict and consensus perspectives",
+    "format": "Essay · 250–400 words",
+    "question": "Compare the conflict perspective with consensus theories such as functionalism and strain theory.",
+    "guide": "Use the assignment's distinction between shared values and competing group interests. Explain how each tradition understands social order, law and crime."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-03",
+    "title": "Intellectual roots of conflict theory",
+    "format": "Essay · 250–400 words",
+    "question": "Trace the intellectual roots of the conflict perspective discussed in the assignment.",
+    "guide": "Discuss Karl Marx and Friedrich Engels, Willem Bonger, Georg Simmel, Lewis Coser, Ralf Dahrendorf and Thorsten Sellin, using only the roles attributed to them in the assignment."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-04",
+    "title": "Marx and Engels",
+    "format": "Essay · 250–400 words",
+    "question": "Explain how Marx and Engels' ideas about class and ownership of the means of production influenced the conflict perspective of crime.",
+    "guide": "Relate class interests, ownership, the legal system and protection of property and authority as presented in the assignment."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-05",
+    "title": "Thorsten Sellin and culture conflict",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss Thorsten Sellin's contribution to the conflict perspective through Culture Conflict and Crime.",
+    "guide": "Explain how groups may have different conduct norms and how the norms of a dominant group may be written into law while another group's norms are criminalised."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-06",
+    "title": "George B. Vold",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss George B. Vold's contribution to criminology through Group Conflict Theory of Crime.",
+    "guide": "Explain Vold's view of people as group-involved, groups formed around shared interests and the political process as continuing competition among interest groups."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-07",
+    "title": "Main propositions of Group Conflict Theory",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the main propositions of Vold's Group Conflict Theory of Crime.",
+    "guide": "Cover group formation around shared interests, continuous struggle, law-making and enforcement as part of that struggle, dominant groups shaping law and less powerful groups being more likely to be criminalised."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-08",
+    "title": "Groups and political struggle",
+    "format": "Essay · 250–400 words",
+    "question": "Explain why Vold regards law-breaking as potentially political behaviour by groups that have lost a political contest.",
+    "guide": "Use the assignment's examples of labour disputes, protests, civil disobedience, racial and ethnic conflicts, rival interest groups and delinquent gangs."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-09",
+    "title": "Austin Turk",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss Austin Turk's contribution to the conflict perspective of crime.",
+    "guide": "Explain authority relationships and the conditions identified in the assignment under which conflict may become criminalisation, including norm clashes, weak organisation, lack of sophistication and power gaps."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-10",
+    "title": "Richard Quinney",
+    "format": "Essay · 250–400 words",
+    "question": "Explain Richard Quinney's view of crime as a definition of conduct created by authorised agents in a politically organised society.",
+    "guide": "Discuss how powerful segments shape public policy and criminal definitions, and how those definitions are spread through communication and socialisation."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-11",
+    "title": "Chambliss and Seidman",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the contribution of William Chambliss and Robert Seidman to the conflict perspective.",
+    "guide": "Use the assignment's account of their analysis of law-making and enforcement and the way the legal system may favour wealthy and politically connected groups."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-12",
+    "title": "Conflict perspective in Nigeria",
+    "format": "Essay · 250–400 words",
+    "question": "Explain why the conflict perspective is relevant to the Nigerian context as discussed in the assignment.",
+    "guide": "Use competition among ethnic, religious, regional and economic groups over political office, revenue allocation, land and recognition."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-13",
+    "title": "Niger Delta conflict",
+    "format": "Essay · 250–400 words",
+    "question": "Apply Group Conflict Theory to the Niger Delta example in the assignment.",
+    "guide": "Discuss oil resources, environmental damage, resource control, community protest, criminalisation and the overlap between group conflict and criminal opportunism."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-14",
+    "title": "Farmer-herder conflict",
+    "format": "Essay · 250–400 words",
+    "question": "Use the farmer-herder conflict example to explain how group conflict theory interprets law-making and criminalisation.",
+    "guide": "Discuss competition over land, water and grazing routes, the Benue State law cited in the assignment, and differing interpretations of its effects."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-15",
+    "title": "Strengths of Group Conflict Theory",
+    "format": "Essay · 250–400 words",
+    "question": "Evaluate the strengths of the conflict perspective and Group Conflict Theory identified in the assignment.",
+    "guide": "Discuss its challenge to the neutrality of law, explanatory value for collective and politically motivated offences, attention to power in enforcement and flexible concept of groups."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-16",
+    "title": "Weaknesses of Group Conflict Theory",
+    "format": "Essay · 250–400 words",
+    "question": "Critically examine the weaknesses and criticisms of Group Conflict Theory identified in the assignment.",
+    "guide": "Discuss its limited coverage of crime, difficulty of empirical testing, risk of unfalsifiability, possible overstatement of law serving the powerful and limited policy guidance."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-17",
+    "title": "Conflict theory and crime control",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the implications of the conflict perspective for crime control and security policy.",
+    "guide": "Use the assignment's argument that force alone may not resolve group grievances and its examples of dialogue, amnesty, resource arrangements and compensation."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-18",
+    "title": "Conflict and consensus: areas of overlap",
+    "format": "Essay · 250–400 words",
+    "question": "Assess the assignment's conclusion that neither the conflict nor consensus perspective fully explains society.",
+    "guide": "Discuss shared values and common interests in laws against serious harm alongside divisions over criminalisation and punishment."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-19",
+    "title": "Group conflict theory and collective offences",
+    "format": "Essay · 250–400 words",
+    "question": "Explain why Group Conflict Theory may be particularly useful for understanding collective and politically motivated offences.",
+    "guide": "Use the assignment's examples of riots, protest-related offences, communal and militant violence, labour disputes and separatist agitation."
+  },
+  {
+    "courseCode": "CSS 221",
+    "id": "CSS221-20",
+    "title": "Overall evaluation of the conflict perspective",
+    "format": "Essay · 250–400 words",
+    "question": "Evaluate the position of the conflict perspective of crime, with particular emphasis on Vold's Group Conflict Theory.",
+    "guide": "Balance the theory's explanatory strengths with its limitations and use the Nigerian examples in the assignment. Make clear that this prompt set is based on one group assignment, not a complete CSS 221 lecture syllabus."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-01",
+    "title": "Sociology of crime and delinquency",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the primary focus of the sociology of crime and delinquency using the supplied past-question compilation.",
+    "guide": "Emphasise the social causes and consequences of crime and delinquency. Treat this as revision based on collated questions, not a complete lecturer syllabus."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-02",
+    "title": "Crime and deviance",
+    "format": "Essay · 250–400 words",
+    "question": "Differentiate crime from deviance and explain the relationship between the two concepts.",
+    "guide": "The compilation includes the view that crime is a type of deviance. Explain the distinction carefully and avoid treating all deviance as criminal."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-03",
+    "title": "Crime and delinquent acts",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the distinction between crime and delinquent acts as presented in the past-question compilation.",
+    "guide": "The compilation frames the distinction around adult offending and juvenile offending. Note that legal definitions can vary by jurisdiction; reproduce the lecturer's framing for exam revision."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-04",
+    "title": "Social disorganisation theory",
+    "format": "Essay · 250–400 words",
+    "question": "Explain how social disorganisation theory accounts for crime.",
+    "guide": "Use the compilation's emphasis on social disorganisation as a sociological explanation. Add specific theorists or propositions only if confirmed in lecture notes."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-05",
+    "title": "Differential association theory",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss differential association theory and identify its proposer.",
+    "guide": "The supplied question compilation identifies Edwin Sutherland. Explain the theory's learning-through-association idea only to the extent supported by your class materials."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-06",
+    "title": "Social learning theory",
+    "format": "Essay · 250–400 words",
+    "question": "Explain social learning theory as an explanation of crime and delinquency.",
+    "guide": "The past questions emphasise learning criminal behaviour through interaction with others. Use your lecturer's notes for the full theory and its detailed propositions."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-07",
+    "title": "Strain theory",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss strain theory and identify the scholar associated with it in the supplied questions.",
+    "guide": "The compilation identifies Robert Merton. Explain the relationship between strain and offending using the lecturer's notes for detailed assumptions."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-08",
+    "title": "Social bond and control theories",
+    "format": "Essay · 250–400 words",
+    "question": "Explain how social bonds and social control are related to crime prevention.",
+    "guide": "The compilation links weak social bonds with crime and identifies Travis Hirschi with control theory. Verify the components of social bonds in your lecture notes."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-09",
+    "title": "Conflict theory and inequality",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the conflict perspective as an explanation of crime and social inequality.",
+    "guide": "The compilation associates conflict theory with social inequality and identifies Karl Marx in one question. Use class notes for the complete theoretical position."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-10",
+    "title": "Labelling and stigma",
+    "format": "Essay · 250–400 words",
+    "question": "Explain labelling and stigmatization as concepts in the sociology of deviance.",
+    "guide": "The past questions distinguish the process of labelling from the experience or process of stigmatization. Explain each using your lecturer's material."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-11",
+    "title": "Socialization and deviant subcultures",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the role of socialization in the development of deviant subcultures.",
+    "guide": "The compilation asks how individuals become socialized into deviant subcultures. Use class notes for the relevant processes and examples."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-12",
+    "title": "Rational choice theory",
+    "format": "Essay · 250–400 words",
+    "question": "Explain rational choice theory as an approach to understanding crime.",
+    "guide": "The supplied questions identify Ronald Clarke with rational choice theory. Use lecturer notes to explain assumptions and applications."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-13",
+    "title": "Social capital and crime prevention",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the role of social capital in crime prevention as raised in the past-question compilation.",
+    "guide": "The compilation suggests that social capital may reduce crime, while also offering a context-dependent option. Explain why community relationships and trust may matter, using class notes for detail."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-14",
+    "title": "Broken windows",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the concept of broken windows as presented in the past-question compilation.",
+    "guide": "The compilation classifies it as a policing strategy. Use lecture notes to explain its assumptions, applications and criticisms."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-15",
+    "title": "Crime prevention through environmental design",
+    "format": "Essay · 250–400 words",
+    "question": "Explain crime prevention through environmental design (CPTED).",
+    "guide": "The compilation identifies CPTED as a design approach to preventing crime. Use examples only where supported by your course material."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-16",
+    "title": "Cybercrime",
+    "format": "Essay · 250–400 words",
+    "question": "Define cybercrime and explain how it differs from other broad crime categories mentioned in the compilation.",
+    "guide": "The past questions associate cybercrime with unauthorised use of computer systems or technology to commit offences. Use lecturer notes for classifications and examples."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-17",
+    "title": "White-collar crime",
+    "format": "Essay · 250–400 words",
+    "question": "Explain white-collar crime and distinguish it from violent, property and public-order crime.",
+    "guide": "The compilation associates white-collar crime with deceit or fraud for financial or property gain and includes intellectual-property misuse in one item. Verify detailed categories in class notes."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-18",
+    "title": "Restorative justice",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss restorative justice and identify its primary goal as represented in the supplied questions.",
+    "guide": "The compilation emphasises restitution and repairing harm. Use your lecturer's notes to explain participants, processes and limits."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-19",
+    "title": "Durkheim and crime",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the view attributed to Émile Durkheim that crime is a normal part of society.",
+    "guide": "The past-question compilation links Durkheim with crime as a normal social phenomenon and with anomie. Check lecture notes for the full theoretical explanation."
+  },
+  {
+    "courseCode": "CSS 207",
+    "id": "CSS207-20",
+    "title": "Crime prevention and social control",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss how crime prevention and social control operate as themes in the supplied past-question compilation.",
+    "guide": "Bring together prevention programmes, social control, community policing and social capital. This is a revision synthesis from the collated question document, not a substitute for lecture notes."
   }
 ]
 
