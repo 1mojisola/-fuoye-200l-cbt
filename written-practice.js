@@ -40,14 +40,6 @@ const writtenPrompts = [
     "id": "CSS209-01"
   },
   {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Principles of security practice and management",
-    "format": "Essay · 250–400 words",
-    "question": "Describe the security management process and explain how risk assessment, security planning, implementation and evaluation work together to protect people, property and information.",
-    "guide": "Structure the answer around the management cycle: identify assets and threats, assess risks, select controls, implement plans, monitor outcomes and improve. Include a simple organisational example.",
-    "id": "CSS211CSS213-01"
-  },
-  {
     "courseCode": "CSS 219",
     "title": "Intelligence and investigation management",
     "format": "Essay · 250–400 words",
@@ -894,158 +886,6 @@ const writtenPrompts = [
     "question": "Examine preventive strategies and ethics in public service in the context of Corruption and Financial Crimes. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
     "guide": "Define the offence or issue, explain its causes and methods, analyse its effects on individuals, institutions and the economy, and discuss relevant prevention, investigation or enforcement measures in Nigeria.",
     "id": "CSS209-20"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Meaning and scope of security management",
-    "format": "Essay · 250–400 words",
-    "question": "Explain meaning and scope of security management in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-02"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "The principles of security practice",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss the principles of security practice in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-03"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Security surveys and inspections",
-    "format": "Essay · 250–400 words",
-    "question": "Examine security surveys and inspections in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-04"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Threat, vulnerability and risk assessment",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse threat, vulnerability and risk assessment in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-05"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Physical security measures and access control",
-    "format": "Essay · 250–400 words",
-    "question": "Explain physical security measures and access control in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-06"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Personnel security and vetting",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss personnel security and vetting in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-07"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Information and document security",
-    "format": "Essay · 250–400 words",
-    "question": "Examine information and document security in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-08"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Key control and visitor management",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse key control and visitor management in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-09"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Guard force organisation and supervision",
-    "format": "Essay · 250–400 words",
-    "question": "Explain guard force organisation and supervision in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-10"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Security patrols and guard tour systems",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss security patrols and guard tour systems in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-11"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "CCTV and electronic security systems",
-    "format": "Essay · 250–400 words",
-    "question": "Examine cctv and electronic security systems in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-12"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Emergency planning and incident response",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse emergency planning and incident response in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-13"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Fire prevention and safety management",
-    "format": "Essay · 250–400 words",
-    "question": "Explain fire prevention and safety management in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-14"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Business continuity and disaster recovery",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss business continuity and disaster recovery in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-15"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Security policies, procedures and post orders",
-    "format": "Essay · 250–400 words",
-    "question": "Examine security policies, procedures and post orders in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-16"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Security budgeting and resource allocation",
-    "format": "Essay · 250–400 words",
-    "question": "Analyse security budgeting and resource allocation in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-17"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Security audits and performance evaluation",
-    "format": "Essay · 250–400 words",
-    "question": "Explain security audits and performance evaluation in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-18"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Ethics and legal responsibilities of security per...",
-    "format": "Essay · 250–400 words",
-    "question": "Discuss ethics and legal responsibilities of security personnel in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-19"
-  },
-  {
-    "courseCode": "CSS 211/CSS 213",
-    "title": "Integrated security planning for an organisation",
-    "format": "Essay · 250–400 words",
-    "question": "Examine integrated security planning for an organisation in the context of Principles of Security Practice and Management. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
-    "guide": "Explain the security principle or process, identify its objectives and key components, and apply it to an organisational security situation. Discuss practical benefits, limitations and professional responsibilities.",
-    "id": "CSS211CSS213-20"
   },
   {
     "courseCode": "CSS 219",
@@ -2718,6 +2558,166 @@ const writtenPrompts = [
     "question": "Examine democratic oversight and accountability in national security in the context of Comparative National Security Policy and Strategy. In your answer, define the key terms, explain the main principles or processes, analyse their significance, and support your discussion with relevant examples.",
     "guide": "Define the policy or strategy concept, explain its objectives and instruments, and analyse how states assess threats, coordinate institutions and evaluate outcomes. Use comparative examples where appropriate.",
     "id": "CSS213-20"
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-01",
+    "title": "History of Security Practice",
+    "format": "Essay · 250–400 words",
+    "question": "Trace the history and development of security practice. Explain the major changes in the nature and organisation of security practice over time.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-02",
+    "title": "History of Management Practices in Nigeria",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the history of management practices in Nigeria. Identify important stages or influences in their development and explain their significance.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-03",
+    "title": "Conceptual Clarification: Security and Practice",
+    "format": "Essay · 250–400 words",
+    "question": "Define the concepts of security and practice. Explain their meanings and show how they are related in the study of security practice.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-04",
+    "title": "Conceptual Clarification: Management and Security Management",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the concepts of management and security management. Distinguish between them and discuss their relationship.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-05",
+    "title": "Conceptual Clarification: Security Practice and Security Practices and Management",
+    "format": "Essay · 250–400 words",
+    "question": "Define security practice and security practices and management. Explain the scope of each concept and how they relate to one another.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-06",
+    "title": "Principles of Management",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the major principles of management and explain how they contribute to the effective coordination of people and resources in an organisation.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-07",
+    "title": "Principles of Security Management",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the principles of security management and discuss how they guide the planning, organisation, direction and control of security activities.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-08",
+    "title": "Types of Security Management",
+    "format": "Essay · 250–400 words",
+    "question": "Identify and explain the types of security management. Discuss the purpose and application of each type in an organisation.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-09",
+    "title": "Functions of Security Practices in Nigeria",
+    "format": "Essay · 250–400 words",
+    "question": "Examine the functions of security practices in Nigeria. Explain how these functions contribute to the protection of lives, property and public order.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-10",
+    "title": "Factors of Production",
+    "format": "Essay · 250–400 words",
+    "question": "Identify and explain the factors of production. Discuss how each factor contributes to the delivery and management of security services.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-11",
+    "title": "Leadership Styles in Management",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the major leadership styles in management. Explain the advantages and limitations of each style in a security organisation.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-12",
+    "title": "Insurance and Risk Management in Security Practices",
+    "format": "Essay · 250–400 words",
+    "question": "Explain the relationship between insurance and risk management in security practices. Discuss how risk identification, assessment, treatment and insurance can help manage potential losses.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-13",
+    "title": "Challenges of Security Practices and Management in Nigeria",
+    "format": "Essay · 250–400 words",
+    "question": "Examine the major challenges facing security practices and management in Nigeria. Explain how these challenges affect the effectiveness of security organisations.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-14",
+    "title": "Measures to Curb the Challenges of Security Practices and Management in Nigeria",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss practical measures for addressing the challenges of security practices and management in Nigeria. Explain the roles of government, security organisations, managers and the public.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-15",
+    "title": "History and Development of Security Practice in Nigeria",
+    "format": "Essay · 250–400 words",
+    "question": "Discuss the development of security practice in Nigeria and explain how the country's social, political and institutional context has influenced it.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-16",
+    "title": "Management Principles Applied to Security Organisations",
+    "format": "Essay · 250–400 words",
+    "question": "Explain how the principles of management can be applied to the administration of a security organisation. Use relevant examples to support your answer.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-17",
+    "title": "Applying the Principles of Security Management",
+    "format": "Essay · 250–400 words",
+    "question": "Using a practical security situation, show how the principles of security management can be applied to identify needs, organise resources, direct personnel and evaluate results.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-18",
+    "title": "Leadership and Decision-Making in Security Management",
+    "format": "Essay · 250–400 words",
+    "question": "Examine the relationship between leadership styles and decision-making in security management. Explain how a manager's leadership approach can affect staff performance and security outcomes.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-19",
+    "title": "Risk Management and Insurance in a Security Organisation",
+    "format": "Essay · 250–400 words",
+    "question": "Describe the stages involved in managing risk in a security organisation. Explain the role of insurance and discuss why insurance alone cannot replace preventive risk controls.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
+  },
+  {
+    "courseCode": "CSS 211/CSS 213",
+    "id": "CSS211-20",
+    "title": "Improving Security Practices and Management in Nigeria",
+    "format": "Essay · 250–400 words",
+    "question": "Develop an organised plan for improving security practices and management in Nigeria, drawing on the challenges and corrective measures identified in the course.",
+    "guide": "Base your answer on the CSS 211 course outline supplied by your lecturer. Define key terms, explain the relevant principles or processes, and use Nigerian security-management examples where appropriate. Do not assume a specific statutory provision or lecturer-specific classification unless it appears in your notes."
   }
 ];
 
