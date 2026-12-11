@@ -2016,246 +2016,6 @@
     "sourceNote": "Original scenario-based practice question based on investigative integrity and due-process principles; not an official FUOYE past question."
   },
   {
-    "id": "CSS211-001",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Meaning of security management",
-    "difficulty": "Easy",
-    "question": "Security management is best described as:",
-    "options": [
-      "The organised process of identifying risks and coordinating measures to protect people, assets and operations",
-      "The use of force in every disagreement",
-      "The prevention of all business activity",
-      "The replacement of public institutions by private guards"
-    ],
-    "answer": 0,
-    "explanation": "Security management involves identifying and assessing threats, selecting controls, coordinating resources and reviewing how well protective measures work.",
-    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-002",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Security objectives",
-    "difficulty": "Easy",
-    "question": "Which of the following is a fundamental objective of security practice?",
-    "options": [
-      "To create uncertainty",
-      "To protect people, information, property and critical operations from harm",
-      "To restrict every form of communication",
-      "To eliminate the need for emergency planning"
-    ],
-    "answer": 1,
-    "explanation": "Security practice aims to reduce harm and protect important people, assets, information and operations while supporting organisational objectives.",
-    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-003",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Risk assessment",
-    "difficulty": "Medium",
-    "question": "In security management, risk is commonly understood as a combination of:",
-    "options": [
-      "Threat, vulnerability and potential impact",
-      "Staff uniforms and office location only",
-      "Public opinion and advertising",
-      "Punishment and imprisonment"
-    ],
-    "answer": 0,
-    "explanation": "Risk assessment considers threats, vulnerabilities and the likelihood and consequences of harmful events. Different frameworks express the relationship in different ways.",
-    "sourceNote": "Original practice question based on general risk-management concepts; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-004",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Threat and vulnerability",
-    "difficulty": "Medium",
-    "question": "Which statement correctly distinguishes a threat from a vulnerability?",
-    "options": [
-      "A threat is a weakness; a vulnerability is a possible source of harm",
-      "A threat is a potential cause of harm; a vulnerability is a weakness that may be exploited",
-      "Both terms mean exactly the same thing",
-      "A vulnerability is always a completed crime"
-    ],
-    "answer": 1,
-    "explanation": "A threat is something capable of causing harm, while a vulnerability is a weakness that could allow the threat to succeed.",
-    "sourceNote": "Original introductory practice question; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-005",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Security policy",
-    "difficulty": "Easy",
-    "question": "What is the main purpose of an organisational security policy?",
-    "options": [
-      "To provide clear rules, responsibilities and standards for managing security",
-      "To replace all staff training",
-      "To guarantee that incidents can never happen",
-      "To give every employee unrestricted access"
-    ],
-    "answer": 0,
-    "explanation": "A security policy communicates the organisation's security expectations, responsibilities and broad requirements. Procedures translate policy into practical steps.",
-    "sourceNote": "Original practice question based on security governance; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-006",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Physical security",
-    "difficulty": "Easy",
-    "question": "Which measure is an example of physical access control?",
-    "options": [
-      "Encrypting an email attachment",
-      "Using identification cards and controlled entry points",
-      "Publishing an organisation's passwords",
-      "Deleting incident reports"
-    ],
-    "answer": 1,
-    "explanation": "Physical access controls such as badges, locks, visitor logs and staffed checkpoints help restrict entry to authorised people.",
-    "sourceNote": "Original practice question based on physical security principles; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-007",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Layered security",
-    "difficulty": "Medium",
-    "question": "The principle of defence in depth means:",
-    "options": [
-      "Depending on one security measure alone",
-      "Using multiple complementary security controls so that failure of one does not defeat the whole system",
-      "Removing all perimeter controls",
-      "Responding only after a major incident"
-    ],
-    "answer": 1,
-    "explanation": "Defence in depth uses layers of preventive, detective and response controls to reduce reliance on any single safeguard.",
-    "sourceNote": "Original practice question based on general security-management concepts; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-008",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Personnel security",
-    "difficulty": "Medium",
-    "question": "Which practice best supports personnel security during recruitment?",
-    "options": [
-      "Skipping identity and reference checks for every role",
-      "Conducting proportionate, lawful background and reference checks relevant to the position",
-      "Sharing applicants' private data publicly",
-      "Assuming a personal recommendation guarantees trustworthiness"
-    ],
-    "answer": 1,
-    "explanation": "Appropriate screening helps assess role-related risks. Checks should be lawful, proportionate, relevant and respectful of privacy and non-discrimination requirements.",
-    "sourceNote": "Original practice question based on personnel-security principles; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-009",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Incident reporting",
-    "difficulty": "Easy",
-    "question": "An employee notices an unsecured door to a restricted records room. What should the employee do?",
-    "options": [
-      "Ignore it because no loss has been confirmed",
-      "Secure the area where safe and promptly report the weakness through the established channel",
-      "Post the access details on social media",
-      "Allow unauthorised visitors to enter"
-    ],
-    "answer": 1,
-    "explanation": "Prompt reporting allows the organisation to address vulnerabilities before they are exploited and to document corrective action.",
-    "sourceNote": "Original scenario-based practice question; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-010",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Emergency preparedness",
-    "difficulty": "Medium",
-    "question": "What is the purpose of an emergency response plan?",
-    "options": [
-      "To assign roles and actions for responding to emergencies and limiting harm",
-      "To ensure nobody needs emergency training",
-      "To replace all routine risk assessments",
-      "To delay communication until an incident ends"
-    ],
-    "answer": 0,
-    "explanation": "An emergency plan clarifies responsibilities, communication, evacuation or shelter procedures, resource use and coordination during an incident.",
-    "sourceNote": "Original practice question based on emergency-management principles; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-011",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Business continuity",
-    "difficulty": "Medium",
-    "question": "Business continuity planning primarily seeks to:",
-    "options": [
-      "Keep or restore essential services during and after disruptive events",
-      "Prevent organisations from reviewing their operations",
-      "Focus only on staff discipline",
-      "Guarantee that disruptions are impossible"
-    ],
-    "answer": 0,
-    "explanation": "Business continuity planning identifies critical activities and arrangements to maintain or restore them when disruptions occur.",
-    "sourceNote": "Original practice question based on business-continuity concepts; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-012",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Security supervision",
-    "difficulty": "Medium",
-    "question": "A security supervisor discovers that guards routinely leave their posts without relief. What is the best management response?",
-    "options": [
-      "Ignore the practice if no incident has occurred",
-      "Investigate the cause, reinforce post orders and supervision, and arrange reliable relief coverage",
-      "Punish visitors for the staffing gap",
-      "Remove all duty records"
-    ],
-    "answer": 1,
-    "explanation": "Effective supervision addresses operational weaknesses through clear instructions, monitoring, staffing arrangements, documentation and fair accountability.",
-    "sourceNote": "Original scenario-based practice question; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-013",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Information security",
-    "difficulty": "Easy",
-    "question": "Which practice best protects confidential organisational information?",
-    "options": [
-      "Sharing passwords among colleagues",
-      "Applying access controls, strong authentication and staff awareness",
-      "Leaving sensitive files open on public computers",
-      "Sending confidential records to unknown recipients"
-    ],
-    "answer": 1,
-    "explanation": "Information security relies on appropriate access restrictions, authentication, secure handling, awareness and other controls suited to the information's sensitivity.",
-    "sourceNote": "Original practice question based on information-security principles; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-014",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Security audit and evaluation",
-    "difficulty": "Medium",
-    "question": "Why should an organisation periodically evaluate its security measures?",
-    "options": [
-      "To confirm whether controls work and identify areas requiring improvement",
-      "To avoid learning from incidents",
-      "To ensure policies never change",
-      "To replace all operational supervision"
-    ],
-    "answer": 0,
-    "explanation": "Evaluation, audits, exercises and incident reviews help determine whether controls remain effective as threats, technology and organisational needs change.",
-    "sourceNote": "Original practice question based on security evaluation; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS211-015",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Ethics and use of authority",
-    "difficulty": "Challenging",
-    "question": "A security officer is asked by a manager to search an employee's personal belongings without a clear lawful or policy basis. What is the most responsible response?",
-    "options": [
-      "Proceed immediately because every manager's request is automatically lawful",
-      "Check the applicable law and policy, establish proper authority and respect the person's rights",
-      "Threaten the employee until consent is given",
-      "Publish the employee's private details"
-    ],
-    "answer": 1,
-    "explanation": "Security personnel must act within lawful authority and organisational procedures, use proportionate measures and respect privacy and dignity. A manager's instruction does not automatically make an action lawful.",
-    "sourceNote": "Original scenario-based practice question based on professional ethics and rights; not an official FUOYE past question."
-  },
-  {
     "id": "CSS213-001",
     "courseCode": "CSS 213",
     "topic": "Meaning of national security",
@@ -4433,70 +4193,6 @@
     "sourceNote": "The EFCC describes advance-fee fraud as popularly known as 419. This is an introductory label question, not legal advice."
   },
   {
-    "id": "CSS211-016",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Security assessment",
-    "difficulty": "Easy",
-    "question": "What is the primary purpose of a security survey in an organisation?",
-    "options": [
-      "To identify risks, vulnerabilities and security weaknesses",
-      "To determine employees' salaries",
-      "To count uniforms",
-      "To replace all staff training"
-    ],
-    "answer": 0,
-    "explanation": "A security survey examines an organisation's premises, procedures and operations to identify vulnerabilities and recommend proportionate protective measures.",
-    "sourceNote": "Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS211-017",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Security patrol supervision",
-    "difficulty": "Easy",
-    "question": "What is the main purpose of a guard-tour system?",
-    "options": [
-      "To help verify that assigned patrol points are visited as required",
-      "To allow guards to leave their posts without notice",
-      "To replace emergency procedures",
-      "To record visitors' personal opinions"
-    ],
-    "answer": 0,
-    "explanation": "A guard-tour system records or verifies patrol activity and helps supervisors monitor whether required patrol points are checked.",
-    "sourceNote": "Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS211-018",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Key control",
-    "difficulty": "Easy",
-    "question": "A properly managed key-control system primarily helps prevent:",
-    "options": [
-      "Unauthorised access and uncontrolled key duplication",
-      "Routine cleaning",
-      "Scheduled staff training",
-      "The use of visitor registers"
-    ],
-    "answer": 0,
-    "explanation": "Key control tracks who holds keys, restricts access and reduces the risk of unauthorised duplication or use.",
-    "sourceNote": "Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS211-019",
-    "courseCode": "CSS 211/CSS 213",
-    "topic": "Visitor management",
-    "difficulty": "Easy",
-    "question": "Which procedure is a basic part of visitor management at a restricted facility?",
-    "options": [
-      "Recording visitors and arranging escorts where required",
-      "Allowing every visitor to enter without checks",
-      "Keeping no entry records",
-      "Giving visitors unrestricted access to all rooms"
-    ],
-    "answer": 0,
-    "explanation": "Visitor management commonly includes registration, identity or authorisation checks, access limits and escorting visitors in restricted areas where necessary.",
-    "sourceNote": "Original practice question; not an official past question."
-  },
-  {
     "id": "CSS219-016",
     "courseCode": "CSS 219",
     "topic": "Security intelligence agencies",
@@ -5391,5 +5087,325 @@
     "answer": 0,
     "explanation": "The handout describes real evidence as evidence derived from the court's inspection of physical objects or entities, such as a material object produced for examination.",
     "sourceNote": "CSS 201 handout, page 19. Original practice question based on the supplied lecture note."
+  },
+  {
+    "id": "CSS211-001",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "History of security practice",
+    "difficulty": "Easy",
+    "question": "Which statement best describes the historical development of security practice?",
+    "options": [
+      "It has developed from informal community protection into more organised public and private security arrangements",
+      "It began only with the invention of computers",
+      "It has always been limited to military warfare",
+      "It replaced all forms of community responsibility"
+    ],
+    "answer": 0,
+    "explanation": "Security practice has evolved with changing social organisation, threats, institutions and technology. The lecturer's account of specific historical periods should guide detailed dates and examples.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-002",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "History of management practices in Nigeria",
+    "difficulty": "Medium",
+    "question": "When discussing the history of management practices in Nigeria, which approach is most appropriate?",
+    "options": [
+      "Treat management as a practice shaped by indigenous institutions as well as colonial and post-independence developments",
+      "Assume management began in Nigeria only after independence",
+      "Exclude traditional community organisation from the discussion",
+      "Treat management as identical to military command"
+    ],
+    "answer": 0,
+    "explanation": "A historical account should consider the development of indigenous forms of organisation alongside later administrative and organisational influences.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-003",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Concept of security",
+    "difficulty": "Easy",
+    "question": "In the broadest sense, security is concerned with:",
+    "options": [
+      "Protection from threats and conditions that undermine safety, stability or important interests",
+      "Punishing every disagreement",
+      "Preventing all social change",
+      "The use of force without limits"
+    ],
+    "answer": 0,
+    "explanation": "Security concerns protection against threats and the preservation of safety and important interests.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-004",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Concept of practice",
+    "difficulty": "Easy",
+    "question": "In the course title, the word 'practice' most directly refers to:",
+    "options": [
+      "The application of knowledge, principles and procedures in real situations",
+      "A theory that is never applied",
+      "A list of punishments only",
+      "An activity without purpose or standards"
+    ],
+    "answer": 0,
+    "explanation": "Practice is the doing or application of knowledge, principles and procedures.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-005",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Security practice",
+    "difficulty": "Medium",
+    "question": "Which option best illustrates security practice?",
+    "options": [
+      "Applying established procedures to prevent, detect and respond to threats",
+      "Discussing security without taking any action",
+      "Leaving identified risks unattended",
+      "Replacing planning with guesswork"
+    ],
+    "answer": 0,
+    "explanation": "Security practice is the practical application of measures and procedures intended to protect people, property, information and operations.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-006",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Security management",
+    "difficulty": "Medium",
+    "question": "Security management is best understood as:",
+    "options": [
+      "Planning, organising, directing and controlling resources and measures for security objectives",
+      "The purchase of equipment without assessment",
+      "The punishment of staff without investigation",
+      "A process concerned only with physical barriers"
+    ],
+    "answer": 0,
+    "explanation": "Security management coordinates people, resources and processes to achieve security objectives.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-007",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Principles of management",
+    "difficulty": "Easy",
+    "question": "Which of the following is commonly recognised as a basic management function?",
+    "options": [
+      "Planning",
+      "Rumour spreading",
+      "Arbitrary decision-making",
+      "Avoiding responsibility"
+    ],
+    "answer": 0,
+    "explanation": "Planning is a core management function, alongside organising, staffing, directing or leading, coordinating and controlling in common management frameworks.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-008",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Principles of security management",
+    "difficulty": "Medium",
+    "question": "Why is risk assessment important in security management?",
+    "options": [
+      "It helps identify and prioritise threats and vulnerabilities before selecting controls",
+      "It guarantees that no incident can ever occur",
+      "It removes the need for supervision",
+      "It is used only after an organisation closes"
+    ],
+    "answer": 0,
+    "explanation": "Risk assessment helps managers understand exposure and choose proportionate preventive, protective and response measures.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-009",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Types of security management",
+    "difficulty": "Medium",
+    "question": "Which example best represents personnel security management?",
+    "options": [
+      "Managing the selection, training, conduct and supervision of security personnel",
+      "Maintaining only the organisation's accounts",
+      "Designing a public relations slogan",
+      "Managing agricultural production"
+    ],
+    "answer": 0,
+    "explanation": "Personnel security management concerns the people responsible for security, including their selection, training, deployment, supervision and accountability.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-010",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Functions of security practices in Nigeria",
+    "difficulty": "Medium",
+    "question": "Which is an important function of security practices in Nigeria?",
+    "options": [
+      "Helping protect lives and property and supporting public order within the law",
+      "Replacing the courts and legislature",
+      "Granting security personnel unlimited authority",
+      "Preventing citizens from exercising lawful rights"
+    ],
+    "answer": 0,
+    "explanation": "Security practices support the protection of lives and property and public safety, subject to constitutional and legal limits.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-011",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Factors of production",
+    "difficulty": "Easy",
+    "question": "Which list contains the traditional factors of production?",
+    "options": [
+      "Land, labour, capital and entrepreneurship",
+      "Security, punishment, arrest and trial",
+      "Planning, directing, auditing and reporting",
+      "Police, courts, prisons and legislation"
+    ],
+    "answer": 0,
+    "explanation": "The traditional factors of production are land, labour, capital and entrepreneurship (or enterprise).",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-012",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Factors of production in security management",
+    "difficulty": "Medium",
+    "question": "In a security organisation, trained guards and supervisors are best classified under which factor of production?",
+    "options": [
+      "Labour",
+      "Land",
+      "Capital",
+      "Entrepreneurship"
+    ],
+    "answer": 0,
+    "explanation": "People who contribute physical or intellectual effort to an organisation's activities are part of labour.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-013",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Leadership styles",
+    "difficulty": "Easy",
+    "question": "A leader who makes decisions with substantial input from team members is using which style?",
+    "options": [
+      "Democratic or participative leadership",
+      "Autocratic leadership",
+      "Laissez-faire leadership",
+      "Coercive leadership"
+    ],
+    "answer": 0,
+    "explanation": "Democratic or participative leadership involves consultation and participation in decision-making.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-014",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Leadership styles in security management",
+    "difficulty": "Medium",
+    "question": "During an urgent security emergency requiring an immediate coordinated response, which leadership approach may be most appropriate for the immediate situation?",
+    "options": [
+      "A more directive approach, while remaining lawful and accountable",
+      "No leadership or coordination",
+      "Allowing each person to act without communication",
+      "Postponing every decision until the emergency ends"
+    ],
+    "answer": 0,
+    "explanation": "An urgent situation may require clear, directive decisions; the approach should remain proportionate, lawful and accountable. Effective leaders adapt to circumstances.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-015",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Insurance in security practice",
+    "difficulty": "Easy",
+    "question": "What is the primary purpose of insurance in managing organisational risks?",
+    "options": [
+      "To transfer specified financial risks to an insurer in return for a premium, subject to policy terms",
+      "To prevent every accident from happening",
+      "To remove the need for security procedures",
+      "To guarantee compensation for every type of loss"
+    ],
+    "answer": 0,
+    "explanation": "Insurance can transfer specified financial consequences of covered risks, but coverage, exclusions and conditions depend on the policy.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-016",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Risk management",
+    "difficulty": "Medium",
+    "question": "Which sequence best represents a basic risk-management process?",
+    "options": [
+      "Identify risks, analyse and evaluate them, treat them, then monitor and review",
+      "Ignore risks, wait for incidents and assign blame",
+      "Purchase insurance before identifying any exposure",
+      "Transfer every responsibility to security guards"
+    ],
+    "answer": 0,
+    "explanation": "Risk management involves identification, analysis, evaluation, treatment and ongoing monitoring and review.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-017",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Challenges of security practices in Nigeria",
+    "difficulty": "Medium",
+    "question": "Which factor can create a challenge for effective security practice and management in Nigeria?",
+    "options": [
+      "Inadequate resources, weak coordination and limited training",
+      "Clear accountability and effective inter-agency cooperation",
+      "Reliable intelligence sharing and adequate equipment",
+      "Consistent professional development"
+    ],
+    "answer": 0,
+    "explanation": "Resource constraints, coordination problems and training gaps can undermine security effectiveness. The course notes should determine the specific challenges emphasised by the lecturer.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-018",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Measures to curb security management challenges",
+    "difficulty": "Medium",
+    "question": "Which measure is most likely to improve security practice and management?",
+    "options": [
+      "Strengthening training, accountability, coordination and adequate resourcing",
+      "Avoiding evaluation of security operations",
+      "Discouraging cooperation among relevant agencies",
+      "Removing professional standards"
+    ],
+    "answer": 0,
+    "explanation": "Training, accountability, coordination, adequate resources and regular evaluation can strengthen security practice.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-019",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Insurance and risk management",
+    "difficulty": "Challenging",
+    "question": "An organisation identifies a fire risk, installs alarms and trains staff, then purchases fire insurance. What does this combination demonstrate?",
+    "options": [
+      "Risk reduction and risk transfer used together",
+      "The elimination of all risk",
+      "A decision to ignore the risk",
+      "The replacement of emergency planning by insurance"
+    ],
+    "answer": 0,
+    "explanation": "Alarms and training reduce or mitigate risk, while insurance may transfer specified financial losses. Insurance does not replace prevention or preparedness.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS211-020",
+    "courseCode": "CSS 211/CSS 213",
+    "topic": "Integrated security management",
+    "difficulty": "Challenging",
+    "question": "A security manager reviews staffing, equipment, operating procedures, insurance cover and emergency arrangements. Which course idea does this best demonstrate?",
+    "options": [
+      "The integrated application of security practice and management principles",
+      "The separation of security from management",
+      "The use of insurance as the only security measure",
+      "The treatment of security as solely a policing function"
+    ],
+    "answer": 0,
+    "explanation": "Effective security management integrates people, resources, procedures, risk controls and contingency arrangements rather than relying on a single measure.",
+    "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
   }
 ]
