@@ -432,198 +432,6 @@
     "sourceNote": "Based on the supplied CSS 221 Conflict Perspective of Crime assignment. Original practice question; not an official past question."
   },
   {
-    "id": "CSS223-001",
-    "courseCode": "CSS 223",
-    "topic": "Meaning of security",
-    "difficulty": "Easy",
-    "question": "In the supplied CSS 223 notes, security is described most broadly as a condition in which people can:",
-    "options": [
-      "Enjoy freedom, peace, safety, rights and access to basic necessities",
-      "Avoid all participation in governance",
-      "Depend only on private guards",
-      "Live without any laws"
-    ],
-    "answer": 0,
-    "explanation": "The course notes define security holistically, including safety, participation, fundamental rights, resources and basic necessities.",
-    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS223-002",
-    "courseCode": "CSS 223",
-    "topic": "Public security",
-    "difficulty": "Easy",
-    "question": "Which feature distinguishes public security agencies in the course notes?",
-    "options": [
-      "They are funded only by individual clients",
-      "They are government-funded and have law-enforcement authority, including arrest powers",
-      "They protect only one private building",
-      "They have no public jurisdiction"
-    ],
-    "answer": 1,
-    "explanation": "Public security agencies serve the general public and exercise legal powers under the constitution and law.",
-    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS223-003",
-    "courseCode": "CSS 223",
-    "topic": "Private security",
-    "difficulty": "Easy",
-    "question": "Private security agencies are generally:",
-    "options": [
-      "Government courts",
-      "Fee-for-service providers focused on clients and specific property or persons",
-      "Agencies with the same broad powers as police",
-      "Responsible for making criminal laws"
-    ],
-    "answer": 1,
-    "explanation": "Private security is client-focused and generally lacks the public arrest powers of state law-enforcement agencies.",
-    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS223-004",
-    "courseCode": "CSS 223",
-    "topic": "Democracy",
-    "difficulty": "Easy",
-    "question": "Democracy is described in the notes as a system in which ultimate political power rests with:",
-    "options": [
-      "The military alone",
-      "A hereditary monarch",
-      "The people",
-      "Private companies"
-    ],
-    "answer": 2,
-    "explanation": "Democracy places ultimate sovereignty in the people, commonly exercised through elections and other participatory procedures.",
-    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS223-005",
-    "courseCode": "CSS 223",
-    "topic": "Good governance",
-    "difficulty": "Medium",
-    "question": "Which combination is identified in the notes as components of good governance?",
-    "options": [
-      "Good leadership, accountability and transparency",
-      "Secrecy, arbitrary power and patronage",
-      "Military command, censorship and detention",
-      "Wealth, status and inheritance"
-    ],
-    "answer": 0,
-    "explanation": "The lecture notes identify good leadership, accountability and transparency as central components.",
-    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS223-006",
-    "courseCode": "CSS 223",
-    "topic": "Accountability",
-    "difficulty": "Medium",
-    "question": "A government demonstrates accountability in a democratic system when it:",
-    "options": [
-      "Refuses to accept election results",
-      "Gives account to the people and accepts a lawful transfer of power after losing an election",
-      "Prevents criticism",
-      "Keeps public spending secret"
-    ],
-    "answer": 1,
-    "explanation": "Accountability includes responsiveness to citizens and willingness to transfer power after losing a free and fair election.",
-    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS223-007",
-    "courseCode": "CSS 223",
-    "topic": "Transparency",
-    "difficulty": "Medium",
-    "question": "Which practice best illustrates transparency in public projects?",
-    "options": [
-      "Secretly changing project costs",
-      "Awarding contracts without competition",
-      "Open tendering and clearly specified project costs",
-      "Withholding all project information"
-    ],
-    "answer": 2,
-    "explanation": "Transparency requires open, verifiable government processes, including competitive tendering and clear project costs.",
-    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS223-008",
-    "courseCode": "CSS 223",
-    "topic": "Rule of law",
-    "difficulty": "Medium",
-    "question": "The supremacy of law means that:",
-    "options": [
-      "Government officials are above the law",
-      "Law, rather than arbitrary personal power, governs public action",
-      "Only ordinary citizens are subject to law",
-      "A future law can automatically criminalise past lawful conduct"
-    ],
-    "answer": 1,
-    "explanation": "The rule of law requires public action to have a legal basis and rejects arbitrary power.",
-    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS223-009",
-    "courseCode": "CSS 223",
-    "topic": "Equality before law",
-    "difficulty": "Medium",
-    "question": "The principle of equality before the law means:",
-    "options": [
-      "A person's rank should determine the court used",
-      "Public officials cannot be prosecuted",
-      "People should receive equal treatment under the law regardless of status",
-      "Only elected officials have legal rights"
-    ],
-    "answer": 2,
-    "explanation": "No person should receive preferential treatment before the law because of rank or status.",
-    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS223-010",
-    "courseCode": "CSS 223",
-    "topic": "Fair hearing",
-    "difficulty": "Medium",
-    "question": "Which constitutional provision is identified in the notes as protecting fair hearing in Nigeria?",
-    "options": [
-      "Section 36(1) of the 1999 Constitution",
-      "Section 1(1) of the Criminal Code",
-      "Section 12 of the Evidence Act",
-      "Section 45 of the Police Act"
-    ],
-    "answer": 0,
-    "explanation": "The notes refer to Section 36(1), which protects fair hearing in the determination of civil rights and obligations.",
-    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS223-011",
-    "courseCode": "CSS 223",
-    "topic": "Judicial independence",
-    "difficulty": "Medium",
-    "question": "Which action would undermine judicial independence?",
-    "options": [
-      "Judges deciding cases impartially",
-      "The executive attempting to dictate how courts decide cases",
-      "Courts reviewing legality of government action",
-      "Judges resisting improper rewards"
-    ],
-    "answer": 1,
-    "explanation": "Interference by the executive or legislature with judicial decision-making threatens independence and impartiality.",
-    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS223-012",
-    "courseCode": "CSS 223",
-    "topic": "Security sector governance",
-    "difficulty": "Medium",
-    "question": "Security Sector Governance (SSG) mainly concerns:",
-    "options": [
-      "Ongoing mechanisms for oversight, management and accountability of security institutions",
-      "Only purchasing weapons",
-      "Replacing all civilian authorities with military commanders",
-      "Managing private businesses alone"
-    ],
-    "answer": 0,
-    "explanation": "The notes describe SSG as the continuing processes through which legitimate institutions oversee and hold security agencies accountable.",
-    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official past question."
-  },
-  {
     "id": "CSS207-004",
     "courseCode": "CSS 207",
     "topic": "Social norms and deviance",
@@ -1534,246 +1342,6 @@
     "answer": 1,
     "explanation": "Integrity requires truthful records and appropriate reporting of misconduct. Falsifying official records can obstruct accountability and damage the administration of justice.",
     "sourceNote": "Original scenario-based practice question on police integrity; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-001",
-    "courseCode": "CSS 205",
-    "topic": "Meaning of police-community relations",
-    "difficulty": "Easy",
-    "question": "Police-community relations primarily refers to:",
-    "options": [
-      "The relationship and interaction between police institutions and the communities they serve",
-      "The relationship between police officers and foreign armies only",
-      "The process of selecting judges",
-      "The internal promotion system of the police alone"
-    ],
-    "answer": 0,
-    "explanation": "Police-community relations concerns the quality of interaction, cooperation, communication and mutual expectations between police and members of the public.",
-    "sourceNote": "Original introductory practice question based on general policing concepts; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-002",
-    "courseCode": "CSS 205",
-    "topic": "Community policing",
-    "difficulty": "Easy",
-    "question": "Which statement best describes community policing?",
-    "options": [
-      "A strategy based only on increasing arrests",
-      "A partnership approach in which police and communities work together to identify and solve safety problems",
-      "A system that transfers all police powers to neighbourhood groups",
-      "A policy of avoiding communication with residents"
-    ],
-    "answer": 1,
-    "explanation": "Community policing emphasises partnerships, public participation, problem-solving and proactive responses to local safety concerns. It does not replace lawful police authority.",
-    "sourceNote": "Original introductory practice question based on general community-policing concepts; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-003",
-    "courseCode": "CSS 205",
-    "topic": "Public trust",
-    "difficulty": "Medium",
-    "question": "A community is more likely to cooperate with police when officers consistently demonstrate:",
-    "options": [
-      "Arbitrary treatment and secrecy",
-      "Fairness, integrity, respect and accountability",
-      "Favouritism towards influential residents",
-      "Indifference to complaints"
-    ],
-    "answer": 1,
-    "explanation": "Trust grows when people believe police exercise authority fairly, respectfully and transparently, and that misconduct is addressed.",
-    "sourceNote": "Original practice question based on procedural justice and police legitimacy concepts; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-004",
-    "courseCode": "CSS 205",
-    "topic": "Procedural justice",
-    "difficulty": "Medium",
-    "question": "Which example best illustrates procedural justice during a police encounter?",
-    "options": [
-      "An officer listens to a person's explanation, behaves respectfully and explains the reason for an action",
-      "An officer makes a decision based on the person's wealth",
-      "An officer refuses to explain any decision in every circumstance",
-      "An officer uses threats to obtain agreement"
-    ],
-    "answer": 0,
-    "explanation": "Procedural justice concerns the fairness of the process: giving people a voice, treating them with dignity, acting neutrally and demonstrating trustworthy motives.",
-    "sourceNote": "Original practice question based on procedural justice concepts; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-005",
-    "courseCode": "CSS 205",
-    "topic": "Community participation",
-    "difficulty": "Easy",
-    "question": "Which activity is a practical example of community participation in local crime prevention?",
-    "options": [
-      "Residents and police jointly identify unsafe locations and discuss lawful preventive measures",
-      "Residents are told never to report suspicious activity",
-      "Community members are encouraged to punish suspects themselves",
-      "Police exclude local organisations from all safety discussions"
-    ],
-    "answer": 0,
-    "explanation": "Community participation can include neighbourhood meetings, safety forums, reporting channels and joint problem-solving. Enforcement and punishment remain subject to law.",
-    "sourceNote": "Original practice question based on general community safety principles; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-006",
-    "courseCode": "CSS 205",
-    "topic": "Police-public communication",
-    "difficulty": "Easy",
-    "question": "Why is effective communication important in police-community relations?",
-    "options": [
-      "It prevents every crime automatically",
-      "It helps clarify concerns, reduce misunderstandings, build confidence and support cooperation",
-      "It removes the need for police accountability",
-      "It allows officers to disclose confidential case information freely"
-    ],
-    "answer": 1,
-    "explanation": "Clear, respectful and timely communication can improve understanding, encourage reporting and reduce tensions. Confidential information must still be protected.",
-    "sourceNote": "Original introductory practice question based on general policing concepts; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-007",
-    "courseCode": "CSS 205",
-    "topic": "Conflict resolution",
-    "difficulty": "Medium",
-    "question": "Two neighbouring groups disagree over the use of a shared market space. Which police approach best supports constructive relations?",
-    "options": [
-      "Take sides without hearing either group",
-      "Facilitate calm communication, help prevent violence and refer non-criminal disputes to appropriate resolution channels",
-      "Encourage each group to confront the other",
-      "Arrest all members of both groups without assessing any offence"
-    ],
-    "answer": 1,
-    "explanation": "Police can help maintain safety, communicate impartially and prevent violence. Where a matter is a civil or community dispute, appropriate mediation or other lawful dispute-resolution mechanisms may be more suitable than criminal enforcement.",
-    "sourceNote": "Original scenario-based practice question based on conflict management and community policing; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-008",
-    "courseCode": "CSS 205",
-    "topic": "Vulnerable groups",
-    "difficulty": "Medium",
-    "question": "When engaging with children, older persons or people with disabilities, police officers should:",
-    "options": [
-      "Use the same communication method regardless of individual needs",
-      "Make reasonable communication adjustments, show respect and apply relevant legal safeguards",
-      "Assume they cannot provide useful information",
-      "Disclose their personal details publicly"
-    ],
-    "answer": 1,
-    "explanation": "Inclusive policing requires respectful treatment and appropriate communication adjustments. Officers should observe applicable protections and avoid discriminatory assumptions.",
-    "sourceNote": "Original practice question based on general human-rights and inclusive-policing principles; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-009",
-    "courseCode": "CSS 205",
-    "topic": "Police accountability",
-    "difficulty": "Medium",
-    "question": "A resident alleges that an officer demanded money to perform an official duty. Which response best supports accountability?",
-    "options": [
-      "Record and refer the complaint through appropriate official channels for impartial assessment",
-      "Tell the resident that complaints against police are never accepted",
-      "Ask the officer accused to destroy any records",
-      "Publish the resident's private information online"
-    ],
-    "answer": 0,
-    "explanation": "Accessible complaint mechanisms and impartial investigation help address misconduct, protect the public and strengthen institutional legitimacy.",
-    "sourceNote": "Original practice question based on police accountability principles; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-010",
-    "courseCode": "CSS 205",
-    "topic": "Problem-oriented policing",
-    "difficulty": "Medium",
-    "question": "A neighbourhood experiences repeated thefts around a poorly lit transport stop. Which response best reflects problem-oriented policing?",
-    "options": [
-      "Make arrests without examining the recurring conditions",
-      "Analyse the pattern and underlying conditions, work with relevant partners and assess whether interventions reduce the problem",
-      "Ignore the location after one patrol",
-      "Blame all residents who live nearby"
-    ],
-    "answer": 1,
-    "explanation": "Problem-oriented policing identifies recurring problems, analyses their causes, develops tailored responses and evaluates results. Environmental improvements may complement lawful enforcement.",
-    "sourceNote": "Original practice question based on problem-oriented policing concepts; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-011",
-    "courseCode": "CSS 205",
-    "topic": "Fear of crime",
-    "difficulty": "Medium",
-    "question": "Residents report feeling unsafe in a public park even though recorded offences there are low. What should police and local partners recognise?",
-    "options": [
-      "Fear of crime is irrelevant and should never be discussed",
-      "Perceptions of safety matter and should be explored alongside reliable crime data",
-      "Low recorded crime proves that residents are lying",
-      "The only response is to close the park permanently"
-    ],
-    "answer": 1,
-    "explanation": "Perceptions of safety can affect public use of spaces and willingness to cooperate. Authorities should listen to residents, examine environmental concerns and interpret recorded data carefully.",
-    "sourceNote": "Original practice question based on community safety concepts; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-012",
-    "courseCode": "CSS 205",
-    "topic": "Cultural sensitivity",
-    "difficulty": "Medium",
-    "question": "An officer working in a culturally diverse community is unsure how a local custom affects a public gathering. What is the most appropriate approach?",
-    "options": [
-      "Make assumptions about every person in the community",
-      "Seek accurate information, communicate respectfully and apply the law impartially",
-      "Ignore the community's explanation",
-      "Enforce personal preferences as if they were law"
-    ],
-    "answer": 1,
-    "explanation": "Cultural awareness helps officers understand community context and communicate effectively. It does not permit discrimination or override the law.",
-    "sourceNote": "Original practice question based on cultural competence and impartial policing; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-013",
-    "courseCode": "CSS 205",
-    "topic": "Media and police relations",
-    "difficulty": "Challenging",
-    "question": "A journalist asks police to confirm an unverified rumour that a named person committed a serious offence. What is the most responsible response?",
-    "options": [
-      "Confirm the rumour to satisfy public curiosity",
-      "Avoid presenting unverified allegations as fact and provide only accurate information authorised for release",
-      "Publish confidential witness statements",
-      "Declare the person guilty before trial"
-    ],
-    "answer": 1,
-    "explanation": "Police communication should be accurate, responsible and consistent with the presumption of innocence, privacy and investigative requirements. Unverified allegations should not be presented as established facts.",
-    "sourceNote": "Original practice question based on responsible public communication and fair-trial principles; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-014",
-    "courseCode": "CSS 205",
-    "topic": "Measuring police-community relations",
-    "difficulty": "Challenging",
-    "question": "Which combination would provide the most useful picture of police-community relations in a local area?",
-    "options": [
-      "Arrest totals alone",
-      "Community surveys, complaint patterns, response quality, public participation and relevant crime data",
-      "The number of police vehicles only",
-      "The personal opinions of one officer"
-    ],
-    "answer": 1,
-    "explanation": "No single indicator captures the quality of police-community relations. A balanced assessment uses quantitative and qualitative evidence, including trust, accessibility, fairness, complaints and safety outcomes.",
-    "sourceNote": "Original practice question based on evaluation of policing and community safety; not an official FUOYE past question."
-  },
-  {
-    "id": "CSS205-015",
-    "courseCode": "CSS 205",
-    "topic": "Partnership and boundaries",
-    "difficulty": "Challenging",
-    "question": "A neighbourhood association offers to help police identify a suspected offender and proposes physically detaining anyone it considers suspicious. What should police emphasise?",
-    "options": [
-      "Community partnership means residents may exercise unrestricted arrest and punishment powers",
-      "Residents can support lawful information-sharing and prevention, but coercive action must remain within legal authority and safeguards",
-      "Police should accept every accusation without verification",
-      "Community groups should replace the courts"
-    ],
-    "answer": 1,
-    "explanation": "Community partnership is valuable, but it does not authorise vigilantism or arbitrary detention. Information should be assessed and any intervention must comply with applicable law and rights protections.",
-    "sourceNote": "Original scenario-based practice question based on community policing and rule-of-law principles; not an official FUOYE past question."
   },
   {
     "id": "CSS209-001",
@@ -4017,54 +3585,6 @@
     "sourceNote": "Original introductory practice question; not an official past question."
   },
   {
-    "id": "CSS223-013",
-    "courseCode": "CSS 223",
-    "topic": "Democratic oversight",
-    "difficulty": "Medium",
-    "question": "Why is legislative oversight of the security sector important in a democracy?",
-    "options": [
-      "It supports accountability and scrutiny of security institutions",
-      "It removes all executive responsibility",
-      "It places security agencies above the law",
-      "It prevents public institutions from keeping records"
-    ],
-    "answer": 0,
-    "explanation": "Legislative oversight helps ensure that security institutions use public authority and resources lawfully and responsibly.",
-    "sourceNote": "Original introductory practice question; not an official past question."
-  },
-  {
-    "id": "CSS223-014",
-    "courseCode": "CSS 223",
-    "topic": "Transparency and accountability",
-    "difficulty": "Medium",
-    "question": "What does accountability in security-sector governance require?",
-    "options": [
-      "Institutions and officials must explain and answer for their actions",
-      "Security agencies may act without legal limits",
-      "Public funds need no monitoring",
-      "Complaints should never be investigated"
-    ],
-    "answer": 0,
-    "explanation": "Accountability means that public institutions and officials are answerable for decisions and conduct, with mechanisms for review and remedy.",
-    "sourceNote": "Original introductory practice question; not an official past question."
-  },
-  {
-    "id": "CSS223-015",
-    "courseCode": "CSS 223",
-    "topic": "Civil society participation",
-    "difficulty": "Medium",
-    "question": "How can civil society contribute to democratic security-sector governance?",
-    "options": [
-      "By monitoring policy, raising concerns and contributing public perspectives",
-      "By replacing all constitutional institutions",
-      "By issuing operational commands to the armed forces",
-      "By preventing public discussion of security policy"
-    ],
-    "answer": 0,
-    "explanation": "Civil society organisations can contribute through research, advocacy, public consultation and monitoring, while respecting lawful institutional roles.",
-    "sourceNote": "Original introductory practice question; not an official past question."
-  },
-  {
     "id": "CSS201-031",
     "courseCode": "CSS 201",
     "topic": "Unsworn evidence of a child",
@@ -4143,22 +3663,6 @@
     "answer": 0,
     "explanation": "The Nigeria Police Force announced the dissolution of SARS in October 2020 following widespread protests and allegations of abuse.",
     "sourceNote": "Based on the publicly announced 2020 dissolution of SARS. Original practice question; not an official past question."
-  },
-  {
-    "id": "CSS205-016",
-    "courseCode": "CSS 205",
-    "topic": "Problem-oriented policing",
-    "difficulty": "Medium",
-    "question": "In the SARA model of problem-oriented policing, what does the letter A after Scanning stand for?",
-    "options": [
-      "Analysis",
-      "Arrest",
-      "Administration",
-      "Allocation"
-    ],
-    "answer": 0,
-    "explanation": "SARA stands for Scanning, Analysis, Response and Assessment. Analysis helps identify the underlying causes and patterns of a recurring problem.",
-    "sourceNote": "Original practice question based on the SARA model; not an official past question."
   },
   {
     "id": "CSS207-016",
@@ -5407,5 +4911,789 @@
     "answer": 0,
     "explanation": "Effective security management integrates people, resources, procedures, risk controls and contingency arrangements rather than relying on a single measure.",
     "sourceNote": "Aligned to the CSS 211 course outline supplied by the student. Original practice question; not an official FUOYE past question. Verify lecturer-specific historical details and classifications against class notes."
+  },
+  {
+    "id": "CSS205-001",
+    "courseCode": "CSS 205",
+    "topic": "Community policing",
+    "difficulty": "Medium",
+    "question": "According to the lecture note, community policing is best described as:",
+    "options": [
+      "A strategy based only on arrests and patrols",
+      "A philosophy and strategy that builds partnerships and solves community safety problems",
+      "A private arrangement between residents",
+      "A system in which residents replace the police"
+    ],
+    "answer": 1,
+    "explanation": "The notes describe community policing as partnership, problem-solving and proactive engagement between police and the community.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-002",
+    "courseCode": "CSS 205",
+    "topic": "Collective responsibility",
+    "difficulty": "Medium",
+    "question": "The statement that security is everyone's business reflects which idea in the notes?",
+    "options": [
+      "Collective responsibility",
+      "Police monopoly of all community activity",
+      "Private ownership of public roads",
+      "Judicial independence"
+    ],
+    "answer": 0,
+    "explanation": "The notes connect community policing with collective responsibility and public participation in security.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-003",
+    "courseCode": "CSS 205",
+    "topic": "Partnership building",
+    "difficulty": "Medium",
+    "question": "Which is an example of partnership building in community policing?",
+    "options": [
+      "Police working with local organisations and businesses to identify safety concerns",
+      "Police refusing to hear residents' concerns",
+      "Residents independently imposing criminal sentences",
+      "Officers avoiding local stakeholders"
+    ],
+    "answer": 0,
+    "explanation": "Partnership building involves working with community members, organisations, businesses and other stakeholders.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-004",
+    "courseCode": "CSS 205",
+    "topic": "Problem-solving orientation",
+    "difficulty": "Medium",
+    "question": "What distinguishes the problem-solving orientation of community policing?",
+    "options": [
+      "It waits until every incident has occurred",
+      "It focuses only on arrest statistics",
+      "It identifies underlying issues contributing to crime and develops responses",
+      "It transfers all policing duties to private groups"
+    ],
+    "answer": 2,
+    "explanation": "The notes emphasise identifying underlying causes and developing strategies rather than only reacting to incidents.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-005",
+    "courseCode": "CSS 205",
+    "topic": "Decentralised decision-making",
+    "difficulty": "Medium",
+    "question": "In community policing, decentralised decision-making is intended to:",
+    "options": [
+      "Prevent frontline officers from responding to local concerns",
+      "Empower frontline officers to tailor responses to local needs",
+      "Remove all supervision from police work",
+      "Transfer judicial powers to neighbourhood groups"
+    ],
+    "answer": 1,
+    "explanation": "The notes describe empowering frontline officers and tailoring responses to specific community needs.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-006",
+    "courseCode": "CSS 205",
+    "topic": "Public information programme",
+    "difficulty": "Medium",
+    "question": "The public information programme is designed primarily to:",
+    "options": [
+      "Bridge the communication gap between police and the public",
+      "Punish people who criticise the police",
+      "Replace court proceedings",
+      "Recruit private security guards"
+    ],
+    "answer": 0,
+    "explanation": "The lecture note states that public information programmes bridge communication gaps.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-007",
+    "courseCode": "CSS 205",
+    "topic": "Personal media",
+    "difficulty": "Medium",
+    "question": "Which is an example of personal media in a public information programme?",
+    "options": [
+      "A billboard",
+      "A printed handbill",
+      "A face-to-face community meeting",
+      "An audio-visual broadcast"
+    ],
+    "answer": 2,
+    "explanation": "The notes classify face-to-face meetings, rallies, speeches and house-to-house visits as personal media.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-008",
+    "courseCode": "CSS 205",
+    "topic": "Mass media",
+    "difficulty": "Medium",
+    "question": "Which item is identified in the notes as a form of mass media?",
+    "options": [
+      "House-to-house visitation",
+      "A face-to-face meeting",
+      "A speech at a rally",
+      "Printed handbills and audio-visual communication"
+    ],
+    "answer": 3,
+    "explanation": "The notes include printed materials, billboards and audio-visual communication under mass media.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-009",
+    "courseCode": "CSS 205",
+    "topic": "Public relations programme",
+    "difficulty": "Medium",
+    "question": "The public relations programme is intended to:",
+    "options": [
+      "Maintain harmony and mutual support between police and community",
+      "Replace police accountability with publicity",
+      "Prevent residents from contacting officers",
+      "Transfer police functions to the media"
+    ],
+    "answer": 0,
+    "explanation": "The notes describe the programme as maintaining harmony and mutual support and presenting the police positively.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-010",
+    "courseCode": "CSS 205",
+    "topic": "Civic action programme",
+    "difficulty": "Medium",
+    "question": "Which statement best reflects the purpose of the civic action programme in the lecture note?",
+    "options": [
+      "It is a court sentencing procedure",
+      "It seeks to condition friendly and hostile public attitudes to facilitate police objectives",
+      "It is a form of police intelligence classification",
+      "It replaces public information programmes"
+    ],
+    "answer": 1,
+    "explanation": "This follows the description of the civic action programme in the supplied notes.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-011",
+    "courseCode": "CSS 205",
+    "topic": "Public Relations Officer",
+    "difficulty": "Medium",
+    "question": "Which duty belongs to the Police Public Relations Officer according to the notes?",
+    "options": [
+      "Issuing press releases on police activities of public concern",
+      "Deciding criminal appeals",
+      "Determining prison classifications",
+      "Issuing arrest warrants"
+    ],
+    "answer": 0,
+    "explanation": "Issuing press releases about police activities of public concern is one of the stated duties.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-012",
+    "courseCode": "CSS 205",
+    "topic": "Public Relations Officer",
+    "difficulty": "Medium",
+    "question": "A Police Public Relations Officer evaluates public opinion mainly in relation to:",
+    "options": [
+      "The private finances of residents",
+      "Police policies, methods and personnel",
+      "The academic performance of school pupils",
+      "The sentencing policy of every court"
+    ],
+    "answer": 1,
+    "explanation": "The notes include evaluating public opinion and attitudes toward police policies, methods and personnel.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-013",
+    "courseCode": "CSS 205",
+    "topic": "Civic Action Officer",
+    "difficulty": "Medium",
+    "question": "Which activity is specifically associated with the Civic Action Officer in the notes?",
+    "options": [
+      "Coordinating youth athletic competitions",
+      "Approving criminal convictions",
+      "Issuing judicial orders",
+      "Conducting prison classification assessments"
+    ],
+    "answer": 0,
+    "explanation": "The notes identify participation in athletic competitions to promote youth development as a Civic Action Officer duty.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-014",
+    "courseCode": "CSS 205",
+    "topic": "Civic Action Officer",
+    "difficulty": "Medium",
+    "question": "The Civic Action Officer is expected to help safeguard the community against loss and damage during:",
+    "options": [
+      "Ordinary court hearings",
+      "Calamities",
+      "Election campaigns only",
+      "Routine school examinations"
+    ],
+    "answer": 1,
+    "explanation": "The notes refer to safeguarding the community during calamities, including possible loss, damage and death.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-015",
+    "courseCode": "CSS 205",
+    "topic": "Police public image",
+    "difficulty": "Medium",
+    "question": "Which measure is listed for enhancing the public image of the police?",
+    "options": [
+      "Reducing police visibility in communities",
+      "Avoiding dialogue with local officials",
+      "Increasing police visibility through deployment of personnel to field locations",
+      "Restricting all media contact"
+    ],
+    "answer": 2,
+    "explanation": "Increased police visibility through dispersal of personnel from headquarters to field officers is listed in the notes.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-016",
+    "courseCode": "CSS 205",
+    "topic": "Police public image",
+    "difficulty": "Medium",
+    "question": "Which approach is consistent with the lecture note's measures for enhancing police public image?",
+    "options": [
+      "Efficient delivery of police services and constant dialogue with local officials",
+      "Avoiding community meetings",
+      "Using publicity instead of actual performance",
+      "Limiting coordination with the media"
+    ],
+    "answer": 0,
+    "explanation": "The notes list efficient service delivery, regular dialogue and media coordination among the measures.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-017",
+    "courseCode": "CSS 205",
+    "topic": "Transparency",
+    "difficulty": "Medium",
+    "question": "In the section on strengthening police-community relations, transparency requires officers to:",
+    "options": [
+      "Remain unavailable to community members",
+      "Be open and make themselves available to the community",
+      "Share confidential investigation files publicly",
+      "Avoid informal interaction with civilians"
+    ],
+    "answer": 1,
+    "explanation": "The notes describe transparency as openness and availability that allow community members to build trust.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-018",
+    "courseCode": "CSS 205",
+    "topic": "Accountability",
+    "difficulty": "Medium",
+    "question": "The accountability principle in police-community relations means that:",
+    "options": [
+      "Police officers are exempt from community expectations",
+      "Police conduct should meet community expectations and standards of service",
+      "Only civilians are answerable for misconduct",
+      "Police decisions should never be reviewed"
+    ],
+    "answer": 1,
+    "explanation": "The notes state that police must be held to the community's expectations of service.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-019",
+    "courseCode": "CSS 205",
+    "topic": "Trust deficit",
+    "difficulty": "Medium",
+    "question": "Which challenge to police-community relations is expressly identified in the notes?",
+    "options": [
+      "Excessive public trust in every police institution",
+      "Low levels of societal trust",
+      "The absence of any communication technology",
+      "Too many independent courts"
+    ],
+    "answer": 1,
+    "explanation": "Low societal trust is identified as a major challenge in police-community relations.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS205-020",
+    "courseCode": "CSS 205",
+    "topic": "Community policing features",
+    "difficulty": "Medium",
+    "question": "Which practice is an example of a preventive measure in community policing?",
+    "options": [
+      "Neighbourhood watch groups and community education",
+      "Waiting exclusively for reported offences",
+      "Avoiding contact with local organisations",
+      "Replacing problem-solving with punishment alone"
+    ],
+    "answer": 0,
+    "explanation": "The notes identify community education and neighbourhood watch groups as preventive measures.",
+    "sourceNote": "Based on the supplied CSS 205 Police-Community Relations lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-001",
+    "courseCode": "CSS 223",
+    "topic": "Course definition of security",
+    "difficulty": "Medium",
+    "question": "For the purpose of CSS 223, the lecture note defines security as an all-inclusive condition in which citizens:",
+    "options": [
+      "Only possess physical protection from theft",
+      "Enjoy freedom, peace, safety, participation, rights and access to basic resources",
+      "Are excluded from governance",
+      "Depend solely on military protection"
+    ],
+    "answer": 1,
+    "explanation": "The course definition includes freedom, peace, safety, participation in governance, human rights, resources and basic necessities.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-002",
+    "courseCode": "CSS 223",
+    "topic": "Democracy",
+    "difficulty": "Medium",
+    "question": "In the lecture note, democracy is a system in which ultimate political power rests with:",
+    "options": [
+      "A single monarch",
+      "A small aristocratic group",
+      "The people",
+      "The security agencies"
+    ],
+    "answer": 2,
+    "explanation": "The notes describe democracy as a system where sovereignty or ultimate power rests with the people.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-003",
+    "courseCode": "CSS 223",
+    "topic": "Democratic procedures",
+    "difficulty": "Medium",
+    "question": "Which procedure is identified in the notes as a means through which democratic decisions may be taken?",
+    "options": [
+      "Popular election, poll or referendum",
+      "Military appointment only",
+      "Private contract",
+      "Police investigation"
+    ],
+    "answer": 0,
+    "explanation": "The notes identify elections, polls and referenda as essential democratic procedures.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-004",
+    "courseCode": "CSS 223",
+    "topic": "Good governance",
+    "difficulty": "Medium",
+    "question": "Which combination best reflects the lecture note's description of good governance?",
+    "options": [
+      "Personal rule and secrecy",
+      "Good leadership, rule of law, due process, accountability and transparency",
+      "Unrestricted executive power",
+      "Absence of public scrutiny"
+    ],
+    "answer": 1,
+    "explanation": "These are the principles expressly included in the note's definition of good governance.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-005",
+    "courseCode": "CSS 223",
+    "topic": "Rule of law",
+    "difficulty": "Medium",
+    "question": "Which principle is central to the rule of law as presented in the notes?",
+    "options": [
+      "The government is above the law",
+      "Equality before the law and supremacy of law over individuals and institutions",
+      "Different laws for powerful groups",
+      "Courts are controlled by security agencies"
+    ],
+    "answer": 1,
+    "explanation": "The notes emphasise supremacy of law and equality of every citizen before the law.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-006",
+    "courseCode": "CSS 223",
+    "topic": "Judicial independence",
+    "difficulty": "Medium",
+    "question": "The lecture note links the rule of law with:",
+    "options": [
+      "Judicial independence and the right to a fair hearing",
+      "Executive control of all court decisions",
+      "Punishment without trial",
+      "Immunity for public officials"
+    ],
+    "answer": 0,
+    "explanation": "Judicial independence, fair hearing and freedom from bias are included in the note's account.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-007",
+    "courseCode": "CSS 223",
+    "topic": "Security sector governance",
+    "difficulty": "Medium",
+    "question": "Security Sector Governance (SSG) refers to:",
+    "options": [
+      "The complete removal of civilian oversight",
+      "Processes and mechanisms for oversight, management and accountability of the security sector",
+      "Only the training of soldiers",
+      "Private control of all security institutions"
+    ],
+    "answer": 1,
+    "explanation": "The notes describe SSG as ongoing oversight and accountability by democratically legitimate leaders and institutions.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-008",
+    "courseCode": "CSS 223",
+    "topic": "Security sector reform",
+    "difficulty": "Medium",
+    "question": "Security Sector Reform (SSR) is best described as:",
+    "options": [
+      "Rebuilding or reforming dysfunctional or abusive security institutions under democratic principles",
+      "Removing all laws governing security agencies",
+      "Replacing public security with private companies",
+      "A temporary military operation"
+    ],
+    "answer": 0,
+    "explanation": "The note defines SSR as reforming or rebuilding a state's security sector to provide effective services under democratic principles.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-009",
+    "courseCode": "CSS 223",
+    "topic": "SSR and SSG",
+    "difficulty": "Medium",
+    "question": "Which statement correctly distinguishes SSR from SSG?",
+    "options": [
+      "SSR is ongoing oversight, while SSG is only rebuilding institutions",
+      "SSR reforms or rebuilds institutions, while SSG provides ongoing oversight and accountability",
+      "Both terms refer only to military training",
+      "Neither concerns democratic principles"
+    ],
+    "answer": 1,
+    "explanation": "This distinction follows the definitions in the lecture note.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-010",
+    "courseCode": "CSS 223",
+    "topic": "Civilian control",
+    "difficulty": "Medium",
+    "question": "Democratic governance of the security sector requires security institutions to be accountable to:",
+    "options": [
+      "Civilian authority and democratically legitimate institutions",
+      "Only their own commanders",
+      "Private shareholders alone",
+      "No external authority"
+    ],
+    "answer": 0,
+    "explanation": "The notes emphasise democratic control by civilian leadership and accountability to legitimate institutions.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-011",
+    "courseCode": "CSS 223",
+    "topic": "Key aspects of governance",
+    "difficulty": "Medium",
+    "question": "Which of the following is identified as a key aspect of democratic governance for the security sector?",
+    "options": [
+      "Opacity",
+      "Politicisation",
+      "Transparency and accountability",
+      "Unrestricted discretion"
+    ],
+    "answer": 2,
+    "explanation": "The notes list accountability and transparency among key aspects of democratic security governance.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-012",
+    "courseCode": "CSS 223",
+    "topic": "Oversight and control",
+    "difficulty": "Medium",
+    "question": "Which institution is identified in the notes as part of wider civilian oversight of the security sector?",
+    "options": [
+      "Parliament",
+      "Only the military chain of command",
+      "Private social clubs",
+      "Commercial banks"
+    ],
+    "answer": 0,
+    "explanation": "The notes call for oversight to include civilian institutions such as parliament, civil society and local government.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-013",
+    "courseCode": "CSS 223",
+    "topic": "Oversight bodies",
+    "difficulty": "Medium",
+    "question": "Which combination is identified in the notes as possible oversight bodies for the security sector?",
+    "options": [
+      "Parliamentary committees, anti-corruption bodies and human rights commissions",
+      "Only private security firms",
+      "Only political parties",
+      "Only traditional rulers"
+    ],
+    "answer": 0,
+    "explanation": "These bodies are specifically listed in the lecture note.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-014",
+    "courseCode": "CSS 223",
+    "topic": "Civil society role",
+    "difficulty": "Medium",
+    "question": "According to the notes, civil society organisations and the media contribute to security governance by:",
+    "options": [
+      "Preventing public discussion",
+      "Advocating transparency, accountability and reform",
+      "Replacing the judiciary",
+      "Exercising direct command over the military"
+    ],
+    "answer": 1,
+    "explanation": "The notes describe civil society and media as important advocates and contributors to public discourse.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-015",
+    "courseCode": "CSS 223",
+    "topic": "Challenges",
+    "difficulty": "Medium",
+    "question": "Which is identified as a challenge hindering democratic governance of the security sector in Nigeria?",
+    "options": [
+      "Strong and fully accountable institutions",
+      "Weak and corrupt oversight institutions",
+      "Universal public trust",
+      "Absence of political influence"
+    ],
+    "answer": 1,
+    "explanation": "Weak and corrupt institutions, including oversight bodies affected by inefficiency and political influence, are listed as challenges.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-016",
+    "courseCode": "CSS 223",
+    "topic": "Politicisation",
+    "difficulty": "Medium",
+    "question": "The politicisation of security agencies is said in the notes to undermine their:",
+    "options": [
+      "Impartiality and effectiveness",
+      "Physical infrastructure only",
+      "Ability to recruit civilians",
+      "Legal existence"
+    ],
+    "answer": 0,
+    "explanation": "The notes state that politicisation, corruption and ethnicity undermine impartiality and effectiveness.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-017",
+    "courseCode": "CSS 223",
+    "topic": "Legacy of militarism",
+    "difficulty": "Medium",
+    "question": "The legacy of decades of military rule is associated in the notes with:",
+    "options": [
+      "Greater transparency and civilian accountability",
+      "Opacity, personalised power and weak accountability to civilian authorities",
+      "The disappearance of security institutions",
+      "The end of all internal security threats"
+    ],
+    "answer": 1,
+    "explanation": "The notes describe these as enduring effects of militarism on security institutions.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-018",
+    "courseCode": "CSS 223",
+    "topic": "Public trust",
+    "difficulty": "Medium",
+    "question": "Why does low public trust in security agencies create a governance problem?",
+    "options": [
+      "It limits public cooperation needed for effective internal security operations",
+      "It automatically improves intelligence gathering",
+      "It removes the need for accountability",
+      "It increases judicial independence"
+    ],
+    "answer": 0,
+    "explanation": "The notes explicitly link low trust, especially in the police, with reduced public cooperation.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-019",
+    "courseCode": "CSS 223",
+    "topic": "Improving governance",
+    "difficulty": "Medium",
+    "question": "Which measure is proposed in the notes for improving democracy and governance of the security sector?",
+    "options": [
+      "Discouraging citizen participation",
+      "Promoting inclusive economic growth and strengthening democratic institutions",
+      "Reducing respect for human rights",
+      "Removing oversight mechanisms"
+    ],
+    "answer": 1,
+    "explanation": "The notes recommend stronger democratic institutions, inclusive economic growth, reform, human rights and citizen participation.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS223-020",
+    "courseCode": "CSS 223",
+    "topic": "Regional cooperation",
+    "difficulty": "Medium",
+    "question": "The lecture note identifies regional cooperation through which organisation as important for addressing trans-boundary threats?",
+    "options": [
+      "ECOWAS",
+      "FIFA",
+      "OPEC only",
+      "The African Union of Trade Unions"
+    ],
+    "answer": 0,
+    "explanation": "The notes specifically mention regional cooperation through ECOWAS.",
+    "sourceNote": "Based on the supplied CSS 223 Democracy and Governance of Security Sector lecture notes. Original practice question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS209-025",
+    "courseCode": "CSS 209",
+    "topic": "Corruption and public administration",
+    "difficulty": "Medium",
+    "question": "Which situation is used in the lecture note as an example of corruption affecting public administration?",
+    "options": [
+      "Prompt and transparent processing of files",
+      "Slow movement of files in offices and extortion of citizens",
+      "Equal treatment of all applicants",
+      "Publication of public budgets"
+    ],
+    "answer": 1,
+    "explanation": "The note lists slow movement of files and police extortion among the effects and manifestations of corruption.",
+    "sourceNote": "Based on the supplied CSS 209 comprehensive lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS209-026",
+    "courseCode": "CSS 209",
+    "topic": "Economic and financial crimes",
+    "difficulty": "Medium",
+    "question": "Which of the following is included in the statutory description of economic and financial crimes reproduced in the lecture note?",
+    "options": [
+      "Only violent assault",
+      "Money laundering and embezzlement",
+      "Only traffic violations",
+      "Only civil contract disputes"
+    ],
+    "answer": 1,
+    "explanation": "The reproduced description includes money laundering, embezzlement, bribery, fraud and other illicit activities.",
+    "sourceNote": "Based on the supplied CSS 209 comprehensive lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS209-027",
+    "courseCode": "CSS 209",
+    "topic": "ICPC and EFCC",
+    "difficulty": "Medium",
+    "question": "Which statement reflects the distinction made in the lecture note between ICPC and EFCC?",
+    "options": [
+      "ICPC handles only traffic offences",
+      "EFCC investigates economic and financial crimes, while ICPC focuses on public-service-related corruption",
+      "Both agencies have identical mandates in the note",
+      "EFCC is described as a court"
+    ],
+    "answer": 1,
+    "explanation": "The notes distinguish EFCC's broad economic and financial crime mandate from ICPC's focus on public-sector corruption.",
+    "sourceNote": "Based on the supplied CSS 209 comprehensive lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS209-028",
+    "courseCode": "CSS 209",
+    "topic": "Implementation challenges",
+    "difficulty": "Medium",
+    "question": "Which reason is identified in the lecture note for why anti-corruption laws may fail to curb corruption?",
+    "options": [
+      "Excessive resources for enforcement",
+      "Lack of political will to implement tough anti-crime measures",
+      "Complete absence of cross-border crime",
+      "Too much public education"
+    ],
+    "answer": 1,
+    "explanation": "The note lists lack of political will, inadequate resources, fragmented laws, poverty and porous borders among implementation problems.",
+    "sourceNote": "Based on the supplied CSS 209 comprehensive lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-026",
+    "courseCode": "CSS 217",
+    "topic": "Federal correctional administration",
+    "difficulty": "Medium",
+    "question": "According to the supplied notes, the Federal Bureau of Prisons in the United States was formally established in:",
+    "options": [
+      "1901",
+      "1930",
+      "1958",
+      "1975"
+    ],
+    "answer": 1,
+    "explanation": "The notes state that the Federal Bureau of Prisons was formally established in 1930.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-027",
+    "courseCode": "CSS 217",
+    "topic": "Sanford Bates",
+    "difficulty": "Medium",
+    "question": "Who is identified in the notes as the first Director of the Federal Bureau of Prisons?",
+    "options": [
+      "Sanford Bates",
+      "David Garland",
+      "Cesare Beccaria",
+      "Nicole Hahn Rafter"
+    ],
+    "answer": 0,
+    "explanation": "The notes identify Sanford Bates as the first Director, serving from 1930 to 1937.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-028",
+    "courseCode": "CSS 217",
+    "topic": "Correctional classification",
+    "difficulty": "Medium",
+    "question": "Which factor is expressly relevant to correctional classification in the lecture note?",
+    "options": [
+      "The inmate's favourite subject",
+      "Risk of escape and potential danger to others",
+      "The inmate's place of birth alone",
+      "The public popularity of the offence"
+    ],
+    "answer": 1,
+    "explanation": "The notes list escape risk and potential danger to others among classification considerations.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-029",
+    "courseCode": "CSS 217",
+    "topic": "Halfway houses",
+    "difficulty": "Medium",
+    "question": "A halfway house is generally intended to:",
+    "options": [
+      "Provide a transitional setting from custody to independent community living",
+      "Serve as a maximum-security prison",
+      "Replace the trial process",
+      "Hold every person awaiting trial"
+    ],
+    "answer": 0,
+    "explanation": "The notes describe halfway houses as structured transitional settings supporting reintegration.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS217-030",
+    "courseCode": "CSS 217",
+    "topic": "Women in correctional institutions",
+    "difficulty": "Medium",
+    "question": "Which scholar's work is mentioned in the notes for drawing attention to the distinct history of women's imprisonment?",
+    "options": [
+      "Nicole Hahn Rafter",
+      "Jeremy Bentham",
+      "Robert Merton",
+      "Thorsten Sellin"
+    ],
+    "answer": 0,
+    "explanation": "The notes refer to Nicole Hahn Rafter's work on the history of women's imprisonment.",
+    "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
   }
 ]
