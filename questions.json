@@ -5695,5 +5695,69 @@
     "answer": 0,
     "explanation": "The notes refer to Nicole Hahn Rafter's work on the history of women's imprisonment.",
     "sourceNote": "Based on the supplied CSS 217 Sociology of Punishment and Correction lecture notes. Original practice question; not an official past question."
+  },
+  {
+    "id": "CSS207-017",
+    "courseCode": "CSS 207",
+    "topic": "Social capital",
+    "difficulty": "Medium",
+    "question": "According to the supplied past-question compilation, what role may social capital play in crime prevention?",
+    "options": [
+      "It may help reduce crime through social relationships and community resources",
+      "It always increases crime",
+      "It has no possible relationship with crime",
+      "It replaces the criminal justice system"
+    ],
+    "answer": 0,
+    "explanation": "The compilation includes a question indicating that social capital may decrease crime rates. The exact effect can depend on context.",
+    "sourceNote": "Based on the supplied CSS 207 Sociology of Crime and Delinquency past-question compilation. Original revision question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS207-018",
+    "courseCode": "CSS 207",
+    "topic": "Broken windows",
+    "difficulty": "Medium",
+    "question": "In the supplied past-question compilation, the concept of broken windows is classified as:",
+    "options": [
+      "A type of violent crime",
+      "A policing strategy",
+      "A correctional sentence",
+      "A form of cybercrime"
+    ],
+    "answer": 1,
+    "explanation": "The compilation identifies broken windows as a policing strategy.",
+    "sourceNote": "Based on the supplied CSS 207 Sociology of Crime and Delinquency past-question compilation. Original revision question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS207-019",
+    "courseCode": "CSS 207",
+    "topic": "Crime prevention through environmental design",
+    "difficulty": "Medium",
+    "question": "What does crime prevention through environmental design (CPTED) refer to?",
+    "options": [
+      "A design approach intended to prevent crime",
+      "A type of criminal trial",
+      "A prison classification system",
+      "A theory that crime is entirely biological"
+    ],
+    "answer": 0,
+    "explanation": "The compilation identifies CPTED as a design approach to prevent crime.",
+    "sourceNote": "Based on the supplied CSS 207 Sociology of Crime and Delinquency past-question compilation. Original revision question; not an official FUOYE past question."
+  },
+  {
+    "id": "CSS207-020",
+    "courseCode": "CSS 207",
+    "topic": "Crime and tort",
+    "difficulty": "Medium",
+    "question": "Which statement best distinguishes a crime from a tort in the supplied past-question compilation?",
+    "options": [
+      "A crime is a civil wrong, while a tort is punished by the state",
+      "A crime is punished by the state, while a tort is a civil wrong",
+      "Crimes and torts are always identical",
+      "A tort is necessarily a juvenile offence"
+    ],
+    "answer": 1,
+    "explanation": "The compilation distinguishes crimes as wrongs punished by the state and torts as civil wrongs.",
+    "sourceNote": "Based on the supplied CSS 207 Sociology of Crime and Delinquency past-question compilation. Original revision question; not an official FUOYE past question."
   }
 ]
